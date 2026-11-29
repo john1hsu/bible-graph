@@ -620,6 +620,16 @@ Study questions:
 - In Galatians 1:19 Paul meets "James, the Lord's brother". How does Josephus's report of James's death help a reader picture the James of Acts and Galatians?
 - Why might it matter to Christians that a Jewish historian who did not follow Jesus nonetheless mentions John, James and Jesus? What are the limits of that kind of evidence?
 
+### [Biblical Archaeology](../articles/manuscripts-translations-and-archaeology/biblical-archaeology.md) — Field
+
+Read: 2 Kings 20:20; 2 Chronicles 32:30; Numbers 6:24-26
+
+Study questions:
+- Read 2 Kings 20:20 and 2 Chronicles 32:30. What do they say Hezekiah did for Jerusalem's water supply, and how does the Siloam inscription fill out the picture?
+- What words of blessing are found in Numbers 6:24-26, and why is it moving that people in Jerusalem wore them on silver amulets centuries before Jesus?
+- Why did early archaeologists sometimes fail to find biblical cities such as Jericho, Ai and Lachish, and what changed?
+- What can archaeology do for your reading of the Bible, and what can it not do? How would you answer someone who says a single find "proves" or "disproves" the Bible?
+
 ### [Dead Sea Scrolls](../articles/manuscripts-translations-and-archaeology/dead-sea-scrolls.md) — Manuscript
 
 Read: Isaiah 40:3; Isaiah 40:8; Isaiah 53:11; Deuteronomy 32:8; 1 Samuel 10:27; Mark 1:2-3; Matthew 5:43-44

@@ -109,6 +109,7 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 
 ## Numbers
 
+- **Numbers 6:24-26** — [Biblical Archaeology](../articles/manuscripts-translations-and-archaeology/biblical-archaeology.md) (Field)
 - **Numbers 12:1-8** — [Moses](../articles/old-testament-people/moses.md) (Person)
 - **Numbers 15:37-40** — [The Shema](../articles/key-passages/shema.md) (Passage)
 - **Numbers 20:7-13** — [Moses](../articles/old-testament-people/moses.md) (Person)
@@ -249,6 +250,7 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 - **2 Kings 5:1-15** — [Jordan River](../articles/places-and-geography/jordan-river.md) (Place)
 - **2 Kings 15:29** — [Galilee](../articles/places-and-geography/galilee.md) (Place)
 - **2 Kings 17:5-18** — [Israelites](../articles/old-testament-people/israelites.md) (Group)
+- **2 Kings 20:20** — [Biblical Archaeology](../articles/manuscripts-translations-and-archaeology/biblical-archaeology.md) (Field)
 - **2 Kings 20:20** — [Jerusalem](../articles/places-and-geography/jerusalem.md) (Place)
 - **2 Kings 22:8-13** — [Deuteronomy](../articles/old-testament-books/deuteronomy.md) (Book)
 - **2 Kings 23:1-3** — [Mosaic Covenant](../articles/themes-and-theology/mosaic-covenant.md) (Covenant)
@@ -266,6 +268,7 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 - **2 Chronicles 3:1-2** — [The Temple](../articles/places-and-geography/the-temple.md) (Place)
 - **2 Chronicles 11:6** — [Bethlehem](../articles/places-and-geography/bethlehem.md) (Place)
 - **2 Chronicles 28:15** — [Parable of the Good Samaritan](../articles/key-passages/parable-of-the-good-samaritan.md) (Parable)
+- **2 Chronicles 32:30** — [Biblical Archaeology](../articles/manuscripts-translations-and-archaeology/biblical-archaeology.md) (Field)
 - **2 Chronicles 36:20-23** — [Babylonian Exile](../articles/events-and-timeline/babylonian-exile.md) (Event)
 - **2 Chronicles 36:22-23** — [Book of Ezra](../articles/old-testament-books/book-of-ezra.md) (Book)
 - **2 Chronicles 36:23** — [The Story of the Bible](../articles/bible-basics/the-story-of-the-bible.md) (Concept)

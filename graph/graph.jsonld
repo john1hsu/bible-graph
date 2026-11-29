@@ -1379,6 +1379,115 @@
    ]
   },
   {
+   "@id": "bg:biblical-archaeology",
+   "@type": "bgo:Field",
+   "bgo:basis": "debated",
+   "bgo:complements": {
+    "@id": "bg:textual-criticism"
+   },
+   "bgo:domain": "manuscripts-translations-and-archaeology",
+   "bgo:file": "articles/manuscripts-translations-and-archaeology/biblical-archaeology.md",
+   "bgo:introducedBy": [
+    {
+     "@id": "bg:edward-robinson"
+    },
+    {
+     "@id": "bg:william-f-albright"
+    }
+   ],
+   "bgo:keyReference": [
+    "2 Chronicles 32:30",
+    "2 Kings 20:20",
+    "Numbers 6:24-26"
+   ],
+   "bgo:level": "introductory",
+   "dcterms:created": {
+    "@type": "xsd:date",
+    "@value": "2026-11-29"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s10"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s11"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s4"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s5"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s6"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s7"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s8"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s9"
+    }
+   ],
+   "rdfs:label": "Biblical Archaeology",
+   "skos:altLabel": [
+    "Syro-Palestinian archaeology",
+    "archaeology of the Bible",
+    "archaeology of the southern Levant"
+   ],
+   "skos:broader": {
+    "@id": "bg:biblical-studies"
+   },
+   "skos:definition": "The study of the material remains of the lands and peoples of the Bible (excavated cities, pottery, tombs and inscriptions) to understand the world in which Scripture was written and lived, and to set its stories in their ancient setting.",
+   "skos:inScheme": {
+    "@id": "https://github.com/john1hsu/bible-graph/id/scheme/manuscripts-translations-and-archaeology"
+   },
+   "skos:prefLabel": "Biblical Archaeology",
+   "skos:related": [
+    {
+     "@id": "bg:ancient-near-east"
+    },
+    {
+     "@id": "bg:dead-sea-scrolls"
+    },
+    {
+     "@id": "bg:hezekiah"
+    },
+    {
+     "@id": "bg:israelites"
+    },
+    {
+     "@id": "bg:jerusalem"
+    },
+    {
+     "@id": "bg:ketef-hinnom-amulets"
+    },
+    {
+     "@id": "bg:pilate-stone"
+    },
+    {
+     "@id": "bg:siloam-inscription"
+    },
+    {
+     "@id": "bg:textual-criticism"
+    },
+    {
+     "@id": "bg:the-temple"
+    }
+   ]
+  },
+  {
    "@id": "bg:biblical-canon",
    "@type": "bgo:Concept",
    "bgo:basis": "varies-by-tradition",
@@ -12667,6 +12776,38 @@
    "rdfs:label": "God chose a town \"small among the clans of Judah\" (Micah 5:2) for both David and Jesus. What does that suggest about the way God works, and where might you be overlooking \"small\" places or people?"
   },
   {
+   "@id": "https://github.com/john1hsu/bible-graph/id/biblical-archaeology/check/1",
+   "@type": "bgo:StudyQuestion",
+   "bgo:questionFor": {
+    "@id": "bg:biblical-archaeology"
+   },
+   "rdfs:label": "Read 2 Kings 20:20 and 2 Chronicles 32:30. What do they say Hezekiah did for Jerusalem's water supply, and how does the Siloam inscription fill out the picture?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/biblical-archaeology/check/2",
+   "@type": "bgo:StudyQuestion",
+   "bgo:questionFor": {
+    "@id": "bg:biblical-archaeology"
+   },
+   "rdfs:label": "What words of blessing are found in Numbers 6:24-26, and why is it moving that people in Jerusalem wore them on silver amulets centuries before Jesus?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/biblical-archaeology/check/3",
+   "@type": "bgo:StudyQuestion",
+   "bgo:questionFor": {
+    "@id": "bg:biblical-archaeology"
+   },
+   "rdfs:label": "Why did early archaeologists sometimes fail to find biblical cities such as Jericho, Ai and Lachish, and what changed?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/biblical-archaeology/check/4",
+   "@type": "bgo:StudyQuestion",
+   "bgo:questionFor": {
+    "@id": "bg:biblical-archaeology"
+   },
+   "rdfs:label": "What can archaeology do for your reading of the Bible, and what can it not do? How would you answer someone who says a single find \"proves\" or \"disproves\" the Bible?"
+  },
+  {
    "@id": "https://github.com/john1hsu/bible-graph/id/biblical-canon/check/1",
    "@type": "bgo:StudyQuestion",
    "bgo:questionFor": {
@@ -18550,6 +18691,160 @@
    "dcterms:title": "John 7:42 (World English Bible and King James Version)",
    "schema:url": {
     "@id": "https://miamisdb.org/bible/kjv+web/john/7/42"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s1",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "academic",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-11-29"
+   },
+   "dcterms:publisher": "The Bible and Interpretation, University of Arizona (from the National Academy of Sciences Biographical Memoirs)",
+   "dcterms:title": "William Foxwell Albright (Biographical Memoir, Thomas Levy and David Noel Freedman)",
+   "schema:url": {
+    "@id": "https://bibleinterp.arizona.edu/articles/albright5"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s10",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-11-29"
+   },
+   "dcterms:publisher": "Bible Gateway",
+   "dcterms:title": "2 Chronicles 32:30 (World English Bible, KJV and other versions)",
+   "schema:url": {
+    "@id": "https://www.biblegateway.com/verse/en/2%20Chronicles%2032:30"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s11",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-11-29"
+   },
+   "dcterms:publisher": "Bible.com (YouVersion)",
+   "dcterms:title": "Numbers 6 (World English Bible, US edition)",
+   "schema:url": {
+    "@id": "https://www.bible.com/bible-verses/206/NUM.6.WEBUS"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s2",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "magazine",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-11-29"
+   },
+   "dcterms:publisher": "Biblical Archaeology Society Library",
+   "dcterms:title": "Edward Robinson (1794–1863), Biblical Geographer",
+   "schema:url": {
+    "@id": "https://library.biblicalarchaeology.org/sidebar/edward-robinson-1794-1863-biblical-geographer/"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s3",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "peer-reviewed",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-11-29"
+   },
+   "dcterms:publisher": "Biblica 83 (2002)",
+   "dcterms:title": "Three Debates about Bible and Archaeology (Ziony Zevit)",
+   "schema:url": {
+    "@id": "https://www.bsw.org/biblica/vol-83-2002/three-debates-about-bible-and-archaeology/219/article-p1.html"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s4",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "magazine",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-11-29"
+   },
+   "dcterms:publisher": "Biblical Archaeology Society, Bible History Daily",
+   "dcterms:title": "Biblical Minimalism and Maximalism in Scholarship",
+   "schema:url": {
+    "@id": "https://www.biblicalarchaeology.org/daily/archaeology-today/biblical-archaeology-topics/biblical-minimalism-maximalism-scholarship/"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s5",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "encyclopedia",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-11-29"
+   },
+   "dcterms:publisher": "Encyclopaedia Britannica",
+   "dcterms:title": "Sir Flinders Petrie",
+   "schema:url": {
+    "@id": "https://www.britannica.com/print/article/454163"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s6",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "primary",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-11-29"
+   },
+   "dcterms:publisher": "Livius.org",
+   "dcterms:title": "The Siloam Inscription (translation, from Ancient Near Eastern Texts)",
+   "schema:url": {
+    "@id": "https://www.livius.org/sources/content/anet/321-the-siloam-inscription/"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s7",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "museum",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-11-29"
+   },
+   "dcterms:publisher": "The Israel Museum, Jerusalem (Google Arts & Culture)",
+   "dcterms:title": "\"Priestly Benediction\" on amulets",
+   "schema:url": {
+    "@id": "https://artsandculture.google.com/asset/priestly-benediction-on-amulets/WgGs7fls-QiYdw"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s8",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "museum",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-11-29"
+   },
+   "dcterms:publisher": "The Israel Museum, Jerusalem (Google Arts & Culture)",
+   "dcterms:title": "Latin dedicatory inscription mentioning Pontius Pilate, the procurator of Judea",
+   "schema:url": {
+    "@id": "https://artsandculture.google.com/asset/latin-dedicatory-inscription-mentioning-pontius-pilate-the-procurator-of-judea/SgGV0ad7K8m3BQ"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s9",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-11-29"
+   },
+   "dcterms:publisher": "Bible Gateway",
+   "dcterms:title": "2 Kings 20:20 (World English Bible, KJV and other versions)",
+   "schema:url": {
+    "@id": "https://www.biblegateway.com/verse/en/2%20Kings%2020:20"
    }
   },
   {

@@ -891,6 +891,20 @@
 <https://github.com/john1hsu/bible-graph/id/antiquities-of-the-jews#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/antiquities-of-the-jews/s12> .
 <https://github.com/john1hsu/bible-graph/id/antiquities-of-the-jews#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/antiquities-of-the-jews/s14> .
 <https://github.com/john1hsu/bible-graph/id/antiquities-of-the-jews#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/antiquities-of-the-jews/s13> .
+<https://github.com/john1hsu/bible-graph/id/biblical-archaeology#graph> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Entity> .
+<https://github.com/john1hsu/bible-graph/id/biblical-archaeology#graph> <http://purl.org/dc/terms/subject> <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> .
+<https://github.com/john1hsu/bible-graph/id/biblical-archaeology#graph> <http://purl.org/dc/terms/source> "https://github.com/john1hsu/bible-graph/blob/main/articles/manuscripts-translations-and-archaeology/biblical-archaeology.md" .
+<https://github.com/john1hsu/bible-graph/id/biblical-archaeology#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s1> .
+<https://github.com/john1hsu/bible-graph/id/biblical-archaeology#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s2> .
+<https://github.com/john1hsu/bible-graph/id/biblical-archaeology#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s3> .
+<https://github.com/john1hsu/bible-graph/id/biblical-archaeology#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s4> .
+<https://github.com/john1hsu/bible-graph/id/biblical-archaeology#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s5> .
+<https://github.com/john1hsu/bible-graph/id/biblical-archaeology#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s6> .
+<https://github.com/john1hsu/bible-graph/id/biblical-archaeology#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s7> .
+<https://github.com/john1hsu/bible-graph/id/biblical-archaeology#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s8> .
+<https://github.com/john1hsu/bible-graph/id/biblical-archaeology#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s9> .
+<https://github.com/john1hsu/bible-graph/id/biblical-archaeology#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s10> .
+<https://github.com/john1hsu/bible-graph/id/biblical-archaeology#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s11> .
 <https://github.com/john1hsu/bible-graph/id/dead-sea-scrolls#graph> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Entity> .
 <https://github.com/john1hsu/bible-graph/id/dead-sea-scrolls#graph> <http://purl.org/dc/terms/subject> <https://github.com/john1hsu/bible-graph/id/dead-sea-scrolls> .
 <https://github.com/john1hsu/bible-graph/id/dead-sea-scrolls#graph> <http://purl.org/dc/terms/source> "https://github.com/john1hsu/bible-graph/blob/main/articles/manuscripts-translations-and-archaeology/dead-sea-scrolls.md" .
@@ -9813,6 +9827,128 @@
   <https://github.com/john1hsu/bible-graph/id/source/antiquities-of-the-jews/s9> <https://schema.org/url> <https://www.newadvent.org/cathen/08522a.htm> .
 }
 
+<https://github.com/john1hsu/bible-graph/id/biblical-archaeology#graph> {
+  <https://github.com/john1hsu/bible-graph/id/biblical-archaeology/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#StudyQuestion> .
+  <https://github.com/john1hsu/bible-graph/id/biblical-archaeology/check/1> <http://www.w3.org/2000/01/rdf-schema#label> "Read 2 Kings 20:20 and 2 Chronicles 32:30. What do they say Hezekiah did for Jerusalem's water supply, and how does the Siloam inscription fill out the picture?" .
+  <https://github.com/john1hsu/bible-graph/id/biblical-archaeology/check/1> <https://github.com/john1hsu/bible-graph/ontology#questionFor> <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> .
+  <https://github.com/john1hsu/bible-graph/id/biblical-archaeology/check/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#StudyQuestion> .
+  <https://github.com/john1hsu/bible-graph/id/biblical-archaeology/check/2> <http://www.w3.org/2000/01/rdf-schema#label> "What words of blessing are found in Numbers 6:24-26, and why is it moving that people in Jerusalem wore them on silver amulets centuries before Jesus?" .
+  <https://github.com/john1hsu/bible-graph/id/biblical-archaeology/check/2> <https://github.com/john1hsu/bible-graph/ontology#questionFor> <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> .
+  <https://github.com/john1hsu/bible-graph/id/biblical-archaeology/check/3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#StudyQuestion> .
+  <https://github.com/john1hsu/bible-graph/id/biblical-archaeology/check/3> <http://www.w3.org/2000/01/rdf-schema#label> "Why did early archaeologists sometimes fail to find biblical cities such as Jericho, Ai and Lachish, and what changed?" .
+  <https://github.com/john1hsu/bible-graph/id/biblical-archaeology/check/3> <https://github.com/john1hsu/bible-graph/ontology#questionFor> <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> .
+  <https://github.com/john1hsu/bible-graph/id/biblical-archaeology/check/4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#StudyQuestion> .
+  <https://github.com/john1hsu/bible-graph/id/biblical-archaeology/check/4> <http://www.w3.org/2000/01/rdf-schema#label> "What can archaeology do for your reading of the Bible, and what can it not do? How would you answer someone who says a single find \"proves\" or \"disproves\" the Bible?" .
+  <https://github.com/john1hsu/bible-graph/id/biblical-archaeology/check/4> <https://github.com/john1hsu/bible-graph/ontology#questionFor> <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> .
+  <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> <http://purl.org/dc/terms/created> "2026-11-29"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Field> .
+  <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> <http://www.w3.org/2000/01/rdf-schema#label> "Biblical Archaeology" .
+  <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> <http://www.w3.org/2004/02/skos/core#altLabel> "Syro-Palestinian archaeology" .
+  <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> <http://www.w3.org/2004/02/skos/core#altLabel> "archaeology of the Bible" .
+  <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> <http://www.w3.org/2004/02/skos/core#altLabel> "archaeology of the southern Levant" .
+  <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/bible-graph/id/biblical-studies> .
+  <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> <http://www.w3.org/2004/02/skos/core#definition> "The study of the material remains of the lands and peoples of the Bible (excavated cities, pottery, tombs and inscriptions) to understand the world in which Scripture was written and lived, and to set its stories in their ancient setting." .
+  <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> <http://www.w3.org/2004/02/skos/core#inScheme> <https://github.com/john1hsu/bible-graph/id/scheme/manuscripts-translations-and-archaeology> .
+  <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> <http://www.w3.org/2004/02/skos/core#prefLabel> "Biblical Archaeology" .
+  <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/ancient-near-east> .
+  <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/dead-sea-scrolls> .
+  <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/hezekiah> .
+  <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/israelites> .
+  <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/jerusalem> .
+  <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/ketef-hinnom-amulets> .
+  <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/pilate-stone> .
+  <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/siloam-inscription> .
+  <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/textual-criticism> .
+  <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/the-temple> .
+  <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s10> .
+  <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s11> .
+  <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s1> .
+  <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s2> .
+  <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s3> .
+  <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s4> .
+  <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s5> .
+  <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s6> .
+  <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s7> .
+  <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s8> .
+  <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s9> .
+  <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> <https://github.com/john1hsu/bible-graph/ontology#basis> "debated" .
+  <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> <https://github.com/john1hsu/bible-graph/ontology#complements> <https://github.com/john1hsu/bible-graph/id/textual-criticism> .
+  <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> <https://github.com/john1hsu/bible-graph/ontology#domain> "manuscripts-translations-and-archaeology" .
+  <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> <https://github.com/john1hsu/bible-graph/ontology#file> "articles/manuscripts-translations-and-archaeology/biblical-archaeology.md" .
+  <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> <https://github.com/john1hsu/bible-graph/ontology#introducedBy> <https://github.com/john1hsu/bible-graph/id/edward-robinson> .
+  <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> <https://github.com/john1hsu/bible-graph/ontology#introducedBy> <https://github.com/john1hsu/bible-graph/id/william-f-albright> .
+  <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "2 Chronicles 32:30" .
+  <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "2 Kings 20:20" .
+  <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Numbers 6:24-26" .
+  <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> <https://github.com/john1hsu/bible-graph/ontology#level> "introductory" .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s10> <http://purl.org/dc/terms/date> "2026-11-29"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s10> <http://purl.org/dc/terms/publisher> "Bible Gateway" .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s10> <http://purl.org/dc/terms/title> "2 Chronicles 32:30 (World English Bible, KJV and other versions)" .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s10> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s10> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s10> <https://schema.org/url> <https://www.biblegateway.com/verse/en/2%20Chronicles%2032:30> .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s11> <http://purl.org/dc/terms/date> "2026-11-29"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s11> <http://purl.org/dc/terms/publisher> "Bible.com (YouVersion)" .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s11> <http://purl.org/dc/terms/title> "Numbers 6 (World English Bible, US edition)" .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s11> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s11> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s11> <https://schema.org/url> <https://www.bible.com/bible-verses/206/NUM.6.WEBUS> .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s1> <http://purl.org/dc/terms/date> "2026-11-29"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s1> <http://purl.org/dc/terms/publisher> "The Bible and Interpretation, University of Arizona (from the National Academy of Sciences Biographical Memoirs)" .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s1> <http://purl.org/dc/terms/title> "William Foxwell Albright (Biographical Memoir, Thomas Levy and David Noel Freedman)" .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s1> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "academic" .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s1> <https://schema.org/url> <https://bibleinterp.arizona.edu/articles/albright5> .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s2> <http://purl.org/dc/terms/date> "2026-11-29"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s2> <http://purl.org/dc/terms/publisher> "Biblical Archaeology Society Library" .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s2> <http://purl.org/dc/terms/title> "Edward Robinson (1794–1863), Biblical Geographer" .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s2> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "magazine" .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s2> <https://schema.org/url> <https://library.biblicalarchaeology.org/sidebar/edward-robinson-1794-1863-biblical-geographer/> .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s3> <http://purl.org/dc/terms/date> "2026-11-29"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s3> <http://purl.org/dc/terms/publisher> "Biblica 83 (2002)" .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s3> <http://purl.org/dc/terms/title> "Three Debates about Bible and Archaeology (Ziony Zevit)" .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s3> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "peer-reviewed" .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s3> <https://schema.org/url> <https://www.bsw.org/biblica/vol-83-2002/three-debates-about-bible-and-archaeology/219/article-p1.html> .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s4> <http://purl.org/dc/terms/date> "2026-11-29"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s4> <http://purl.org/dc/terms/publisher> "Biblical Archaeology Society, Bible History Daily" .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s4> <http://purl.org/dc/terms/title> "Biblical Minimalism and Maximalism in Scholarship" .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s4> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "magazine" .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s4> <https://schema.org/url> <https://www.biblicalarchaeology.org/daily/archaeology-today/biblical-archaeology-topics/biblical-minimalism-maximalism-scholarship/> .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s5> <http://purl.org/dc/terms/date> "2026-11-29"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s5> <http://purl.org/dc/terms/publisher> "Encyclopaedia Britannica" .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s5> <http://purl.org/dc/terms/title> "Sir Flinders Petrie" .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s5> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "encyclopedia" .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s5> <https://schema.org/url> <https://www.britannica.com/print/article/454163> .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s6> <http://purl.org/dc/terms/date> "2026-11-29"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s6> <http://purl.org/dc/terms/publisher> "Livius.org" .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s6> <http://purl.org/dc/terms/title> "The Siloam Inscription (translation, from Ancient Near Eastern Texts)" .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s6> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "primary" .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s6> <https://schema.org/url> <https://www.livius.org/sources/content/anet/321-the-siloam-inscription/> .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s7> <http://purl.org/dc/terms/date> "2026-11-29"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s7> <http://purl.org/dc/terms/publisher> "The Israel Museum, Jerusalem (Google Arts & Culture)" .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s7> <http://purl.org/dc/terms/title> "\"Priestly Benediction\" on amulets" .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s7> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "museum" .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s7> <https://schema.org/url> <https://artsandculture.google.com/asset/priestly-benediction-on-amulets/WgGs7fls-QiYdw> .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s8> <http://purl.org/dc/terms/date> "2026-11-29"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s8> <http://purl.org/dc/terms/publisher> "The Israel Museum, Jerusalem (Google Arts & Culture)" .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s8> <http://purl.org/dc/terms/title> "Latin dedicatory inscription mentioning Pontius Pilate, the procurator of Judea" .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s8> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "museum" .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s8> <https://schema.org/url> <https://artsandculture.google.com/asset/latin-dedicatory-inscription-mentioning-pontius-pilate-the-procurator-of-judea/SgGV0ad7K8m3BQ> .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s9> <http://purl.org/dc/terms/date> "2026-11-29"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s9> <http://purl.org/dc/terms/publisher> "Bible Gateway" .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s9> <http://purl.org/dc/terms/title> "2 Kings 20:20 (World English Bible, KJV and other versions)" .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s9> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+  <https://github.com/john1hsu/bible-graph/id/source/biblical-archaeology/s9> <https://schema.org/url> <https://www.biblegateway.com/verse/en/2%20Kings%2020:20> .
+}
+
 <https://github.com/john1hsu/bible-graph/id/dead-sea-scrolls#graph> {
   <https://github.com/john1hsu/bible-graph/id/dead-sea-scrolls/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#StudyQuestion> .
   <https://github.com/john1hsu/bible-graph/id/dead-sea-scrolls/check/1> <http://www.w3.org/2000/01/rdf-schema#label> "Every book of the Hebrew Bible except one is represented among the scrolls. Which book is missing, and why might the absence of a book from a small, damaged collection prove very little?" .
@@ -17093,6 +17229,7 @@
   <https://github.com/john1hsu/bible-graph/id/allegory> <https://github.com/john1hsu/bible-graph/ontology#contrastsWith> <https://github.com/john1hsu/bible-graph/id/parables-of-jesus> .
   <https://github.com/john1hsu/bible-graph/id/amarna-letters> <https://github.com/john1hsu/bible-graph/ontology#corroborates> <https://github.com/john1hsu/bible-graph/id/bethlehem> .
   <https://github.com/john1hsu/bible-graph/id/amarna-letters> <https://github.com/john1hsu/bible-graph/ontology#corroborates> <https://github.com/john1hsu/bible-graph/id/jerusalem> .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> .
   <https://github.com/john1hsu/bible-graph/id/ancient-near-east> <https://github.com/john1hsu/bible-graph/ontology#explains> <https://github.com/john1hsu/bible-graph/id/solomons-dream-at-gibeon> .
   <https://github.com/john1hsu/bible-graph/id/ancient-near-eastern-treaties> <https://github.com/john1hsu/bible-graph/ontology#explains> <https://github.com/john1hsu/bible-graph/id/abrahamic-covenant> .
   <https://github.com/john1hsu/bible-graph/id/ancient-near-eastern-treaties> <https://github.com/john1hsu/bible-graph/ontology#explains> <https://github.com/john1hsu/bible-graph/id/deuteronomy> .
@@ -17221,9 +17358,13 @@
   <https://github.com/john1hsu/bible-graph/id/bethlehem> <https://github.com/john1hsu/bible-graph/ontology#featuredIn> <https://github.com/john1hsu/bible-graph/id/ruths-vow-to-naomi> .
   <https://github.com/john1hsu/bible-graph/id/bible-translation> <http://www.w3.org/2004/02/skos/core#narrower> <https://github.com/john1hsu/bible-graph/id/choosing-a-bible-translation> .
   <https://github.com/john1hsu/bible-graph/id/bible-translation> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/bible-graph/id/choosing-a-bible-translation> .
+  <https://github.com/john1hsu/bible-graph/id/biblical-archaeology/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
+  <https://github.com/john1hsu/bible-graph/id/biblical-archaeology/check/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
+  <https://github.com/john1hsu/bible-graph/id/biblical-archaeology/check/3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
+  <https://github.com/john1hsu/bible-graph/id/biblical-archaeology/check/4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
   <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Concept> .
   <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
-  <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Field> .
+  <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/bible-graph/id/biblical-studies> .
   <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> <http://www.w3.org/2004/02/skos/core#narrower> <https://github.com/john1hsu/bible-graph/id/dead-sea-scrolls> .
   <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/bible-graph/id/dead-sea-scrolls> .
   <https://github.com/john1hsu/bible-graph/id/biblical-canon/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
@@ -17275,6 +17416,9 @@
   <https://github.com/john1hsu/bible-graph/id/biblical-narrative> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Genre> .
   <https://github.com/john1hsu/bible-graph/id/biblical-narrative> <https://github.com/john1hsu/bible-graph/ontology#contrastsWith> <https://github.com/john1hsu/bible-graph/id/hebrew-poetry> .
   <https://github.com/john1hsu/bible-graph/id/biblical-narrative> <https://github.com/john1hsu/bible-graph/ontology#genreOf> <https://github.com/john1hsu/bible-graph/id/book-of-ruth> .
+  <https://github.com/john1hsu/bible-graph/id/biblical-studies> <http://www.w3.org/2004/02/skos/core#narrower> <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> .
+  <https://github.com/john1hsu/bible-graph/id/biblical-studies> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> .
+  <https://github.com/john1hsu/bible-graph/id/biblical-studies> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/bible-graph/id/dead-sea-scrolls> .
   <https://github.com/john1hsu/bible-graph/id/biblical-theology> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Concept> .
   <https://github.com/john1hsu/bible-graph/id/biblical-theology> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
   <https://github.com/john1hsu/bible-graph/id/biblical-theology> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Field> .
@@ -17547,6 +17691,8 @@
   <https://github.com/john1hsu/bible-graph/id/dead-sea-scrolls/check/4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
   <https://github.com/john1hsu/bible-graph/id/dead-sea-scrolls> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
   <https://github.com/john1hsu/bible-graph/id/dead-sea-scrolls> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> .
+  <https://github.com/john1hsu/bible-graph/id/dead-sea-scrolls> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/bible-graph/id/biblical-studies> .
+  <https://github.com/john1hsu/bible-graph/id/dead-sea-scrolls> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> .
   <https://github.com/john1hsu/bible-graph/id/dead-sea-scrolls> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/textual-criticism> .
   <https://github.com/john1hsu/bible-graph/id/dead-sea-scrolls> <https://github.com/john1hsu/bible-graph/ontology#corroborates> <https://github.com/john1hsu/bible-graph/id/second-temple-judaism> .
   <https://github.com/john1hsu/bible-graph/id/dead-sea-scrolls> <https://github.com/john1hsu/bible-graph/ontology#preserves> <https://github.com/john1hsu/bible-graph/id/book-of-isaiah> .
@@ -17621,6 +17767,9 @@
   <https://github.com/john1hsu/bible-graph/id/eastern-orthodoxy> <https://github.com/john1hsu/bible-graph/ontology#holds> <https://github.com/john1hsu/bible-graph/id/praying-the-psalms> .
   <https://github.com/john1hsu/bible-graph/id/eastern-orthodoxy> <https://github.com/john1hsu/bible-graph/ontology#holds> <https://github.com/john1hsu/bible-graph/id/septuagint> .
   <https://github.com/john1hsu/bible-graph/id/eastern-orthodoxy> <https://github.com/john1hsu/bible-graph/ontology#holds> <https://github.com/john1hsu/bible-graph/id/the-story-of-the-bible> .
+  <https://github.com/john1hsu/bible-graph/id/edward-robinson> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
+  <https://github.com/john1hsu/bible-graph/id/edward-robinson> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Scholar> .
+  <https://github.com/john1hsu/bible-graph/id/edward-robinson> <https://github.com/john1hsu/bible-graph/ontology#introduced> <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> .
   <https://github.com/john1hsu/bible-graph/id/egypt-in-the-bible> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
   <https://github.com/john1hsu/bible-graph/id/egypt-in-the-bible> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Place> .
   <https://github.com/john1hsu/bible-graph/id/egypt-in-the-bible> <https://github.com/john1hsu/bible-graph/ontology#siteOf> <https://github.com/john1hsu/bible-graph/id/the-exodus> .
@@ -17942,6 +18091,7 @@
   <https://github.com/john1hsu/bible-graph/id/heidelberg-catechism> <https://github.com/john1hsu/bible-graph/ontology#introduces> <https://github.com/john1hsu/bible-graph/id/reformed-tradition> .
   <https://github.com/john1hsu/bible-graph/id/herod-antipas> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/john-the-baptist> .
   <https://github.com/john1hsu/bible-graph/id/hesed> <https://github.com/john1hsu/bible-graph/ontology#taughtIn> <https://github.com/john1hsu/bible-graph/id/ruths-vow-to-naomi> .
+  <https://github.com/john1hsu/bible-graph/id/hezekiah> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> .
   <https://github.com/john1hsu/bible-graph/id/hezekiah> <https://github.com/john1hsu/bible-graph/ontology#featuredIn> <https://github.com/john1hsu/bible-graph/id/book-of-isaiah> .
   <https://github.com/john1hsu/bible-graph/id/higher-criticism> <https://github.com/john1hsu/bible-graph/ontology#contrastsWith> <https://github.com/john1hsu/bible-graph/id/textual-criticism> .
   <https://github.com/john1hsu/bible-graph/id/historical-books> <http://www.w3.org/2004/02/skos/core#narrower> <https://github.com/john1hsu/bible-graph/id/1-kings> .
@@ -18003,6 +18153,7 @@
   <https://github.com/john1hsu/bible-graph/id/israelites> <http://www.w3.org/2004/02/skos/core#narrower> <https://github.com/john1hsu/bible-graph/id/moses> .
   <https://github.com/john1hsu/bible-graph/id/israelites> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/bible-graph/id/david> .
   <https://github.com/john1hsu/bible-graph/id/israelites> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/bible-graph/id/moses> .
+  <https://github.com/john1hsu/bible-graph/id/israelites> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> .
   <https://github.com/john1hsu/bible-graph/id/israelites> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/mosaic-covenant> .
   <https://github.com/john1hsu/bible-graph/id/israelites> <https://github.com/john1hsu/bible-graph/ontology#explains> <https://github.com/john1hsu/bible-graph/id/apostles> .
   <https://github.com/john1hsu/bible-graph/id/israelites> <https://github.com/john1hsu/bible-graph/ontology#featuredIn> <https://github.com/john1hsu/bible-graph/id/deuteronomy> .
@@ -18050,6 +18201,7 @@
   <https://github.com/john1hsu/bible-graph/id/jerusalem> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/bible-graph/id/the-temple> .
   <https://github.com/john1hsu/bible-graph/id/jerusalem> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/1-kings> .
   <https://github.com/john1hsu/bible-graph/id/jerusalem> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/bethlehem> .
+  <https://github.com/john1hsu/bible-graph/id/jerusalem> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> .
   <https://github.com/john1hsu/bible-graph/id/jerusalem> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/binding-of-isaac> .
   <https://github.com/john1hsu/bible-graph/id/jerusalem> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/book-of-jeremiah> .
   <https://github.com/john1hsu/bible-graph/id/jerusalem> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/galilee> .
@@ -18161,6 +18313,7 @@
   <https://github.com/john1hsu/bible-graph/id/justification> <https://github.com/john1hsu/bible-graph/ontology#complements> <https://github.com/john1hsu/bible-graph/id/grace> .
   <https://github.com/john1hsu/bible-graph/id/justification> <https://github.com/john1hsu/bible-graph/ontology#illustratedBy> <https://github.com/john1hsu/bible-graph/id/abraham> .
   <https://github.com/john1hsu/bible-graph/id/kaddish> <https://github.com/john1hsu/bible-graph/ontology#explains> <https://github.com/john1hsu/bible-graph/id/lords-prayer> .
+  <https://github.com/john1hsu/bible-graph/id/ketef-hinnom-amulets> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> .
   <https://github.com/john1hsu/bible-graph/id/kingdom-of-god/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
   <https://github.com/john1hsu/bible-graph/id/kingdom-of-god/check/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
   <https://github.com/john1hsu/bible-graph/id/kingdom-of-god/check/3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
@@ -18693,6 +18846,7 @@
   <https://github.com/john1hsu/bible-graph/id/pharisees> <https://github.com/john1hsu/bible-graph/ontology#hasMember> <https://github.com/john1hsu/bible-graph/id/paul> .
   <https://github.com/john1hsu/bible-graph/id/pharisees> <https://github.com/john1hsu/bible-graph/ontology#influenced> <https://github.com/john1hsu/bible-graph/id/rabbinic-judaism> .
   <https://github.com/john1hsu/bible-graph/id/philo-of-alexandria> <https://github.com/john1hsu/bible-graph/ontology#influenced> <https://github.com/john1hsu/bible-graph/id/biblical-interpretation> .
+  <https://github.com/john1hsu/bible-graph/id/pilate-stone> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> .
   <https://github.com/john1hsu/bible-graph/id/pontius-pilate> <https://github.com/john1hsu/bible-graph/ontology#featuredIn> <https://github.com/john1hsu/bible-graph/id/crucifixion-of-jesus> .
   <https://github.com/john1hsu/bible-graph/id/prayer> <http://www.w3.org/2004/02/skos/core#narrower> <https://github.com/john1hsu/bible-graph/id/lectio-divina> .
   <https://github.com/john1hsu/bible-graph/id/prayer> <http://www.w3.org/2004/02/skos/core#narrower> <https://github.com/john1hsu/bible-graph/id/praying-the-psalms> .
@@ -19073,6 +19227,7 @@
   <https://github.com/john1hsu/bible-graph/id/shema> <https://github.com/john1hsu/bible-graph/ontology#requires> <https://github.com/john1hsu/bible-graph/id/old-testament> .
   <https://github.com/john1hsu/bible-graph/id/shema> <https://github.com/john1hsu/bible-graph/ontology#supports> <https://github.com/john1hsu/bible-graph/id/scripture-memorization> .
   <https://github.com/john1hsu/bible-graph/id/shiloh> <https://github.com/john1hsu/bible-graph/ontology#featuredIn> <https://github.com/john1hsu/bible-graph/id/jeremiahs-temple-sermon> .
+  <https://github.com/john1hsu/bible-graph/id/siloam-inscription> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> .
   <https://github.com/john1hsu/bible-graph/id/solomon> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
   <https://github.com/john1hsu/bible-graph/id/solomon> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Person> .
   <https://github.com/john1hsu/bible-graph/id/solomon> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/solomons-dream-at-gibeon> .
@@ -19170,7 +19325,9 @@
   <https://github.com/john1hsu/bible-graph/id/textual-criticism> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Concept> .
   <https://github.com/john1hsu/bible-graph/id/textual-criticism> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
   <https://github.com/john1hsu/bible-graph/id/textual-criticism> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/bible-graph/id/biblical-criticism> .
+  <https://github.com/john1hsu/bible-graph/id/textual-criticism> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> .
   <https://github.com/john1hsu/bible-graph/id/textual-criticism> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/choosing-a-bible-translation> .
+  <https://github.com/john1hsu/bible-graph/id/textual-criticism> <https://github.com/john1hsu/bible-graph/ontology#complements> <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> .
   <https://github.com/john1hsu/bible-graph/id/textual-criticism> <https://github.com/john1hsu/bible-graph/ontology#complements> <https://github.com/john1hsu/bible-graph/id/biblical-interpretation> .
   <https://github.com/john1hsu/bible-graph/id/textual-criticism> <https://github.com/john1hsu/bible-graph/ontology#explains> <https://github.com/john1hsu/bible-graph/id/choosing-a-bible-translation> .
   <https://github.com/john1hsu/bible-graph/id/the-bible> <http://www.w3.org/2004/02/skos/core#narrower> <https://github.com/john1hsu/bible-graph/id/biblical-canon> .
@@ -19306,6 +19463,7 @@
   <https://github.com/john1hsu/bible-graph/id/the-temple> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/bible-graph/id/land-of-israel> .
   <https://github.com/john1hsu/bible-graph/id/the-temple> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/1-kings> .
   <https://github.com/john1hsu/bible-graph/id/the-temple> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/antiquities-of-the-jews> .
+  <https://github.com/john1hsu/bible-graph/id/the-temple> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> .
   <https://github.com/john1hsu/bible-graph/id/the-temple> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/binding-of-isaac> .
   <https://github.com/john1hsu/bible-graph/id/the-temple> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/book-of-isaiah> .
   <https://github.com/john1hsu/bible-graph/id/the-temple> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/book-of-jeremiah> .
@@ -19341,6 +19499,9 @@
   <https://github.com/john1hsu/bible-graph/id/wilbert-webster-white> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
   <https://github.com/john1hsu/bible-graph/id/wilbert-webster-white> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Scholar> .
   <https://github.com/john1hsu/bible-graph/id/wilbert-webster-white> <https://github.com/john1hsu/bible-graph/ontology#introduced> <https://github.com/john1hsu/bible-graph/id/inductive-bible-study> .
+  <https://github.com/john1hsu/bible-graph/id/william-f-albright> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
+  <https://github.com/john1hsu/bible-graph/id/william-f-albright> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Scholar> .
+  <https://github.com/john1hsu/bible-graph/id/william-f-albright> <https://github.com/john1hsu/bible-graph/ontology#introduced> <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> .
   <https://github.com/john1hsu/bible-graph/id/william-tyndale> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/choosing-a-bible-translation> .
   <https://github.com/john1hsu/bible-graph/id/wisdom-literature> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/hebrew-poetry> .
   <https://github.com/john1hsu/bible-graph/id/wisdom-literature> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/solomons-dream-at-gibeon> .

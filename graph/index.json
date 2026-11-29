@@ -1304,6 +1304,112 @@
   ]
  },
  {
+  "id": "bg:biblical-archaeology",
+  "title": "Biblical Archaeology",
+  "aliases": [
+   "archaeology of the Bible",
+   "Syro-Palestinian archaeology",
+   "archaeology of the southern Levant"
+  ],
+  "type": "Field",
+  "domain": "manuscripts-translations-and-archaeology",
+  "level": "introductory",
+  "basis": "debated",
+  "file": "articles/manuscripts-translations-and-archaeology/biblical-archaeology.md",
+  "created": "2026-11-29",
+  "summary": "The study of the material remains of the lands and peoples of the Bible (excavated cities, pottery, tombs and inscriptions) to understand the world in which Scripture was written and lived, and to set its stories in their ancient setting.",
+  "edges": [
+   {
+    "predicate": "skos:broader",
+    "object": "bg:biblical-studies"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:textual-criticism"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:dead-sea-scrolls"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:jerusalem"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:the-temple"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:israelites"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:ancient-near-east"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:hezekiah"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:siloam-inscription"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:ketef-hinnom-amulets"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:pilate-stone"
+   },
+   {
+    "predicate": "bgo:introducedBy",
+    "object": "bg:edward-robinson",
+    "source": "s2",
+    "confidence": "high"
+   },
+   {
+    "predicate": "bgo:introducedBy",
+    "object": "bg:william-f-albright",
+    "source": "s1",
+    "confidence": "high"
+   },
+   {
+    "predicate": "bgo:complements",
+    "object": "bg:textual-criticism",
+    "source": "s7",
+    "confidence": "medium"
+   }
+  ],
+  "references": [
+   "2 Kings 20:20",
+   "2 Chronicles 32:30",
+   "Numbers 6:24-26"
+  ],
+  "studyQuestions": [
+   "Read 2 Kings 20:20 and 2 Chronicles 32:30. What do they say Hezekiah did for Jerusalem's water supply, and how does the Siloam inscription fill out the picture?",
+   "What words of blessing are found in Numbers 6:24-26, and why is it moving that people in Jerusalem wore them on silver amulets centuries before Jesus?",
+   "Why did early archaeologists sometimes fail to find biblical cities such as Jericho, Ai and Lachish, and what changed?",
+   "What can archaeology do for your reading of the Bible, and what can it not do? How would you answer someone who says a single find \"proves\" or \"disproves\" the Bible?"
+  ],
+  "steps": [],
+  "example": null,
+  "source_urls": [
+   "https://bibleinterp.arizona.edu/articles/albright5",
+   "https://library.biblicalarchaeology.org/sidebar/edward-robinson-1794-1863-biblical-geographer/",
+   "https://www.bsw.org/biblica/vol-83-2002/three-debates-about-bible-and-archaeology/219/article-p1.html",
+   "https://www.biblicalarchaeology.org/daily/archaeology-today/biblical-archaeology-topics/biblical-minimalism-maximalism-scholarship/",
+   "https://www.britannica.com/print/article/454163",
+   "https://www.livius.org/sources/content/anet/321-the-siloam-inscription/",
+   "https://artsandculture.google.com/asset/priestly-benediction-on-amulets/WgGs7fls-QiYdw",
+   "https://artsandculture.google.com/asset/latin-dedicatory-inscription-mentioning-pontius-pilate-the-procurator-of-judea/SgGV0ad7K8m3BQ",
+   "https://www.biblegateway.com/verse/en/2%20Kings%2020:20",
+   "https://www.biblegateway.com/verse/en/2%20Chronicles%2032:30",
+   "https://www.bible.com/bible-verses/206/NUM.6.WEBUS"
+  ]
+ },
+ {
   "id": "bg:biblical-canon",
   "title": "Biblical Canon",
   "aliases": [
