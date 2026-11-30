@@ -4069,6 +4069,144 @@
    ]
   },
   {
+   "@id": "bg:faith",
+   "@type": "bgo:Theme",
+   "bgo:basis": "varies-by-tradition",
+   "bgo:complements": [
+    {
+     "@id": "bg:grace"
+    },
+    {
+     "@id": "bg:justification"
+    },
+    {
+     "@id": "bg:love"
+    }
+   ],
+   "bgo:domain": "themes-and-theology",
+   "bgo:file": "articles/themes-and-theology/faith.md",
+   "bgo:keyReference": [
+    "Galatians 5:22",
+    "Galatians 5:6",
+    "Genesis 15:6",
+    "Habakkuk 2:4",
+    "Hebrews 11:1",
+    "Hebrews 11:17",
+    "Hebrews 11:6",
+    "Hebrews 11:8",
+    "James 2:14-26",
+    "Mark 5:34",
+    "Mark 9:23-24",
+    "Romans 1:17",
+    "Romans 4:18-22",
+    "Romans 4:3-5"
+   ],
+   "bgo:level": "introductory",
+   "bgo:studiedIn": {
+    "@id": "bg:biblical-theology"
+   },
+   "dcterms:created": {
+    "@type": "xsd:date",
+    "@value": "2026-11-30"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/faith/s1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/faith/s10"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/faith/s11"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/faith/s12"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/faith/s13"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/faith/s14"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/faith/s15"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/faith/s16"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/faith/s2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/faith/s3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/faith/s4"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/faith/s5"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/faith/s6"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/faith/s7"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/faith/s8"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/faith/s9"
+    }
+   ],
+   "rdfs:label": "Faith",
+   "skos:altLabel": [
+    "belief",
+    "believing",
+    "emunah",
+    "faith in God",
+    "pistis",
+    "trust in God"
+   ],
+   "skos:broader": {
+    "@id": "bg:the-story-of-the-bible"
+   },
+   "skos:definition": "Trusting reliance on God and his promises, shown in faithful living: traced in Scripture from Abraham, who \"believed in Yahweh\" (Genesis 15:6), and Habakkuk's \"the righteous will live by his faith\" to Paul's teaching on faith, the \"cloud\" of Hebrews 11 and James's warning that faith without works is dead; Christians agree faith is God's gift and a living trust, but describe its relation to works and justification differently.",
+   "skos:inScheme": {
+    "@id": "https://github.com/john1hsu/bible-graph/id/scheme/themes-and-theology"
+   },
+   "skos:prefLabel": "Faith",
+   "skos:related": [
+    {
+     "@id": "bg:abraham"
+    },
+    {
+     "@id": "bg:abrahamic-covenant"
+    },
+    {
+     "@id": "bg:binding-of-isaac"
+    },
+    {
+     "@id": "bg:catholic-church"
+    },
+    {
+     "@id": "bg:doubt"
+    },
+    {
+     "@id": "bg:eastern-orthodoxy"
+    },
+    {
+     "@id": "bg:lutheranism"
+    },
+    {
+     "@id": "bg:moses"
+    },
+    {
+     "@id": "bg:paul"
+    }
+   ]
+  },
+  {
    "@id": "bg:forgiveness-in-the-bible",
    "@type": "bgo:LifeSituation",
    "bgo:basis": "devotional",
@@ -13629,6 +13767,46 @@
    "rdfs:label": "James 5:17 says Elijah had \"a nature like ours.\" Where have you felt Elijah's exhaustion or loneliness, and what in God's care for him at Horeb speaks to you?"
   },
   {
+   "@id": "https://github.com/john1hsu/bible-graph/id/faith/check/1",
+   "@type": "bgo:StudyQuestion",
+   "bgo:questionFor": {
+    "@id": "bg:faith"
+   },
+   "rdfs:label": "What had God just promised Abram when Genesis 15:6 says he \"believed in Yahweh\"? What was he trusting, and what could he not yet see?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/faith/check/2",
+   "@type": "bgo:StudyQuestion",
+   "bgo:questionFor": {
+    "@id": "bg:faith"
+   },
+   "rdfs:label": "How do Paul (Romans 4:3-5) and James (James 2:21-24) each use Abraham? What question is each of them answering?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/faith/check/3",
+   "@type": "bgo:StudyQuestion",
+   "bgo:questionFor": {
+    "@id": "bg:faith"
+   },
+   "rdfs:label": "Hebrews 11:1 calls faith \"assurance\" and \"proof\". Pick two people from Hebrews 11. What did their faith lead them to do?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/faith/check/4",
+   "@type": "bgo:StudyQuestion",
+   "bgo:questionFor": {
+    "@id": "bg:faith"
+   },
+   "rdfs:label": "The father in Mark 9:24 says, \"I believe. Help my unbelief!\" What does it mean for you that such an honest prayer is recorded in Scripture?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/faith/check/5",
+   "@type": "bgo:StudyQuestion",
+   "bgo:questionFor": {
+    "@id": "bg:faith"
+   },
+   "rdfs:label": "Galatians 5:6 speaks of \"faith working through love\". Where would people around you most need to see your faith at work this week?"
+  },
+  {
    "@id": "https://github.com/john1hsu/bible-graph/id/forgiveness-in-the-bible/check/1",
    "@type": "bgo:StudyQuestion",
    "bgo:questionFor": {
@@ -22835,6 +23013,230 @@
    "dcterms:title": "Matthew 17 (World English Bible)",
    "schema:url": {
     "@id": "https://www.bibliaparalela.com/web/matthew/17.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/faith/s1",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-11-30"
+   },
+   "dcterms:publisher": "Bible Hub",
+   "dcterms:title": "Genesis 15:6 (World English Bible, King James Version and other translations)",
+   "schema:url": {
+    "@id": "https://biblehub.com/multi/genesis/15-6.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/faith/s10",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "reference-work",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-11-30"
+   },
+   "dcterms:publisher": "Bible Study Tools",
+   "dcterms:title": "Faith (Herbert L. Swartz, Baker's Evangelical Dictionary of Biblical Theology)",
+   "schema:url": {
+    "@id": "https://www.biblestudytools.com/dictionaries/bakers-evangelical-dictionary/faith.html"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/faith/s11",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "reference-work",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-11-30"
+   },
+   "dcterms:publisher": "Bible Tools (Church of the Great God)",
+   "dcterms:title": "Faith (International Standard Bible Encyclopedia)",
+   "schema:url": {
+    "@id": "https://www.bibletools.org/index.cfm/fuseaction/Def.show/RTD/ISBE/ID/3349"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/faith/s12",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "academic",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-11-30"
+   },
+   "dcterms:publisher": "Church Life Journal, McGrath Institute for Church Life, University of Notre Dame",
+   "dcterms:title": "Why Is Faith Dead Without Works? (Addison Hodges Hart)",
+   "schema:url": {
+    "@id": "https://churchlifejournal.nd.edu/articles/why-is-faith-dead-without-works/"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/faith/s13",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "confessional",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-11-30"
+   },
+   "dcterms:publisher": "The Holy See",
+   "dcterms:title": "Catechism of the Catholic Church, 153-165 (The Characteristics of Faith)",
+   "schema:url": {
+    "@id": "https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_three/article_1/iii_the_characteristics_of_faith.html"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/faith/s14",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "confessional",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-11-30"
+   },
+   "dcterms:publisher": "Concordia Publishing House (The Book of Concord)",
+   "dcterms:title": "Augsburg Confession, Article XX (Good Works)",
+   "schema:url": {
+    "@id": "https://bookofconcord.cph.org/en/augsburg-confession/chief_articles/article_xx"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/faith/s15",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "confessional",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-11-30"
+   },
+   "dcterms:publisher": "Orthodox Church in America",
+   "dcterms:title": "The Orthodox Faith, Volume I - Letters of Saint James",
+   "schema:url": {
+    "@id": "https://www.oca.org/orthodoxy/the-orthodox-faith/doctrine-scripture/new-testament/letters-of-saint-james"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/faith/s16",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "community",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-11-30"
+   },
+   "dcterms:publisher": "Orthodox Church in America",
+   "dcterms:title": "Salvation Is Indeed By Grace (Fr. John Breck)",
+   "schema:url": {
+    "@id": "https://www.oca.org/reflections/fr.-john-breck/salvation-is-indeed-by-grace"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/faith/s2",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-11-30"
+   },
+   "dcterms:publisher": "Bible Hub",
+   "dcterms:title": "Habakkuk 2:4 (World English Bible, King James Version, American Standard Version and other translations)",
+   "schema:url": {
+    "@id": "https://biblehub.com/multi/habakkuk/2-4.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/faith/s3",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-11-30"
+   },
+   "dcterms:publisher": "Bible Hub",
+   "dcterms:title": "Romans 4 (World English Bible)",
+   "schema:url": {
+    "@id": "https://biblehub.com/web/romans/4.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/faith/s4",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-11-30"
+   },
+   "dcterms:publisher": "Bible Hub",
+   "dcterms:title": "Romans 1:17 (American Standard Version)",
+   "schema:url": {
+    "@id": "https://biblehub.com/asv/romans/1-17.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/faith/s5",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-11-30"
+   },
+   "dcterms:publisher": "Bible Hub",
+   "dcterms:title": "Hebrews 11 (World English Bible)",
+   "schema:url": {
+    "@id": "https://biblehub.com/web/hebrews/11.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/faith/s6",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-11-30"
+   },
+   "dcterms:publisher": "Bible Hub",
+   "dcterms:title": "James 2 (World English Bible)",
+   "schema:url": {
+    "@id": "https://biblehub.com/web/james/2.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/faith/s7",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-11-30"
+   },
+   "dcterms:publisher": "Bible Study Tools",
+   "dcterms:title": "Mark 9:24 (World English Bible)",
+   "schema:url": {
+    "@id": "https://www.biblestudytools.com/web/mark/9-24.html"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/faith/s8",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-11-30"
+   },
+   "dcterms:publisher": "Bible Study Tools",
+   "dcterms:title": "Mark 5:34 (World English Bible)",
+   "schema:url": {
+    "@id": "https://www.biblestudytools.com/web/mark/5-34.html"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/faith/s9",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-11-30"
+   },
+   "dcterms:publisher": "SainteBible.com",
+   "dcterms:title": "Galatians 5 (World English Bible)",
+   "schema:url": {
+    "@id": "https://www.saintebible.com/web/galatians/5.htm"
    }
   },
   {

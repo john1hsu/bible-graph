@@ -2103,6 +2103,81 @@
 <https://github.com/john1hsu/bible-graph/id/elijah> <https://github.com/john1hsu/bible-graph/ontology#level> "introductory" .
 <https://github.com/john1hsu/bible-graph/id/elijah> <https://github.com/john1hsu/bible-graph/ontology#memberOf> <https://github.com/john1hsu/bible-graph/id/israelites> .
 <https://github.com/john1hsu/bible-graph/id/elijah> <https://github.com/john1hsu/bible-graph/ontology#prefigures> <https://github.com/john1hsu/bible-graph/id/john-the-baptist> .
+<https://github.com/john1hsu/bible-graph/id/faith/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#StudyQuestion> .
+<https://github.com/john1hsu/bible-graph/id/faith/check/1> <http://www.w3.org/2000/01/rdf-schema#label> "What had God just promised Abram when Genesis 15:6 says he \"believed in Yahweh\"? What was he trusting, and what could he not yet see?" .
+<https://github.com/john1hsu/bible-graph/id/faith/check/1> <https://github.com/john1hsu/bible-graph/ontology#questionFor> <https://github.com/john1hsu/bible-graph/id/faith> .
+<https://github.com/john1hsu/bible-graph/id/faith/check/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#StudyQuestion> .
+<https://github.com/john1hsu/bible-graph/id/faith/check/2> <http://www.w3.org/2000/01/rdf-schema#label> "How do Paul (Romans 4:3-5) and James (James 2:21-24) each use Abraham? What question is each of them answering?" .
+<https://github.com/john1hsu/bible-graph/id/faith/check/2> <https://github.com/john1hsu/bible-graph/ontology#questionFor> <https://github.com/john1hsu/bible-graph/id/faith> .
+<https://github.com/john1hsu/bible-graph/id/faith/check/3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#StudyQuestion> .
+<https://github.com/john1hsu/bible-graph/id/faith/check/3> <http://www.w3.org/2000/01/rdf-schema#label> "Hebrews 11:1 calls faith \"assurance\" and \"proof\". Pick two people from Hebrews 11. What did their faith lead them to do?" .
+<https://github.com/john1hsu/bible-graph/id/faith/check/3> <https://github.com/john1hsu/bible-graph/ontology#questionFor> <https://github.com/john1hsu/bible-graph/id/faith> .
+<https://github.com/john1hsu/bible-graph/id/faith/check/4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#StudyQuestion> .
+<https://github.com/john1hsu/bible-graph/id/faith/check/4> <http://www.w3.org/2000/01/rdf-schema#label> "The father in Mark 9:24 says, \"I believe. Help my unbelief!\" What does it mean for you that such an honest prayer is recorded in Scripture?" .
+<https://github.com/john1hsu/bible-graph/id/faith/check/4> <https://github.com/john1hsu/bible-graph/ontology#questionFor> <https://github.com/john1hsu/bible-graph/id/faith> .
+<https://github.com/john1hsu/bible-graph/id/faith/check/5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#StudyQuestion> .
+<https://github.com/john1hsu/bible-graph/id/faith/check/5> <http://www.w3.org/2000/01/rdf-schema#label> "Galatians 5:6 speaks of \"faith working through love\". Where would people around you most need to see your faith at work this week?" .
+<https://github.com/john1hsu/bible-graph/id/faith/check/5> <https://github.com/john1hsu/bible-graph/ontology#questionFor> <https://github.com/john1hsu/bible-graph/id/faith> .
+<https://github.com/john1hsu/bible-graph/id/faith> <http://purl.org/dc/terms/created> "2026-11-30"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/faith> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Theme> .
+<https://github.com/john1hsu/bible-graph/id/faith> <http://www.w3.org/2000/01/rdf-schema#label> "Faith" .
+<https://github.com/john1hsu/bible-graph/id/faith> <http://www.w3.org/2004/02/skos/core#altLabel> "belief" .
+<https://github.com/john1hsu/bible-graph/id/faith> <http://www.w3.org/2004/02/skos/core#altLabel> "believing" .
+<https://github.com/john1hsu/bible-graph/id/faith> <http://www.w3.org/2004/02/skos/core#altLabel> "emunah" .
+<https://github.com/john1hsu/bible-graph/id/faith> <http://www.w3.org/2004/02/skos/core#altLabel> "faith in God" .
+<https://github.com/john1hsu/bible-graph/id/faith> <http://www.w3.org/2004/02/skos/core#altLabel> "pistis" .
+<https://github.com/john1hsu/bible-graph/id/faith> <http://www.w3.org/2004/02/skos/core#altLabel> "trust in God" .
+<https://github.com/john1hsu/bible-graph/id/faith> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/bible-graph/id/the-story-of-the-bible> .
+<https://github.com/john1hsu/bible-graph/id/faith> <http://www.w3.org/2004/02/skos/core#definition> "Trusting reliance on God and his promises, shown in faithful living: traced in Scripture from Abraham, who \"believed in Yahweh\" (Genesis 15:6), and Habakkuk's \"the righteous will live by his faith\" to Paul's teaching on faith, the \"cloud\" of Hebrews 11 and James's warning that faith without works is dead; Christians agree faith is God's gift and a living trust, but describe its relation to works and justification differently." .
+<https://github.com/john1hsu/bible-graph/id/faith> <http://www.w3.org/2004/02/skos/core#inScheme> <https://github.com/john1hsu/bible-graph/id/scheme/themes-and-theology> .
+<https://github.com/john1hsu/bible-graph/id/faith> <http://www.w3.org/2004/02/skos/core#prefLabel> "Faith" .
+<https://github.com/john1hsu/bible-graph/id/faith> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/abraham> .
+<https://github.com/john1hsu/bible-graph/id/faith> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/abrahamic-covenant> .
+<https://github.com/john1hsu/bible-graph/id/faith> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/binding-of-isaac> .
+<https://github.com/john1hsu/bible-graph/id/faith> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/catholic-church> .
+<https://github.com/john1hsu/bible-graph/id/faith> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/doubt> .
+<https://github.com/john1hsu/bible-graph/id/faith> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/eastern-orthodoxy> .
+<https://github.com/john1hsu/bible-graph/id/faith> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/lutheranism> .
+<https://github.com/john1hsu/bible-graph/id/faith> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/moses> .
+<https://github.com/john1hsu/bible-graph/id/faith> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/paul> .
+<https://github.com/john1hsu/bible-graph/id/faith> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/faith/s10> .
+<https://github.com/john1hsu/bible-graph/id/faith> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/faith/s11> .
+<https://github.com/john1hsu/bible-graph/id/faith> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/faith/s12> .
+<https://github.com/john1hsu/bible-graph/id/faith> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/faith/s13> .
+<https://github.com/john1hsu/bible-graph/id/faith> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/faith/s14> .
+<https://github.com/john1hsu/bible-graph/id/faith> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/faith/s15> .
+<https://github.com/john1hsu/bible-graph/id/faith> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/faith/s16> .
+<https://github.com/john1hsu/bible-graph/id/faith> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/faith/s1> .
+<https://github.com/john1hsu/bible-graph/id/faith> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/faith/s2> .
+<https://github.com/john1hsu/bible-graph/id/faith> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/faith/s3> .
+<https://github.com/john1hsu/bible-graph/id/faith> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/faith/s4> .
+<https://github.com/john1hsu/bible-graph/id/faith> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/faith/s5> .
+<https://github.com/john1hsu/bible-graph/id/faith> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/faith/s6> .
+<https://github.com/john1hsu/bible-graph/id/faith> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/faith/s7> .
+<https://github.com/john1hsu/bible-graph/id/faith> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/faith/s8> .
+<https://github.com/john1hsu/bible-graph/id/faith> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/faith/s9> .
+<https://github.com/john1hsu/bible-graph/id/faith> <https://github.com/john1hsu/bible-graph/ontology#basis> "varies-by-tradition" .
+<https://github.com/john1hsu/bible-graph/id/faith> <https://github.com/john1hsu/bible-graph/ontology#complements> <https://github.com/john1hsu/bible-graph/id/grace> .
+<https://github.com/john1hsu/bible-graph/id/faith> <https://github.com/john1hsu/bible-graph/ontology#complements> <https://github.com/john1hsu/bible-graph/id/justification> .
+<https://github.com/john1hsu/bible-graph/id/faith> <https://github.com/john1hsu/bible-graph/ontology#complements> <https://github.com/john1hsu/bible-graph/id/love> .
+<https://github.com/john1hsu/bible-graph/id/faith> <https://github.com/john1hsu/bible-graph/ontology#domain> "themes-and-theology" .
+<https://github.com/john1hsu/bible-graph/id/faith> <https://github.com/john1hsu/bible-graph/ontology#file> "articles/themes-and-theology/faith.md" .
+<https://github.com/john1hsu/bible-graph/id/faith> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Galatians 5:22" .
+<https://github.com/john1hsu/bible-graph/id/faith> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Galatians 5:6" .
+<https://github.com/john1hsu/bible-graph/id/faith> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Genesis 15:6" .
+<https://github.com/john1hsu/bible-graph/id/faith> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Habakkuk 2:4" .
+<https://github.com/john1hsu/bible-graph/id/faith> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Hebrews 11:1" .
+<https://github.com/john1hsu/bible-graph/id/faith> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Hebrews 11:17" .
+<https://github.com/john1hsu/bible-graph/id/faith> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Hebrews 11:6" .
+<https://github.com/john1hsu/bible-graph/id/faith> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Hebrews 11:8" .
+<https://github.com/john1hsu/bible-graph/id/faith> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "James 2:14-26" .
+<https://github.com/john1hsu/bible-graph/id/faith> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Mark 5:34" .
+<https://github.com/john1hsu/bible-graph/id/faith> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Mark 9:23-24" .
+<https://github.com/john1hsu/bible-graph/id/faith> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Romans 1:17" .
+<https://github.com/john1hsu/bible-graph/id/faith> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Romans 4:18-22" .
+<https://github.com/john1hsu/bible-graph/id/faith> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Romans 4:3-5" .
+<https://github.com/john1hsu/bible-graph/id/faith> <https://github.com/john1hsu/bible-graph/ontology#level> "introductory" .
+<https://github.com/john1hsu/bible-graph/id/faith> <https://github.com/john1hsu/bible-graph/ontology#studiedIn> <https://github.com/john1hsu/bible-graph/id/biblical-theology> .
 <https://github.com/john1hsu/bible-graph/id/forgiveness-in-the-bible/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#StudyQuestion> .
 <https://github.com/john1hsu/bible-graph/id/forgiveness-in-the-bible/check/1> <http://www.w3.org/2000/01/rdf-schema#label> "How does God describe himself to Moses in Exodus 34:6-7, and what does that tell us about where forgiveness begins?" .
 <https://github.com/john1hsu/bible-graph/id/forgiveness-in-the-bible/check/1> <https://github.com/john1hsu/bible-graph/ontology#questionFor> <https://github.com/john1hsu/bible-graph/id/forgiveness-in-the-bible> .
@@ -8989,6 +9064,102 @@
 <https://github.com/john1hsu/bible-graph/id/source/elijah/s9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
 <https://github.com/john1hsu/bible-graph/id/source/elijah/s9> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
 <https://github.com/john1hsu/bible-graph/id/source/elijah/s9> <https://schema.org/url> <https://www.bibliaparalela.com/web/matthew/17.htm> .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s10> <http://purl.org/dc/terms/date> "2026-11-30"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s10> <http://purl.org/dc/terms/publisher> "Bible Study Tools" .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s10> <http://purl.org/dc/terms/title> "Faith (Herbert L. Swartz, Baker's Evangelical Dictionary of Biblical Theology)" .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s10> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s10> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "reference-work" .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s10> <https://schema.org/url> <https://www.biblestudytools.com/dictionaries/bakers-evangelical-dictionary/faith.html> .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s11> <http://purl.org/dc/terms/date> "2026-11-30"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s11> <http://purl.org/dc/terms/publisher> "Bible Tools (Church of the Great God)" .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s11> <http://purl.org/dc/terms/title> "Faith (International Standard Bible Encyclopedia)" .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s11> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s11> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "reference-work" .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s11> <https://schema.org/url> <https://www.bibletools.org/index.cfm/fuseaction/Def.show/RTD/ISBE/ID/3349> .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s12> <http://purl.org/dc/terms/date> "2026-11-30"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s12> <http://purl.org/dc/terms/publisher> "Church Life Journal, McGrath Institute for Church Life, University of Notre Dame" .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s12> <http://purl.org/dc/terms/title> "Why Is Faith Dead Without Works? (Addison Hodges Hart)" .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s12> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s12> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "academic" .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s12> <https://schema.org/url> <https://churchlifejournal.nd.edu/articles/why-is-faith-dead-without-works/> .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s13> <http://purl.org/dc/terms/date> "2026-11-30"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s13> <http://purl.org/dc/terms/publisher> "The Holy See" .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s13> <http://purl.org/dc/terms/title> "Catechism of the Catholic Church, 153-165 (The Characteristics of Faith)" .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s13> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s13> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "confessional" .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s13> <https://schema.org/url> <https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_three/article_1/iii_the_characteristics_of_faith.html> .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s14> <http://purl.org/dc/terms/date> "2026-11-30"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s14> <http://purl.org/dc/terms/publisher> "Concordia Publishing House (The Book of Concord)" .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s14> <http://purl.org/dc/terms/title> "Augsburg Confession, Article XX (Good Works)" .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s14> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s14> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "confessional" .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s14> <https://schema.org/url> <https://bookofconcord.cph.org/en/augsburg-confession/chief_articles/article_xx> .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s15> <http://purl.org/dc/terms/date> "2026-11-30"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s15> <http://purl.org/dc/terms/publisher> "Orthodox Church in America" .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s15> <http://purl.org/dc/terms/title> "The Orthodox Faith, Volume I - Letters of Saint James" .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s15> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s15> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "confessional" .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s15> <https://schema.org/url> <https://www.oca.org/orthodoxy/the-orthodox-faith/doctrine-scripture/new-testament/letters-of-saint-james> .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s16> <http://purl.org/dc/terms/date> "2026-11-30"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s16> <http://purl.org/dc/terms/publisher> "Orthodox Church in America" .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s16> <http://purl.org/dc/terms/title> "Salvation Is Indeed By Grace (Fr. John Breck)" .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s16> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s16> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "community" .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s16> <https://schema.org/url> <https://www.oca.org/reflections/fr.-john-breck/salvation-is-indeed-by-grace> .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s1> <http://purl.org/dc/terms/date> "2026-11-30"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s1> <http://purl.org/dc/terms/publisher> "Bible Hub" .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s1> <http://purl.org/dc/terms/title> "Genesis 15:6 (World English Bible, King James Version and other translations)" .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s1> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s1> <https://schema.org/url> <https://biblehub.com/multi/genesis/15-6.htm> .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s2> <http://purl.org/dc/terms/date> "2026-11-30"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s2> <http://purl.org/dc/terms/publisher> "Bible Hub" .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s2> <http://purl.org/dc/terms/title> "Habakkuk 2:4 (World English Bible, King James Version, American Standard Version and other translations)" .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s2> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s2> <https://schema.org/url> <https://biblehub.com/multi/habakkuk/2-4.htm> .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s3> <http://purl.org/dc/terms/date> "2026-11-30"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s3> <http://purl.org/dc/terms/publisher> "Bible Hub" .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s3> <http://purl.org/dc/terms/title> "Romans 4 (World English Bible)" .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s3> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s3> <https://schema.org/url> <https://biblehub.com/web/romans/4.htm> .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s4> <http://purl.org/dc/terms/date> "2026-11-30"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s4> <http://purl.org/dc/terms/publisher> "Bible Hub" .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s4> <http://purl.org/dc/terms/title> "Romans 1:17 (American Standard Version)" .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s4> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s4> <https://schema.org/url> <https://biblehub.com/asv/romans/1-17.htm> .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s5> <http://purl.org/dc/terms/date> "2026-11-30"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s5> <http://purl.org/dc/terms/publisher> "Bible Hub" .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s5> <http://purl.org/dc/terms/title> "Hebrews 11 (World English Bible)" .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s5> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s5> <https://schema.org/url> <https://biblehub.com/web/hebrews/11.htm> .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s6> <http://purl.org/dc/terms/date> "2026-11-30"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s6> <http://purl.org/dc/terms/publisher> "Bible Hub" .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s6> <http://purl.org/dc/terms/title> "James 2 (World English Bible)" .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s6> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s6> <https://schema.org/url> <https://biblehub.com/web/james/2.htm> .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s7> <http://purl.org/dc/terms/date> "2026-11-30"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s7> <http://purl.org/dc/terms/publisher> "Bible Study Tools" .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s7> <http://purl.org/dc/terms/title> "Mark 9:24 (World English Bible)" .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s7> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s7> <https://schema.org/url> <https://www.biblestudytools.com/web/mark/9-24.html> .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s8> <http://purl.org/dc/terms/date> "2026-11-30"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s8> <http://purl.org/dc/terms/publisher> "Bible Study Tools" .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s8> <http://purl.org/dc/terms/title> "Mark 5:34 (World English Bible)" .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s8> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s8> <https://schema.org/url> <https://www.biblestudytools.com/web/mark/5-34.html> .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s9> <http://purl.org/dc/terms/date> "2026-11-30"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s9> <http://purl.org/dc/terms/publisher> "SainteBible.com" .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s9> <http://purl.org/dc/terms/title> "Galatians 5 (World English Bible)" .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s9> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+<https://github.com/john1hsu/bible-graph/id/source/faith/s9> <https://schema.org/url> <https://www.saintebible.com/web/galatians/5.htm> .
 <https://github.com/john1hsu/bible-graph/id/source/forgiveness-in-the-bible/s10> <http://purl.org/dc/terms/date> "2026-11-16"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://github.com/john1hsu/bible-graph/id/source/forgiveness-in-the-bible/s10> <http://purl.org/dc/terms/publisher> "Bible Hub" .
 <https://github.com/john1hsu/bible-graph/id/source/forgiveness-in-the-bible/s10> <http://purl.org/dc/terms/title> "Romans 12 (World English Bible)" .

@@ -26,6 +26,7 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 - **Genesis 15:1-18** — [Abraham](../articles/old-testament-people/abraham.md) (Person)
 - **Genesis 15:1-21** — [Abrahamic Covenant](../articles/themes-and-theology/abrahamic-covenant.md) (Covenant)
 - **Genesis 15:5-6** — [Genesis](../articles/old-testament-books/genesis.md) (Book)
+- **Genesis 15:6** — [Faith](../articles/themes-and-theology/faith.md) (Theme)
 - **Genesis 16:1-16** — [Abraham](../articles/old-testament-people/abraham.md) (Person)
 - **Genesis 17:1-19** — [Abraham](../articles/old-testament-people/abraham.md) (Person)
 - **Genesis 17:1-27** — [Abrahamic Covenant](../articles/themes-and-theology/abrahamic-covenant.md) (Covenant)
@@ -468,6 +469,7 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 ## Habakkuk
 
 - **Habakkuk 1:2-4** — [Suffering and Lament](../articles/living-the-word/suffering-and-lament.md) (LifeSituation)
+- **Habakkuk 2:4** — [Faith](../articles/themes-and-theology/faith.md) (Theme)
 
 ## Haggai
 
@@ -618,6 +620,7 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 - **Mark 4:35-41** — [Inductive Bible Study](../articles/study-practices/inductive-bible-study.md) (Practice)
 - **Mark 4:39** — [Gospel of Mark](../articles/new-testament-books/gospel-of-mark.md) (Book)
 - **Mark 5:22** — [Synagogue](../articles/background-and-culture/synagogue.md) (Place)
+- **Mark 5:34** — [Faith](../articles/themes-and-theology/faith.md) (Theme)
 - **Mark 6:1-6** — [The Nazareth Sermon](../articles/life-and-teachings-of-jesus/nazareth-sermon.md) (Passage)
 - **Mark 6:3** — [Antiquities of the Jews](../articles/manuscripts-translations-and-archaeology/antiquities-of-the-jews.md) (Work)
 - **Mark 6:3** — [Jesus](../articles/life-and-teachings-of-jesus/jesus.md) (Person)
@@ -629,6 +632,7 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 - **Mark 8:27-31** — [The Public Ministry of Jesus](../articles/events-and-timeline/public-ministry-of-jesus.md) (Period)
 - **Mark 8:27-38** — [Gospel of Mark](../articles/new-testament-books/gospel-of-mark.md) (Book)
 - **Mark 9:7** — [Gospel of Mark](../articles/new-testament-books/gospel-of-mark.md) (Book)
+- **Mark 9:23-24** — [Faith](../articles/themes-and-theology/faith.md) (Theme)
 - **Mark 9:31** — [Gospel of Mark](../articles/new-testament-books/gospel-of-mark.md) (Book)
 - **Mark 10:17-22** — [Money and Generosity](../articles/living-the-word/money-and-generosity.md) (LifeSituation)
 - **Mark 10:33-45** — [Gospel of Mark](../articles/new-testament-books/gospel-of-mark.md) (Book)
@@ -893,12 +897,15 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 
 - **Romans 1:3** — [David](../articles/old-testament-people/david.md) (Person)
 - **Romans 1:16-17** — [Lutheranism](../articles/interpretation/lutheranism.md) (Tradition)
+- **Romans 1:17** — [Faith](../articles/themes-and-theology/faith.md) (Theme)
 - **Romans 1:19-20** — [Paul at the Areopagus](../articles/key-passages/paul-at-the-areopagus.md) (Passage)
 - **Romans 3:21-28** — [Lutheranism](../articles/interpretation/lutheranism.md) (Tradition)
 - **Romans 3:24** — [Grace](../articles/themes-and-theology/grace.md) (Theme)
 - **Romans 4:1-22** — [Abraham](../articles/old-testament-people/abraham.md) (Person)
 - **Romans 4:3** — [Genesis](../articles/old-testament-books/genesis.md) (Book)
+- **Romans 4:3-5** — [Faith](../articles/themes-and-theology/faith.md) (Theme)
 - **Romans 4:9-17** — [Abrahamic Covenant](../articles/themes-and-theology/abrahamic-covenant.md) (Covenant)
+- **Romans 4:18-22** — [Faith](../articles/themes-and-theology/faith.md) (Theme)
 - **Romans 5:20-21** — [Grace](../articles/themes-and-theology/grace.md) (Theme)
 - **Romans 6:1-2** — [Grace](../articles/themes-and-theology/grace.md) (Theme)
 - **Romans 6:3-4** — [Lutheranism](../articles/interpretation/lutheranism.md) (Tradition)
@@ -971,7 +978,9 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 - **Galatians 3:17-25** — [Mosaic Covenant](../articles/themes-and-theology/mosaic-covenant.md) (Covenant)
 - **Galatians 3:29** — [Abrahamic Covenant](../articles/themes-and-theology/abrahamic-covenant.md) (Covenant)
 - **Galatians 4:25-26** — [Jerusalem](../articles/places-and-geography/jerusalem.md) (Place)
+- **Galatians 5:6** — [Faith](../articles/themes-and-theology/faith.md) (Theme)
 - **Galatians 5:13-15** — [Loving Your Neighbor](../articles/living-the-word/loving-your-neighbor.md) (LifeSituation)
+- **Galatians 5:22** — [Faith](../articles/themes-and-theology/faith.md) (Theme)
 
 ## Ephesians
 
@@ -1041,7 +1050,11 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 - **Hebrews 8:6-13** — [New Testament](../articles/bible-basics/new-testament.md) (Collection)
 - **Hebrews 8:8-13** — [Book of Jeremiah](../articles/old-testament-books/book-of-jeremiah.md) (Book)
 - **Hebrews 10:5-7** — [Septuagint](../articles/manuscripts-translations-and-archaeology/septuagint.md) (Translation)
+- **Hebrews 11:1** — [Faith](../articles/themes-and-theology/faith.md) (Theme)
+- **Hebrews 11:6** — [Faith](../articles/themes-and-theology/faith.md) (Theme)
+- **Hebrews 11:8** — [Faith](../articles/themes-and-theology/faith.md) (Theme)
 - **Hebrews 11:8-19** — [Abraham](../articles/old-testament-people/abraham.md) (Person)
+- **Hebrews 11:17** — [Faith](../articles/themes-and-theology/faith.md) (Theme)
 - **Hebrews 11:17-19** — [The Binding of Isaac](../articles/key-passages/binding-of-isaac.md) (Passage)
 - **Hebrews 11:23-29** — [Moses](../articles/old-testament-people/moses.md) (Person)
 - **Hebrews 12:18-24** — [The Giving of the Law at Sinai](../articles/events-and-timeline/giving-of-the-law-at-sinai.md) (Event)
@@ -1053,6 +1066,7 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 - **James 1:22-25** — [Inductive Bible Study](../articles/study-practices/inductive-bible-study.md) (Practice)
 - **James 2:1-9** — [Loving Your Neighbor](../articles/living-the-word/loving-your-neighbor.md) (LifeSituation)
 - **James 2:2** — [Synagogue](../articles/background-and-culture/synagogue.md) (Place)
+- **James 2:14-26** — [Faith](../articles/themes-and-theology/faith.md) (Theme)
 - **James 2:19** — [The Shema](../articles/key-passages/shema.md) (Passage)
 - **James 2:21-23** — [The Binding of Isaac](../articles/key-passages/binding-of-isaac.md) (Passage)
 - **James 2:21-24** — [Abraham](../articles/old-testament-people/abraham.md) (Person)

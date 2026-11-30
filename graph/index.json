@@ -3963,6 +3963,134 @@
   ]
  },
  {
+  "id": "bg:faith",
+  "title": "Faith",
+  "aliases": [
+   "faith in God",
+   "belief",
+   "believing",
+   "trust in God",
+   "pistis",
+   "emunah"
+  ],
+  "type": "Theme",
+  "domain": "themes-and-theology",
+  "level": "introductory",
+  "basis": "varies-by-tradition",
+  "file": "articles/themes-and-theology/faith.md",
+  "created": "2026-11-30",
+  "summary": "Trusting reliance on God and his promises, shown in faithful living: traced in Scripture from Abraham, who \"believed in Yahweh\" (Genesis 15:6), and Habakkuk's \"the righteous will live by his faith\" to Paul's teaching on faith, the \"cloud\" of Hebrews 11 and James's warning that faith without works is dead; Christians agree faith is God's gift and a living trust, but describe its relation to works and justification differently.",
+  "edges": [
+   {
+    "predicate": "skos:broader",
+    "object": "bg:the-story-of-the-bible"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:abraham"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:abrahamic-covenant"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:binding-of-isaac"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:moses"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:paul"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:doubt"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:catholic-church"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:lutheranism"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:eastern-orthodoxy"
+   },
+   {
+    "predicate": "bgo:complements",
+    "object": "bg:grace",
+    "source": "s14",
+    "confidence": "high"
+   },
+   {
+    "predicate": "bgo:complements",
+    "object": "bg:justification",
+    "source": "s3",
+    "confidence": "high"
+   },
+   {
+    "predicate": "bgo:complements",
+    "object": "bg:love",
+    "source": "s9",
+    "confidence": "high"
+   },
+   {
+    "predicate": "bgo:studiedIn",
+    "object": "bg:biblical-theology",
+    "source": "s10",
+    "confidence": "medium"
+   }
+  ],
+  "references": [
+   "Genesis 15:6",
+   "Habakkuk 2:4",
+   "Romans 1:17",
+   "Romans 4:3-5",
+   "Romans 4:18-22",
+   "Hebrews 11:1",
+   "Hebrews 11:6",
+   "Hebrews 11:8",
+   "Hebrews 11:17",
+   "James 2:14-26",
+   "Mark 5:34",
+   "Mark 9:23-24",
+   "Galatians 5:6",
+   "Galatians 5:22"
+  ],
+  "studyQuestions": [
+   "What had God just promised Abram when Genesis 15:6 says he \"believed in Yahweh\"? What was he trusting, and what could he not yet see?",
+   "How do Paul (Romans 4:3-5) and James (James 2:21-24) each use Abraham? What question is each of them answering?",
+   "Hebrews 11:1 calls faith \"assurance\" and \"proof\". Pick two people from Hebrews 11. What did their faith lead them to do?",
+   "The father in Mark 9:24 says, \"I believe. Help my unbelief!\" What does it mean for you that such an honest prayer is recorded in Scripture?",
+   "Galatians 5:6 speaks of \"faith working through love\". Where would people around you most need to see your faith at work this week?"
+  ],
+  "steps": [],
+  "example": null,
+  "source_urls": [
+   "https://biblehub.com/multi/genesis/15-6.htm",
+   "https://biblehub.com/multi/habakkuk/2-4.htm",
+   "https://biblehub.com/web/romans/4.htm",
+   "https://biblehub.com/asv/romans/1-17.htm",
+   "https://biblehub.com/web/hebrews/11.htm",
+   "https://biblehub.com/web/james/2.htm",
+   "https://www.biblestudytools.com/web/mark/9-24.html",
+   "https://www.biblestudytools.com/web/mark/5-34.html",
+   "https://www.saintebible.com/web/galatians/5.htm",
+   "https://www.biblestudytools.com/dictionaries/bakers-evangelical-dictionary/faith.html",
+   "https://www.bibletools.org/index.cfm/fuseaction/Def.show/RTD/ISBE/ID/3349",
+   "https://churchlifejournal.nd.edu/articles/why-is-faith-dead-without-works/",
+   "https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_three/article_1/iii_the_characteristics_of_faith.html",
+   "https://bookofconcord.cph.org/en/augsburg-confession/chief_articles/article_xx",
+   "https://www.oca.org/orthodoxy/the-orthodox-faith/doctrine-scripture/new-testament/letters-of-saint-james",
+   "https://www.oca.org/reflections/fr.-john-breck/salvation-is-indeed-by-grace"
+  ]
+ },
+ {
   "id": "bg:forgiveness-in-the-bible",
   "title": "Forgiveness in the Bible",
   "aliases": [

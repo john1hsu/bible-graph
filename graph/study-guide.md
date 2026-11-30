@@ -1130,6 +1130,17 @@ Study questions:
 - Galatians 3:17 says the law, coming 430 years later, cannot cancel the promise. What difference does it make that God's promise came first?
 - Hebrews 6:13-18 says God bound himself with an oath so that his people would have "strong encouragement". Which of God's promises do you find hardest to rest on, and how might Abraham's story help?
 
+### [Faith](../articles/themes-and-theology/faith.md) — Theme
+
+Read: Genesis 15:6; Habakkuk 2:4; Romans 1:17; Romans 4:3-5; Romans 4:18-22; Hebrews 11:1; Hebrews 11:6; Hebrews 11:8; Hebrews 11:17; James 2:14-26; Mark 5:34; Mark 9:23-24; Galatians 5:6; Galatians 5:22
+
+Study questions:
+- What had God just promised Abram when Genesis 15:6 says he "believed in Yahweh"? What was he trusting, and what could he not yet see?
+- How do Paul (Romans 4:3-5) and James (James 2:21-24) each use Abraham? What question is each of them answering?
+- Hebrews 11:1 calls faith "assurance" and "proof". Pick two people from Hebrews 11. What did their faith lead them to do?
+- The father in Mark 9:24 says, "I believe. Help my unbelief!" What does it mean for you that such an honest prayer is recorded in Scripture?
+- Galatians 5:6 speaks of "faith working through love". Where would people around you most need to see your faith at work this week?
+
 ### [Grace](../articles/themes-and-theology/grace.md) — Theme
 
 Read: Genesis 6:8; Exodus 34:6; John 1:17; Romans 3:24; Romans 5:20-21; Romans 6:1-2; Romans 6:14-15; Ephesians 2:8-10; Titus 2:11-14; 2 Corinthians 12:9; 2 Peter 1:4
