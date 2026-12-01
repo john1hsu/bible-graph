@@ -1048,6 +1048,163 @@
   ]
  },
  {
+  "id": "bg:baptism-of-jesus",
+  "title": "Baptism of Jesus",
+  "aliases": [
+   "the Baptism of the Lord",
+   "the Baptism of Christ",
+   "Theophany",
+   "Jesus' baptism in the Jordan"
+  ],
+  "type": "Event",
+  "domain": "life-and-teachings-of-jesus",
+  "level": "introductory",
+  "basis": "debated",
+  "file": "articles/life-and-teachings-of-jesus/baptism-of-jesus.md",
+  "created": "2026-12-01",
+  "summary": "Jesus' baptism by John in the Jordan River, told in Matthew, Mark and Luke and attested in John, when the heavens opened, the Spirit came down on him like a dove and a voice from heaven called him God's beloved Son; it opens his public ministry and is celebrated by Christians as a revelation of the Father, the Son and the Spirit.",
+  "edges": [
+   {
+    "predicate": "skos:broader",
+    "object": "bg:jesus"
+   },
+   {
+    "predicate": "skos:broader",
+    "object": "bg:public-ministry-of-jesus"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:john-the-baptist"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:jordan-river"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:gospel-of-mark"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:gospel-of-matthew"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:gospel-of-luke"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:baptism"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:book-of-isaiah"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:nazareth-sermon"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:calling-of-the-first-disciples"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:binding-of-isaac"
+   },
+   {
+    "predicate": "bgo:requires",
+    "object": "bg:john-the-baptist"
+   },
+   {
+    "predicate": "bgo:features",
+    "object": "bg:jesus",
+    "source": "s1",
+    "confidence": "high"
+   },
+   {
+    "predicate": "bgo:features",
+    "object": "bg:john-the-baptist",
+    "source": "s1",
+    "confidence": "high"
+   },
+   {
+    "predicate": "bgo:occurredAt",
+    "object": "bg:jordan-river",
+    "source": "s1",
+    "confidence": "high"
+   },
+   {
+    "predicate": "bgo:occurredDuring",
+    "object": "bg:public-ministry-of-jesus",
+    "source": "s11",
+    "confidence": "high"
+   },
+   {
+    "predicate": "bgo:precedes",
+    "object": "bg:temptation-of-jesus",
+    "source": "s1",
+    "confidence": "high"
+   },
+   {
+    "predicate": "bgo:fulfills",
+    "object": "bg:suffering-servant",
+    "source": "s11",
+    "confidence": "medium"
+   },
+   {
+    "predicate": "bgo:illustrates",
+    "object": "bg:holy-spirit",
+    "source": "s2",
+    "confidence": "high"
+   },
+   {
+    "predicate": "bgo:illustrates",
+    "object": "bg:trinity",
+    "source": "s12",
+    "confidence": "medium"
+   },
+   {
+    "predicate": "bgo:illustrates",
+    "object": "bg:baptism",
+    "source": "s11",
+    "confidence": "medium"
+   }
+  ],
+  "references": [
+   "Mark 1:4-13",
+   "Matthew 3:13-17",
+   "Luke 3:21-23",
+   "John 1:29-34",
+   "Isaiah 42:1",
+   "Psalm 2:7"
+  ],
+  "studyQuestions": [
+   "Read Mark 1:9-11 and Luke 3:21-22. What three things happen as (or after) Jesus is baptized, and what extra detail does Luke give about what Jesus was doing?",
+   "Why does John try to stop Jesus in Matthew 3:14, and how does Jesus answer him in Matthew 3:15?",
+   "The Fourth Gospel never narrates the baptism itself. What does John the Baptist testify he saw in John 1:32-34, and what does he call Jesus in John 1:29?",
+   "Compare the heavenly voice with Psalm 2:7 and Isaiah 42:1. What does each Old Testament text add to our picture of who Jesus is?",
+   "Jesus stood in the water among people confessing their sins. What does that tell you about the kind of Saviour he chose to be, and how might it shape the way your church welcomes people?"
+  ],
+  "steps": [],
+  "example": null,
+  "source_urls": [
+   "https://biblehub.com/web/mark/1.htm",
+   "https://biblehub.com/web/luke/3.htm",
+   "https://www.esv.org/Matthew+3:13–17;Mark+1:9–13;Luke+3:21–22;Luke+4:1–13;John+1:29–34/",
+   "https://www.biblegateway.com/verse/en/Matthew%203:15",
+   "https://www.biblegateway.com/verse/en/John_1:29",
+   "https://biblehub.com/web/isaiah/42.htm",
+   "https://www.biblegateway.com/verse/en/Psalm%202:7",
+   "https://www.bibleodyssey.org/passages/main-articles/the-baptism-of-jesus",
+   "https://www.newadvent.org/cathen/05504c.htm",
+   "https://www.britannica.com/topic/Feast-of-Baptism-of-Christ",
+   "https://www.catholicculture.org/culture/library/catechism/index.cfm?recnum=2255",
+   "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-church-year/epiphany",
+   "https://www.biola.edu/blogs/good-book-blog/2018/the-baptism-of-jesus"
+  ]
+ },
+ {
   "id": "bg:barnabas",
   "title": "Barnabas",
   "aliases": [
@@ -4985,6 +5142,12 @@
    {
     "predicate": "bgo:features",
     "object": "bg:calling-of-the-first-disciples",
+    "source": "s1",
+    "confidence": "high"
+   },
+   {
+    "predicate": "bgo:features",
+    "object": "bg:baptism-of-jesus",
     "source": "s1",
     "confidence": "high"
    },

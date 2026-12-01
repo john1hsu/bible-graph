@@ -636,6 +636,22 @@
 <https://github.com/john1hsu/bible-graph/id/suffering-servant#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/suffering-servant/s13> .
 <https://github.com/john1hsu/bible-graph/id/suffering-servant#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/suffering-servant/s14> .
 <https://github.com/john1hsu/bible-graph/id/suffering-servant#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/suffering-servant/s15> .
+<https://github.com/john1hsu/bible-graph/id/baptism-of-jesus#graph> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Entity> .
+<https://github.com/john1hsu/bible-graph/id/baptism-of-jesus#graph> <http://purl.org/dc/terms/subject> <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> .
+<https://github.com/john1hsu/bible-graph/id/baptism-of-jesus#graph> <http://purl.org/dc/terms/source> "https://github.com/john1hsu/bible-graph/blob/main/articles/life-and-teachings-of-jesus/baptism-of-jesus.md" .
+<https://github.com/john1hsu/bible-graph/id/baptism-of-jesus#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s1> .
+<https://github.com/john1hsu/bible-graph/id/baptism-of-jesus#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s2> .
+<https://github.com/john1hsu/bible-graph/id/baptism-of-jesus#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s3> .
+<https://github.com/john1hsu/bible-graph/id/baptism-of-jesus#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s4> .
+<https://github.com/john1hsu/bible-graph/id/baptism-of-jesus#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s5> .
+<https://github.com/john1hsu/bible-graph/id/baptism-of-jesus#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s6> .
+<https://github.com/john1hsu/bible-graph/id/baptism-of-jesus#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s7> .
+<https://github.com/john1hsu/bible-graph/id/baptism-of-jesus#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s8> .
+<https://github.com/john1hsu/bible-graph/id/baptism-of-jesus#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s9> .
+<https://github.com/john1hsu/bible-graph/id/baptism-of-jesus#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s10> .
+<https://github.com/john1hsu/bible-graph/id/baptism-of-jesus#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s11> .
+<https://github.com/john1hsu/bible-graph/id/baptism-of-jesus#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s12> .
+<https://github.com/john1hsu/bible-graph/id/baptism-of-jesus#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s13> .
 <https://github.com/john1hsu/bible-graph/id/calling-of-the-first-disciples#graph> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Entity> .
 <https://github.com/john1hsu/bible-graph/id/calling-of-the-first-disciples#graph> <http://purl.org/dc/terms/subject> <https://github.com/john1hsu/bible-graph/id/calling-of-the-first-disciples> .
 <https://github.com/john1hsu/bible-graph/id/calling-of-the-first-disciples#graph> <http://purl.org/dc/terms/source> "https://github.com/john1hsu/bible-graph/blob/main/articles/life-and-teachings-of-jesus/calling-of-the-first-disciples.md" .
@@ -7508,6 +7524,157 @@
   <https://github.com/john1hsu/bible-graph/id/suffering-servant> <https://github.com/john1hsu/bible-graph/ontology#teaches> <https://github.com/john1hsu/bible-graph/id/atonement> .
 }
 
+<https://github.com/john1hsu/bible-graph/id/baptism-of-jesus#graph> {
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#StudyQuestion> .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus/check/1> <http://www.w3.org/2000/01/rdf-schema#label> "Read Mark 1:9-11 and Luke 3:21-22. What three things happen as (or after) Jesus is baptized, and what extra detail does Luke give about what Jesus was doing?" .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus/check/1> <https://github.com/john1hsu/bible-graph/ontology#questionFor> <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus/check/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#StudyQuestion> .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus/check/2> <http://www.w3.org/2000/01/rdf-schema#label> "Why does John try to stop Jesus in Matthew 3:14, and how does Jesus answer him in Matthew 3:15?" .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus/check/2> <https://github.com/john1hsu/bible-graph/ontology#questionFor> <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus/check/3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#StudyQuestion> .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus/check/3> <http://www.w3.org/2000/01/rdf-schema#label> "The Fourth Gospel never narrates the baptism itself. What does John the Baptist testify he saw in John 1:32-34, and what does he call Jesus in John 1:29?" .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus/check/3> <https://github.com/john1hsu/bible-graph/ontology#questionFor> <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus/check/4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#StudyQuestion> .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus/check/4> <http://www.w3.org/2000/01/rdf-schema#label> "Compare the heavenly voice with Psalm 2:7 and Isaiah 42:1. What does each Old Testament text add to our picture of who Jesus is?" .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus/check/4> <https://github.com/john1hsu/bible-graph/ontology#questionFor> <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus/check/5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#StudyQuestion> .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus/check/5> <http://www.w3.org/2000/01/rdf-schema#label> "Jesus stood in the water among people confessing their sins. What does that tell you about the kind of Saviour he chose to be, and how might it shape the way your church welcomes people?" .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus/check/5> <https://github.com/john1hsu/bible-graph/ontology#questionFor> <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <http://purl.org/dc/terms/created> "2026-12-01"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Event> .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <http://www.w3.org/2000/01/rdf-schema#label> "Baptism of Jesus" .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <http://www.w3.org/2004/02/skos/core#altLabel> "Jesus' baptism in the Jordan" .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <http://www.w3.org/2004/02/skos/core#altLabel> "Theophany" .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <http://www.w3.org/2004/02/skos/core#altLabel> "the Baptism of Christ" .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <http://www.w3.org/2004/02/skos/core#altLabel> "the Baptism of the Lord" .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/bible-graph/id/jesus> .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/bible-graph/id/public-ministry-of-jesus> .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <http://www.w3.org/2004/02/skos/core#definition> "Jesus' baptism by John in the Jordan River, told in Matthew, Mark and Luke and attested in John, when the heavens opened, the Spirit came down on him like a dove and a voice from heaven called him God's beloved Son; it opens his public ministry and is celebrated by Christians as a revelation of the Father, the Son and the Spirit." .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <http://www.w3.org/2004/02/skos/core#inScheme> <https://github.com/john1hsu/bible-graph/id/scheme/life-and-teachings-of-jesus> .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <http://www.w3.org/2004/02/skos/core#prefLabel> "Baptism of Jesus" .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/baptism> .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/binding-of-isaac> .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/book-of-isaiah> .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/calling-of-the-first-disciples> .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/gospel-of-luke> .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/gospel-of-mark> .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/gospel-of-matthew> .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/john-the-baptist> .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/jordan-river> .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/nazareth-sermon> .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s10> .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s11> .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s12> .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s13> .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s1> .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s2> .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s3> .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s4> .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s5> .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s6> .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s7> .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s8> .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s9> .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <https://github.com/john1hsu/bible-graph/ontology#basis> "debated" .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <https://github.com/john1hsu/bible-graph/ontology#domain> "life-and-teachings-of-jesus" .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <https://github.com/john1hsu/bible-graph/ontology#features> <https://github.com/john1hsu/bible-graph/id/jesus> .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <https://github.com/john1hsu/bible-graph/ontology#features> <https://github.com/john1hsu/bible-graph/id/john-the-baptist> .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <https://github.com/john1hsu/bible-graph/ontology#file> "articles/life-and-teachings-of-jesus/baptism-of-jesus.md" .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <https://github.com/john1hsu/bible-graph/ontology#fulfills> <https://github.com/john1hsu/bible-graph/id/suffering-servant> .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <https://github.com/john1hsu/bible-graph/ontology#illustrates> <https://github.com/john1hsu/bible-graph/id/baptism> .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <https://github.com/john1hsu/bible-graph/ontology#illustrates> <https://github.com/john1hsu/bible-graph/id/holy-spirit> .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <https://github.com/john1hsu/bible-graph/ontology#illustrates> <https://github.com/john1hsu/bible-graph/id/trinity> .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Isaiah 42:1" .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "John 1:29-34" .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Luke 3:21-23" .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Mark 1:4-13" .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Matthew 3:13-17" .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Psalm 2:7" .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <https://github.com/john1hsu/bible-graph/ontology#level> "introductory" .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <https://github.com/john1hsu/bible-graph/ontology#occurredAt> <https://github.com/john1hsu/bible-graph/id/jordan-river> .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <https://github.com/john1hsu/bible-graph/ontology#occurredDuring> <https://github.com/john1hsu/bible-graph/id/public-ministry-of-jesus> .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <https://github.com/john1hsu/bible-graph/ontology#precedes> <https://github.com/john1hsu/bible-graph/id/temptation-of-jesus> .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <https://github.com/john1hsu/bible-graph/ontology#requires> <https://github.com/john1hsu/bible-graph/id/john-the-baptist> .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s10> <http://purl.org/dc/terms/date> "2026-12-01"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s10> <http://purl.org/dc/terms/publisher> "Encyclopaedia Britannica" .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s10> <http://purl.org/dc/terms/title> "Feast of Baptism of Christ" .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s10> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s10> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "encyclopedia" .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s10> <https://schema.org/url> <https://www.britannica.com/topic/Feast-of-Baptism-of-Christ> .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s11> <http://purl.org/dc/terms/date> "2026-12-01"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s11> <http://purl.org/dc/terms/publisher> "Catholic Culture (USCCB English translation)" .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s11> <http://purl.org/dc/terms/title> "Catechism of the Catholic Church 535-537: The baptism of Jesus" .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s11> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s11> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "confessional" .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s11> <https://schema.org/url> <https://www.catholicculture.org/culture/library/catechism/index.cfm?recnum=2255> .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s12> <http://purl.org/dc/terms/date> "2026-12-01"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s12> <http://purl.org/dc/terms/publisher> "Orthodox Church in America" .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s12> <http://purl.org/dc/terms/title> "Epiphany (The Orthodox Faith, Volume II: Worship, The Church Year)" .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s12> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s12> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "confessional" .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s12> <https://schema.org/url> <https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-church-year/epiphany> .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s13> <http://purl.org/dc/terms/date> "2026-12-01"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s13> <http://purl.org/dc/terms/publisher> "The Good Book Blog, Talbot School of Theology, Biola University" .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s13> <http://purl.org/dc/terms/title> "Life of Jesus, Part Two: The Baptism of Jesus (Matthew Williams)" .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s13> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s13> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "academic" .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s13> <https://schema.org/url> <https://www.biola.edu/blogs/good-book-blog/2018/the-baptism-of-jesus> .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s1> <http://purl.org/dc/terms/date> "2026-12-01"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s1> <http://purl.org/dc/terms/publisher> "Bible Hub" .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s1> <http://purl.org/dc/terms/title> "Mark 1 (World English Bible)" .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s1> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s1> <https://schema.org/url> <https://biblehub.com/web/mark/1.htm> .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s2> <http://purl.org/dc/terms/date> "2026-12-01"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s2> <http://purl.org/dc/terms/publisher> "Bible Hub" .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s2> <http://purl.org/dc/terms/title> "Luke 3 (World English Bible)" .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s2> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s2> <https://schema.org/url> <https://biblehub.com/web/luke/3.htm> .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s3> <http://purl.org/dc/terms/date> "2026-12-01"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s3> <http://purl.org/dc/terms/publisher> "Crossway (ESV.org)" .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s3> <http://purl.org/dc/terms/title> "Matthew 3:13-17; Mark 1:9-13; Luke 3:21-22; Luke 4:1-13; John 1:29-34 (English Standard Version)" .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s3> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s3> <https://schema.org/url> <https://www.esv.org/Matthew+3:13–17;Mark+1:9–13;Luke+3:21–22;Luke+4:1–13;John+1:29–34/> .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s4> <http://purl.org/dc/terms/date> "2026-12-01"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s4> <http://purl.org/dc/terms/publisher> "Bible Gateway" .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s4> <http://purl.org/dc/terms/title> "Matthew 3:15 (World English Bible, KJV, ASV and other versions)" .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s4> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s4> <https://schema.org/url> <https://www.biblegateway.com/verse/en/Matthew%203:15> .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s5> <http://purl.org/dc/terms/date> "2026-12-01"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s5> <http://purl.org/dc/terms/publisher> "Bible Gateway" .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s5> <http://purl.org/dc/terms/title> "John 1:29 (World English Bible, KJV, ASV and other versions)" .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s5> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s5> <https://schema.org/url> <https://www.biblegateway.com/verse/en/John_1:29> .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s6> <http://purl.org/dc/terms/date> "2026-12-01"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s6> <http://purl.org/dc/terms/publisher> "Bible Hub" .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s6> <http://purl.org/dc/terms/title> "Isaiah 42 (World English Bible)" .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s6> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s6> <https://schema.org/url> <https://biblehub.com/web/isaiah/42.htm> .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s7> <http://purl.org/dc/terms/date> "2026-12-01"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s7> <http://purl.org/dc/terms/publisher> "Bible Gateway" .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s7> <http://purl.org/dc/terms/title> "Psalm 2:7 (World English Bible, KJV, ASV and other versions)" .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s7> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s7> <https://schema.org/url> <https://www.biblegateway.com/verse/en/Psalm%202:7> .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s8> <http://purl.org/dc/terms/date> "2026-12-01"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s8> <http://purl.org/dc/terms/publisher> "Bible Odyssey, Society of Biblical Literature" .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s8> <http://purl.org/dc/terms/title> "The Baptism of Jesus (Sarah E. Rollens)" .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s8> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "academic" .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s8> <https://schema.org/url> <https://www.bibleodyssey.org/passages/main-articles/the-baptism-of-jesus> .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s9> <http://purl.org/dc/terms/date> "2026-12-01"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s9> <http://purl.org/dc/terms/publisher> "New Advent" .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s9> <http://purl.org/dc/terms/title> "Epiphany (Catholic Encyclopedia, 1909, C. C. Martindale)" .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s9> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "reference-work" .
+  <https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s9> <https://schema.org/url> <https://www.newadvent.org/cathen/05504c.htm> .
+}
+
 <https://github.com/john1hsu/bible-graph/id/calling-of-the-first-disciples#graph> {
   <https://github.com/john1hsu/bible-graph/id/calling-of-the-first-disciples/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#StudyQuestion> .
   <https://github.com/john1hsu/bible-graph/id/calling-of-the-first-disciples/check/1> <http://www.w3.org/2000/01/rdf-schema#label> "In Mark 1:14-20, what does Jesus announce just before he calls the four fishermen, and how does that announcement explain why they are called?" .
@@ -10827,6 +10994,7 @@
   <https://github.com/john1hsu/bible-graph/id/gospel-of-mark/check/5> <http://www.w3.org/2000/01/rdf-schema#label> "Mark shows the disciples misunderstanding, failing and running away, yet Jesus sends word to \"his disciples and Peter\" (16:7). What encouragement does that give to people who follow Jesus imperfectly?" .
   <https://github.com/john1hsu/bible-graph/id/gospel-of-mark/check/5> <https://github.com/john1hsu/bible-graph/ontology#questionFor> <https://github.com/john1hsu/bible-graph/id/gospel-of-mark> .
   <https://github.com/john1hsu/bible-graph/id/gospel-of-mark> <http://purl.org/dc/terms/created> "2026-11-18"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/gospel-of-mark> <http://purl.org/dc/terms/modified> "2026-12-01"^^<http://www.w3.org/2001/XMLSchema#date> .
   <https://github.com/john1hsu/bible-graph/id/gospel-of-mark> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Book> .
   <https://github.com/john1hsu/bible-graph/id/gospel-of-mark> <http://www.w3.org/2000/01/rdf-schema#label> "Gospel of Mark" .
   <https://github.com/john1hsu/bible-graph/id/gospel-of-mark> <http://www.w3.org/2004/02/skos/core#altLabel> "Book of Mark" .
@@ -10860,6 +11028,7 @@
   <https://github.com/john1hsu/bible-graph/id/gospel-of-mark> <https://github.com/john1hsu/bible-graph/ontology#attributedTo> <https://github.com/john1hsu/bible-graph/id/john-mark> .
   <https://github.com/john1hsu/bible-graph/id/gospel-of-mark> <https://github.com/john1hsu/bible-graph/ontology#basis> "debated" .
   <https://github.com/john1hsu/bible-graph/id/gospel-of-mark> <https://github.com/john1hsu/bible-graph/ontology#domain> "new-testament-books" .
+  <https://github.com/john1hsu/bible-graph/id/gospel-of-mark> <https://github.com/john1hsu/bible-graph/ontology#features> <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> .
   <https://github.com/john1hsu/bible-graph/id/gospel-of-mark> <https://github.com/john1hsu/bible-graph/ontology#features> <https://github.com/john1hsu/bible-graph/id/calling-of-the-first-disciples> .
   <https://github.com/john1hsu/bible-graph/id/gospel-of-mark> <https://github.com/john1hsu/bible-graph/ontology#features> <https://github.com/john1hsu/bible-graph/id/crucifixion-of-jesus> .
   <https://github.com/john1hsu/bible-graph/id/gospel-of-mark> <https://github.com/john1hsu/bible-graph/ontology#features> <https://github.com/john1hsu/bible-graph/id/peter> .
@@ -17511,15 +17680,27 @@
   <https://github.com/john1hsu/bible-graph/id/babylonian-exile> <https://github.com/john1hsu/bible-graph/ontology#featuredIn> <https://github.com/john1hsu/bible-graph/id/book-of-jeremiah> .
   <https://github.com/john1hsu/bible-graph/id/babylonian-exile> <https://github.com/john1hsu/bible-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/bible-graph/id/book-of-ezra> .
   <https://github.com/john1hsu/bible-graph/id/babylonian-exile> <https://github.com/john1hsu/bible-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/bible-graph/id/laying-the-foundation-of-the-second-temple> .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus/check/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus/check/3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus/check/4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus/check/5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/bible-graph/id/jesus> .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/bible-graph/id/public-ministry-of-jesus> .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/bible-graph/id/the-bible> .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/bible-graph/id/the-story-of-the-bible> .
   <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/jesus> .
-  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/john-the-baptist> .
-  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/jordan-river> .
   <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/public-ministry-of-jesus> .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <https://github.com/john1hsu/bible-graph/ontology#featuredIn> <https://github.com/john1hsu/bible-graph/id/gospel-of-mark> .
+  <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> <https://github.com/john1hsu/bible-graph/ontology#requires> <https://github.com/john1hsu/bible-graph/id/gospels> .
+  <https://github.com/john1hsu/bible-graph/id/baptism> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> .
   <https://github.com/john1hsu/bible-graph/id/baptism> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/john-the-baptist> .
   <https://github.com/john1hsu/bible-graph/id/baptism> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/lutheranism> .
   <https://github.com/john1hsu/bible-graph/id/baptism> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/pentecost> .
   <https://github.com/john1hsu/bible-graph/id/baptism> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/reformed-tradition> .
   <https://github.com/john1hsu/bible-graph/id/baptism> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/song-of-the-sea> .
+  <https://github.com/john1hsu/bible-graph/id/baptism> <https://github.com/john1hsu/bible-graph/ontology#illustratedBy> <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> .
   <https://github.com/john1hsu/bible-graph/id/baptism> <https://github.com/john1hsu/bible-graph/ontology#illustratedBy> <https://github.com/john1hsu/bible-graph/id/jordan-river> .
   <https://github.com/john1hsu/bible-graph/id/baptism> <https://github.com/john1hsu/bible-graph/ontology#prefiguredBy> <https://github.com/john1hsu/bible-graph/id/the-exodus> .
   <https://github.com/john1hsu/bible-graph/id/barnabas/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
@@ -17630,6 +17811,7 @@
   <https://github.com/john1hsu/bible-graph/id/binding-of-isaac> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/bible-graph/id/old-testament> .
   <https://github.com/john1hsu/bible-graph/id/binding-of-isaac> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/bible-graph/id/pentateuch> .
   <https://github.com/john1hsu/bible-graph/id/binding-of-isaac> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/bible-graph/id/the-bible> .
+  <https://github.com/john1hsu/bible-graph/id/binding-of-isaac> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> .
   <https://github.com/john1hsu/bible-graph/id/binding-of-isaac> <https://github.com/john1hsu/bible-graph/ontology#partOf> <https://github.com/john1hsu/bible-graph/id/pentateuch> .
   <https://github.com/john1hsu/bible-graph/id/birth-of-jesus> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/bethlehem> .
   <https://github.com/john1hsu/bible-graph/id/birth-of-jesus> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/jesus> .
@@ -17671,6 +17853,7 @@
   <https://github.com/john1hsu/bible-graph/id/book-of-isaiah> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/bible-graph/id/the-bible> .
   <https://github.com/john1hsu/bible-graph/id/book-of-isaiah> <http://www.w3.org/2004/02/skos/core#narrower> <https://github.com/john1hsu/bible-graph/id/suffering-servant> .
   <https://github.com/john1hsu/bible-graph/id/book-of-isaiah> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/bible-graph/id/suffering-servant> .
+  <https://github.com/john1hsu/bible-graph/id/book-of-isaiah> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> .
   <https://github.com/john1hsu/bible-graph/id/book-of-isaiah> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/dead-sea-scrolls> .
   <https://github.com/john1hsu/bible-graph/id/book-of-isaiah> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/galilee> .
   <https://github.com/john1hsu/bible-graph/id/book-of-isaiah> <https://github.com/john1hsu/bible-graph/ontology#fulfilledIn> <https://github.com/john1hsu/bible-graph/id/jesus> .
@@ -17754,6 +17937,7 @@
   <https://github.com/john1hsu/bible-graph/id/calling-of-the-first-disciples> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/bible-graph/id/the-bible> .
   <https://github.com/john1hsu/bible-graph/id/calling-of-the-first-disciples> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/bible-graph/id/the-story-of-the-bible> .
   <https://github.com/john1hsu/bible-graph/id/calling-of-the-first-disciples> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/apostles> .
+  <https://github.com/john1hsu/bible-graph/id/calling-of-the-first-disciples> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> .
   <https://github.com/john1hsu/bible-graph/id/calling-of-the-first-disciples> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/jesus> .
   <https://github.com/john1hsu/bible-graph/id/calling-of-the-first-disciples> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/john-the-baptist> .
   <https://github.com/john1hsu/bible-graph/id/calling-of-the-first-disciples> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/nazareth-sermon> .
@@ -18122,6 +18306,7 @@
   <https://github.com/john1hsu/bible-graph/id/gospel-of-luke> <http://www.w3.org/2004/02/skos/core#narrower> <https://github.com/john1hsu/bible-graph/id/nazareth-sermon> .
   <https://github.com/john1hsu/bible-graph/id/gospel-of-luke> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/bible-graph/id/nazareth-sermon> .
   <https://github.com/john1hsu/bible-graph/id/gospel-of-luke> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/apostles> .
+  <https://github.com/john1hsu/bible-graph/id/gospel-of-luke> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> .
   <https://github.com/john1hsu/bible-graph/id/gospel-of-luke> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/bethlehem> .
   <https://github.com/john1hsu/bible-graph/id/gospel-of-luke> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/book-of-isaiah> .
   <https://github.com/john1hsu/bible-graph/id/gospel-of-luke> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/calling-of-the-first-disciples> .
@@ -18149,6 +18334,7 @@
   <https://github.com/john1hsu/bible-graph/id/gospel-of-mark> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/bible-graph/id/new-testament> .
   <https://github.com/john1hsu/bible-graph/id/gospel-of-mark> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/bible-graph/id/the-bible> .
   <https://github.com/john1hsu/bible-graph/id/gospel-of-mark> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/apostles> .
+  <https://github.com/john1hsu/bible-graph/id/gospel-of-mark> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> .
   <https://github.com/john1hsu/bible-graph/id/gospel-of-mark> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/book-of-isaiah> .
   <https://github.com/john1hsu/bible-graph/id/gospel-of-mark> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/calling-of-the-first-disciples> .
   <https://github.com/john1hsu/bible-graph/id/gospel-of-mark> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/gospels> .
@@ -18170,6 +18356,7 @@
   <https://github.com/john1hsu/bible-graph/id/gospel-of-matthew> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/bible-graph/id/lords-prayer> .
   <https://github.com/john1hsu/bible-graph/id/gospel-of-matthew> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/bible-graph/id/sermon-on-the-mount> .
   <https://github.com/john1hsu/bible-graph/id/gospel-of-matthew> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/apostles> .
+  <https://github.com/john1hsu/bible-graph/id/gospel-of-matthew> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> .
   <https://github.com/john1hsu/bible-graph/id/gospel-of-matthew> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/bethlehem> .
   <https://github.com/john1hsu/bible-graph/id/gospel-of-matthew> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/book-of-isaiah> .
   <https://github.com/john1hsu/bible-graph/id/gospel-of-matthew> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/book-of-jeremiah> .
@@ -18223,6 +18410,7 @@
   <https://github.com/john1hsu/bible-graph/id/gospels> <https://github.com/john1hsu/bible-graph/ontology#hasPart> <https://github.com/john1hsu/bible-graph/id/sadducees-question-about-the-resurrection> .
   <https://github.com/john1hsu/bible-graph/id/gospels> <https://github.com/john1hsu/bible-graph/ontology#hasPart> <https://github.com/john1hsu/bible-graph/id/sermon-on-the-mount> .
   <https://github.com/john1hsu/bible-graph/id/gospels> <https://github.com/john1hsu/bible-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/bible-graph/id/apostles> .
+  <https://github.com/john1hsu/bible-graph/id/gospels> <https://github.com/john1hsu/bible-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> .
   <https://github.com/john1hsu/bible-graph/id/gospels> <https://github.com/john1hsu/bible-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/bible-graph/id/jesus> .
   <https://github.com/john1hsu/bible-graph/id/gospels> <https://github.com/john1hsu/bible-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/bible-graph/id/john-the-baptist> .
   <https://github.com/john1hsu/bible-graph/id/gospels> <https://github.com/john1hsu/bible-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/bible-graph/id/peter> .
@@ -18307,6 +18495,7 @@
   <https://github.com/john1hsu/bible-graph/id/historical-books> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/bible-graph/id/ruths-vow-to-naomi> .
   <https://github.com/john1hsu/bible-graph/id/historical-books> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/bible-graph/id/solomons-dream-at-gibeon> .
   <https://github.com/john1hsu/bible-graph/id/holiness> <https://github.com/john1hsu/bible-graph/ontology#taughtIn> <https://github.com/john1hsu/bible-graph/id/book-of-isaiah> .
+  <https://github.com/john1hsu/bible-graph/id/holy-spirit> <https://github.com/john1hsu/bible-graph/ontology#illustratedBy> <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> .
   <https://github.com/john1hsu/bible-graph/id/holy-spirit> <https://github.com/john1hsu/bible-graph/ontology#illustratedBy> <https://github.com/john1hsu/bible-graph/id/pentecost> .
   <https://github.com/john1hsu/bible-graph/id/holy-spirit> <https://github.com/john1hsu/bible-graph/ontology#taughtIn> <https://github.com/john1hsu/bible-graph/id/nazareth-sermon> .
   <https://github.com/john1hsu/bible-graph/id/huldrych-zwingli> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
@@ -18426,10 +18615,12 @@
   <https://github.com/john1hsu/bible-graph/id/jesus> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/bible-graph/id/the-bible> .
   <https://github.com/john1hsu/bible-graph/id/jesus> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/bible-graph/id/the-story-of-the-bible> .
   <https://github.com/john1hsu/bible-graph/id/jesus> <http://www.w3.org/2004/02/skos/core#narrower> <https://github.com/john1hsu/bible-graph/id/apostles> .
+  <https://github.com/john1hsu/bible-graph/id/jesus> <http://www.w3.org/2004/02/skos/core#narrower> <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> .
   <https://github.com/john1hsu/bible-graph/id/jesus> <http://www.w3.org/2004/02/skos/core#narrower> <https://github.com/john1hsu/bible-graph/id/calling-of-the-first-disciples> .
   <https://github.com/john1hsu/bible-graph/id/jesus> <http://www.w3.org/2004/02/skos/core#narrower> <https://github.com/john1hsu/bible-graph/id/crucifixion-of-jesus> .
   <https://github.com/john1hsu/bible-graph/id/jesus> <http://www.w3.org/2004/02/skos/core#narrower> <https://github.com/john1hsu/bible-graph/id/public-ministry-of-jesus> .
   <https://github.com/john1hsu/bible-graph/id/jesus> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/bible-graph/id/apostles> .
+  <https://github.com/john1hsu/bible-graph/id/jesus> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> .
   <https://github.com/john1hsu/bible-graph/id/jesus> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/bible-graph/id/barnabas> .
   <https://github.com/john1hsu/bible-graph/id/jesus> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/bible-graph/id/calling-of-the-first-disciples> .
   <https://github.com/john1hsu/bible-graph/id/jesus> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/bible-graph/id/crucifixion-of-jesus> .
@@ -18448,6 +18639,7 @@
   <https://github.com/john1hsu/bible-graph/id/jesus> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/psalm-22> .
   <https://github.com/john1hsu/bible-graph/id/jesus> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/suffering-servant> .
   <https://github.com/john1hsu/bible-graph/id/jesus> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/synagogue> .
+  <https://github.com/john1hsu/bible-graph/id/jesus> <https://github.com/john1hsu/bible-graph/ontology#featuredIn> <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> .
   <https://github.com/john1hsu/bible-graph/id/jesus> <https://github.com/john1hsu/bible-graph/ontology#featuredIn> <https://github.com/john1hsu/bible-graph/id/calling-of-the-first-disciples> .
   <https://github.com/john1hsu/bible-graph/id/jesus> <https://github.com/john1hsu/bible-graph/ontology#featuredIn> <https://github.com/john1hsu/bible-graph/id/crucifixion-of-jesus> .
   <https://github.com/john1hsu/bible-graph/id/jesus> <https://github.com/john1hsu/bible-graph/ontology#featuredIn> <https://github.com/john1hsu/bible-graph/id/gospels> .
@@ -18481,8 +18673,10 @@
   <https://github.com/john1hsu/bible-graph/id/john-the-baptist> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/antiquities-of-the-jews> .
   <https://github.com/john1hsu/bible-graph/id/john-the-baptist> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/book-of-isaiah> .
   <https://github.com/john1hsu/bible-graph/id/john-the-baptist> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/jordan-river> .
+  <https://github.com/john1hsu/bible-graph/id/john-the-baptist> <https://github.com/john1hsu/bible-graph/ontology#featuredIn> <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> .
   <https://github.com/john1hsu/bible-graph/id/john-the-baptist> <https://github.com/john1hsu/bible-graph/ontology#featuredIn> <https://github.com/john1hsu/bible-graph/id/calling-of-the-first-disciples> .
   <https://github.com/john1hsu/bible-graph/id/john-the-baptist> <https://github.com/john1hsu/bible-graph/ontology#prefiguredBy> <https://github.com/john1hsu/bible-graph/id/elijah> .
+  <https://github.com/john1hsu/bible-graph/id/john-the-baptist> <https://github.com/john1hsu/bible-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> .
   <https://github.com/john1hsu/bible-graph/id/jonathan> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/david> .
   <https://github.com/john1hsu/bible-graph/id/jordan-river/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
   <https://github.com/john1hsu/bible-graph/id/jordan-river/check/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
@@ -18491,6 +18685,7 @@
   <https://github.com/john1hsu/bible-graph/id/jordan-river/check/5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
   <https://github.com/john1hsu/bible-graph/id/jordan-river> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
   <https://github.com/john1hsu/bible-graph/id/jordan-river> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/bible-graph/id/land-of-israel> .
+  <https://github.com/john1hsu/bible-graph/id/jordan-river> <https://github.com/john1hsu/bible-graph/ontology#siteOf> <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> .
   <https://github.com/john1hsu/bible-graph/id/joseph-son-of-jacob> <https://github.com/john1hsu/bible-graph/ontology#featuredIn> <https://github.com/john1hsu/bible-graph/id/genesis> .
   <https://github.com/john1hsu/bible-graph/id/josephus> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
   <https://github.com/john1hsu/bible-graph/id/josephus> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Scholar> .
@@ -18803,6 +18998,7 @@
   <https://github.com/john1hsu/bible-graph/id/nazareth-sermon> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/bible-graph/id/public-ministry-of-jesus> .
   <https://github.com/john1hsu/bible-graph/id/nazareth-sermon> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/bible-graph/id/the-bible> .
   <https://github.com/john1hsu/bible-graph/id/nazareth-sermon> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/bible-graph/id/the-story-of-the-bible> .
+  <https://github.com/john1hsu/bible-graph/id/nazareth-sermon> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> .
   <https://github.com/john1hsu/bible-graph/id/nazareth-sermon> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/book-of-isaiah> .
   <https://github.com/john1hsu/bible-graph/id/nazareth-sermon> <https://github.com/john1hsu/bible-graph/ontology#partOf> <https://github.com/john1hsu/bible-graph/id/gospels> .
   <https://github.com/john1hsu/bible-graph/id/nazareth-sermon> <https://github.com/john1hsu/bible-graph/ontology#partOf> <https://github.com/john1hsu/bible-graph/id/new-testament> .
@@ -19127,9 +19323,12 @@
   <https://github.com/john1hsu/bible-graph/id/public-ministry-of-jesus> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/bible-graph/id/jesus> .
   <https://github.com/john1hsu/bible-graph/id/public-ministry-of-jesus> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/bible-graph/id/the-bible> .
   <https://github.com/john1hsu/bible-graph/id/public-ministry-of-jesus> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/bible-graph/id/the-story-of-the-bible> .
+  <https://github.com/john1hsu/bible-graph/id/public-ministry-of-jesus> <http://www.w3.org/2004/02/skos/core#narrower> <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> .
   <https://github.com/john1hsu/bible-graph/id/public-ministry-of-jesus> <http://www.w3.org/2004/02/skos/core#narrower> <https://github.com/john1hsu/bible-graph/id/nazareth-sermon> .
+  <https://github.com/john1hsu/bible-graph/id/public-ministry-of-jesus> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> .
   <https://github.com/john1hsu/bible-graph/id/public-ministry-of-jesus> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/bible-graph/id/nazareth-sermon> .
   <https://github.com/john1hsu/bible-graph/id/public-ministry-of-jesus> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/jesus> .
+  <https://github.com/john1hsu/bible-graph/id/public-ministry-of-jesus> <https://github.com/john1hsu/bible-graph/ontology#periodOf> <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> .
   <https://github.com/john1hsu/bible-graph/id/public-ministry-of-jesus> <https://github.com/john1hsu/bible-graph/ontology#periodOf> <https://github.com/john1hsu/bible-graph/id/calling-of-the-first-disciples> .
   <https://github.com/john1hsu/bible-graph/id/qumran> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
   <https://github.com/john1hsu/bible-graph/id/qumran> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Place> .
@@ -19498,6 +19697,7 @@
   <https://github.com/john1hsu/bible-graph/id/suffering-servant> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/bible-graph/id/major-prophets> .
   <https://github.com/john1hsu/bible-graph/id/suffering-servant> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/bible-graph/id/old-testament> .
   <https://github.com/john1hsu/bible-graph/id/suffering-servant> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/bible-graph/id/the-bible> .
+  <https://github.com/john1hsu/bible-graph/id/suffering-servant> <https://github.com/john1hsu/bible-graph/ontology#fulfilledIn> <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> .
   <https://github.com/john1hsu/bible-graph/id/synagogue/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
   <https://github.com/john1hsu/bible-graph/id/synagogue/check/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
   <https://github.com/john1hsu/bible-graph/id/synagogue/check/3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
@@ -19513,6 +19713,7 @@
   <https://github.com/john1hsu/bible-graph/id/tanakh> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/rabbinic-judaism> .
   <https://github.com/john1hsu/bible-graph/id/tanakh> <https://github.com/john1hsu/bible-graph/ontology#contrastsWith> <https://github.com/john1hsu/bible-graph/id/old-testament> .
   <https://github.com/john1hsu/bible-graph/id/tel-dan-stele> <https://github.com/john1hsu/bible-graph/ontology#corroborates> <https://github.com/john1hsu/bible-graph/id/david> .
+  <https://github.com/john1hsu/bible-graph/id/temptation-of-jesus> <https://github.com/john1hsu/bible-graph/ontology#follows> <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> .
   <https://github.com/john1hsu/bible-graph/id/temptation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Concept> .
   <https://github.com/john1hsu/bible-graph/id/temptation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
   <https://github.com/john1hsu/bible-graph/id/temptation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#LifeSituation> .
@@ -19548,6 +19749,7 @@
   <https://github.com/john1hsu/bible-graph/id/the-bible> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/bible-graph/id/acts-of-the-apostles> .
   <https://github.com/john1hsu/bible-graph/id/the-bible> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/bible-graph/id/apostles> .
   <https://github.com/john1hsu/bible-graph/id/the-bible> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/bible-graph/id/babylonian-exile> .
+  <https://github.com/john1hsu/bible-graph/id/the-bible> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> .
   <https://github.com/john1hsu/bible-graph/id/the-bible> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/bible-graph/id/barnabas> .
   <https://github.com/john1hsu/bible-graph/id/the-bible> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/bible-graph/id/biblical-canon> .
   <https://github.com/john1hsu/bible-graph/id/the-bible> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/bible-graph/id/biblical-interpretation> .
@@ -19647,6 +19849,7 @@
   <https://github.com/john1hsu/bible-graph/id/the-story-of-the-bible> <http://www.w3.org/2004/02/skos/core#narrower> <https://github.com/john1hsu/bible-graph/id/the-exodus> .
   <https://github.com/john1hsu/bible-graph/id/the-story-of-the-bible> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/bible-graph/id/apostles> .
   <https://github.com/john1hsu/bible-graph/id/the-story-of-the-bible> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/bible-graph/id/babylonian-exile> .
+  <https://github.com/john1hsu/bible-graph/id/the-story-of-the-bible> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> .
   <https://github.com/john1hsu/bible-graph/id/the-story-of-the-bible> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/bible-graph/id/barnabas> .
   <https://github.com/john1hsu/bible-graph/id/the-story-of-the-bible> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/bible-graph/id/calling-of-the-first-disciples> .
   <https://github.com/john1hsu/bible-graph/id/the-story-of-the-bible> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/bible-graph/id/crucifixion-of-jesus> .
@@ -19692,6 +19895,7 @@
   <https://github.com/john1hsu/bible-graph/id/tower-of-babel> <https://github.com/john1hsu/bible-graph/ontology#contrastsWith> <https://github.com/john1hsu/bible-graph/id/pentecost> .
   <https://github.com/john1hsu/bible-graph/id/transfiguration> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/elijah> .
   <https://github.com/john1hsu/bible-graph/id/transfiguration> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/moses> .
+  <https://github.com/john1hsu/bible-graph/id/trinity> <https://github.com/john1hsu/bible-graph/ontology#illustratedBy> <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> .
   <https://github.com/john1hsu/bible-graph/id/twelve-tribes-of-israel> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/israelites> .
   <https://github.com/john1hsu/bible-graph/id/typology> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/biblical-interpretation> .
   <https://github.com/john1hsu/bible-graph/id/typology> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/catholic-church> .

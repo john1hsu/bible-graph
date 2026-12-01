@@ -28,7 +28,7 @@ _For each theme, covenant and doctrine, which books and passages teach it and wh
 |---|---|
 | `bg:abrahamic-covenant` | Abraham, Genesis, Israelites, The Binding of Isaac |
 | `bg:atonement` | Crucifixion of Jesus, The Suffering Servant |
-| `bg:baptism` | Jordan River |
+| `bg:baptism` | Baptism of Jesus, Jordan River |
 | `bg:davidic-covenant` | 1 Kings, Bethlehem, David, Solomon's Dream at Gibeon, The Temple |
 | `bg:discipleship` | Calling of the First Disciples |
 | `bg:exile-and-return` | Babylonian Exile, Jerusalem |
@@ -37,7 +37,7 @@ _For each theme, covenant and doctrine, which books and passages teach it and wh
 | `bg:grace` | Barnabas, Paul, Peter |
 | `bg:hesed` | Ruth's Vow to Naomi |
 | `bg:holiness` | Book of Isaiah |
-| `bg:holy-spirit` | Pentecost, The Nazareth Sermon |
+| `bg:holy-spirit` | Baptism of Jesus, Pentecost, The Nazareth Sermon |
 | `bg:justification` | Abraham |
 | `bg:kingdom-of-god` | Acts of the Apostles, Calling of the First Disciples, Galilee, Gospel of Luke, Gospel of Mark, Gospel of Matthew, Jesus, Psalm 22, Sermon on the Mount, The Four Gospels, The Lord's Prayer, The Nazareth Sermon, The Shema, The Song of the Sea |
 | `bg:love` | Parable of the Good Samaritan, The Shema |
@@ -49,6 +49,7 @@ _For each theme, covenant and doctrine, which books and passages teach it and wh
 | `bg:redemption` | Book of Ruth, Jordan River, The Exodus, The Song of the Sea |
 | `bg:repentance` | Jeremiah's Temple Sermon, John the Baptist |
 | `bg:resurrection-of-the-dead` | Deuterocanonical Books, Paul at the Areopagus, The Sadducees' Question about the Resurrection |
+| `bg:trinity` | Baptism of Jesus |
 | `bg:wisdom` | Solomon's Dream at Gibeon |
 | `bg:worship` | Jeremiah's Temple Sermon, Laying the Foundation of the Second Temple, Synagogue |
 
@@ -71,6 +72,8 @@ _Which people, groups, places and events appear in each book, passage or event?_
 | `bg:babylonian-exile` | `bg:ezekiel` |
 | `bg:babylonian-exile` | `bg:jehoiachin` |
 | `bg:babylonian-exile` | `bg:nebuchadnezzar-ii` |
+| `bg:baptism-of-jesus` | `bg:jesus` |
+| `bg:baptism-of-jesus` | `bg:john-the-baptist` |
 | `bg:binding-of-isaac` | `bg:abraham` |
 | `bg:binding-of-isaac` | `bg:isaac` |
 | `bg:binding-of-isaac` | `bg:moriah` |
@@ -86,10 +89,8 @@ _Which people, groups, places and events appear in each book, passage or event?_
 | `bg:book-of-isaiah` | `bg:jerusalem` |
 | `bg:book-of-jeremiah` | `bg:babylonian-exile` |
 | `bg:book-of-jeremiah` | `bg:baruch` |
-| `bg:book-of-jeremiah` | `bg:jeremiah` |
-| `bg:book-of-jeremiah` | `bg:jerusalem` |
 
-…and 64 more.
+…and 67 more.
 
 ## Popular misconceptions and what corrects them
 
@@ -101,9 +102,7 @@ _No results._
 
 _Which written people, groups, places and events are not yet linked to any book, passage or event they appear in?_ — `queries/07-unanchored.rq`
 
-| node | type |
-|---|---|
-| `bg:jordan-river` | bgo:Place |
+_No results._
 
 ## Orphan articles (gap)
 
@@ -160,6 +159,7 @@ _Which people, events and passages does the New Testament present as fulfilling 
 | `bg:psalm-22` | fulfils | `bg:crucifixion-of-jesus` |
 | `bg:psalm-22` | prefigures | `bg:crucifixion-of-jesus` |
 | `bg:psalm-22` | quotes | `bg:gospel-of-mark` |
+| `bg:suffering-servant` | fulfils | `bg:baptism-of-jesus` |
 | `bg:suffering-servant` | prefigures | `bg:crucifixion-of-jesus` |
 | `bg:ten-commandments` | quotes | `bg:sermon-on-the-mount` |
 | `bg:the-exodus` | prefigures | `bg:baptism` |

@@ -22,6 +22,7 @@ relations:
   - {predicate: features, object: bg:peter, source: s1, confidence: high}
   - {predicate: features, object: bg:crucifixion-of-jesus, source: s1, confidence: high}
   - {predicate: features, object: bg:calling-of-the-first-disciples, source: s1, confidence: high}
+  - {predicate: features, object: bg:baptism-of-jesus, source: s1, confidence: high}
   - {predicate: preservedIn, object: bg:codex-sinaiticus, source: s2, confidence: medium}
 references: [Mark 1:1-3, Mark 1:11, Mark 2:5, Mark 4:39, Mark 1:14-15, Mark 4:11, Mark 7:3-4, Mark 8:27-38, Mark 9:7, Mark 9:31, Mark 10:33-45, Mark 12:28-34, Mark 13:9-13, Mark 14:51-52, Mark 15:34, Mark 15:39, Mark 16:1-8, Mark 16:9-20, Isaiah 40:3, Psalm 22:1, Acts 12:12, Acts 15:37-39, Colossians 4:10, 1 Peter 5:13]
 studyQuestions:
@@ -87,6 +88,7 @@ sources:
     type: scripture
     accessed: 2026-11-18
 created: 2026-11-18
+modified: 2026-12-01
 ---
 
 # Gospel of Mark
@@ -134,7 +136,7 @@ Mark is sometimes treated as a rough draft that Matthew and Luke improved, but i
 
 ## Connections
 
-Mark is **part of** the Gospels.[^s2] Papias **attributes** it to John Mark.[^s4] It **parallels** Matthew and Luke, which most scholars think used it.[^s2] It **teaches** the kingdom of God (1:15).[^s1] It **quotes** the Book of Isaiah (40:3) and Psalm 22.[^s8][^s9] It **features** Peter and narrates the crucifixion of Jesus.[^s1] It is **preserved in** Codex Sinaiticus, which ends at 16:8.[^s2] It includes the Sadducees' question about the resurrection (12:18-27) and Jesus' citing of the Shema (12:28-34).[^s1]
+Mark is **part of** the Gospels.[^s2] Papias **attributes** it to John Mark.[^s4] It **parallels** Matthew and Luke, which most scholars think used it.[^s2] It **teaches** the kingdom of God (1:15).[^s1] It **quotes** the Book of Isaiah (40:3) and Psalm 22.[^s8][^s9] It **features** Peter, opens with the [baptism of Jesus](bg:baptism-of-jesus) in the Jordan (1:9-11), and narrates the crucifixion of Jesus.[^s1] It is **preserved in** Codex Sinaiticus, which ends at 16:8.[^s2] It includes the Sadducees' question about the resurrection (12:18-27) and Jesus' citing of the Shema (12:28-34).[^s1]
 
 ## Sources
 

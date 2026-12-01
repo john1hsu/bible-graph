@@ -1098,6 +1098,153 @@
    ]
   },
   {
+   "@id": "bg:baptism-of-jesus",
+   "@type": "bgo:Event",
+   "bgo:basis": "debated",
+   "bgo:domain": "life-and-teachings-of-jesus",
+   "bgo:features": [
+    {
+     "@id": "bg:jesus"
+    },
+    {
+     "@id": "bg:john-the-baptist"
+    }
+   ],
+   "bgo:file": "articles/life-and-teachings-of-jesus/baptism-of-jesus.md",
+   "bgo:fulfills": {
+    "@id": "bg:suffering-servant"
+   },
+   "bgo:illustrates": [
+    {
+     "@id": "bg:baptism"
+    },
+    {
+     "@id": "bg:holy-spirit"
+    },
+    {
+     "@id": "bg:trinity"
+    }
+   ],
+   "bgo:keyReference": [
+    "Isaiah 42:1",
+    "John 1:29-34",
+    "Luke 3:21-23",
+    "Mark 1:4-13",
+    "Matthew 3:13-17",
+    "Psalm 2:7"
+   ],
+   "bgo:level": "introductory",
+   "bgo:occurredAt": {
+    "@id": "bg:jordan-river"
+   },
+   "bgo:occurredDuring": {
+    "@id": "bg:public-ministry-of-jesus"
+   },
+   "bgo:precedes": {
+    "@id": "bg:temptation-of-jesus"
+   },
+   "bgo:requires": {
+    "@id": "bg:john-the-baptist"
+   },
+   "dcterms:created": {
+    "@type": "xsd:date",
+    "@value": "2026-12-01"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s10"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s11"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s12"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s13"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s4"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s5"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s6"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s7"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s8"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s9"
+    }
+   ],
+   "rdfs:label": "Baptism of Jesus",
+   "skos:altLabel": [
+    "Jesus' baptism in the Jordan",
+    "Theophany",
+    "the Baptism of Christ",
+    "the Baptism of the Lord"
+   ],
+   "skos:broader": [
+    {
+     "@id": "bg:jesus"
+    },
+    {
+     "@id": "bg:public-ministry-of-jesus"
+    }
+   ],
+   "skos:definition": "Jesus' baptism by John in the Jordan River, told in Matthew, Mark and Luke and attested in John, when the heavens opened, the Spirit came down on him like a dove and a voice from heaven called him God's beloved Son; it opens his public ministry and is celebrated by Christians as a revelation of the Father, the Son and the Spirit.",
+   "skos:inScheme": {
+    "@id": "https://github.com/john1hsu/bible-graph/id/scheme/life-and-teachings-of-jesus"
+   },
+   "skos:prefLabel": "Baptism of Jesus",
+   "skos:related": [
+    {
+     "@id": "bg:baptism"
+    },
+    {
+     "@id": "bg:binding-of-isaac"
+    },
+    {
+     "@id": "bg:book-of-isaiah"
+    },
+    {
+     "@id": "bg:calling-of-the-first-disciples"
+    },
+    {
+     "@id": "bg:gospel-of-luke"
+    },
+    {
+     "@id": "bg:gospel-of-mark"
+    },
+    {
+     "@id": "bg:gospel-of-matthew"
+    },
+    {
+     "@id": "bg:john-the-baptist"
+    },
+    {
+     "@id": "bg:jordan-river"
+    },
+    {
+     "@id": "bg:nazareth-sermon"
+    }
+   ]
+  },
+  {
    "@id": "bg:barnabas",
    "@type": "bgo:Person",
    "bgo:basis": "debated",
@@ -5005,6 +5152,9 @@
    "bgo:domain": "new-testament-books",
    "bgo:features": [
     {
+     "@id": "bg:baptism-of-jesus"
+    },
+    {
      "@id": "bg:calling-of-the-first-disciples"
     },
     {
@@ -5070,6 +5220,10 @@
    "dcterms:created": {
     "@type": "xsd:date",
     "@value": "2026-11-18"
+   },
+   "dcterms:modified": {
+    "@type": "xsd:date",
+    "@value": "2026-12-01"
    },
    "prov:wasDerivedFrom": [
     {
@@ -12834,6 +12988,46 @@
    "rdfs:label": "1 Peter 1:1 and 1:17 call Christians foreigners and exiles. Where do you feel \"away from home\" in your own life or church, and what would it look like to seek the peace of the place where God has put you?"
   },
   {
+   "@id": "https://github.com/john1hsu/bible-graph/id/baptism-of-jesus/check/1",
+   "@type": "bgo:StudyQuestion",
+   "bgo:questionFor": {
+    "@id": "bg:baptism-of-jesus"
+   },
+   "rdfs:label": "Read Mark 1:9-11 and Luke 3:21-22. What three things happen as (or after) Jesus is baptized, and what extra detail does Luke give about what Jesus was doing?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/baptism-of-jesus/check/2",
+   "@type": "bgo:StudyQuestion",
+   "bgo:questionFor": {
+    "@id": "bg:baptism-of-jesus"
+   },
+   "rdfs:label": "Why does John try to stop Jesus in Matthew 3:14, and how does Jesus answer him in Matthew 3:15?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/baptism-of-jesus/check/3",
+   "@type": "bgo:StudyQuestion",
+   "bgo:questionFor": {
+    "@id": "bg:baptism-of-jesus"
+   },
+   "rdfs:label": "The Fourth Gospel never narrates the baptism itself. What does John the Baptist testify he saw in John 1:32-34, and what does he call Jesus in John 1:29?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/baptism-of-jesus/check/4",
+   "@type": "bgo:StudyQuestion",
+   "bgo:questionFor": {
+    "@id": "bg:baptism-of-jesus"
+   },
+   "rdfs:label": "Compare the heavenly voice with Psalm 2:7 and Isaiah 42:1. What does each Old Testament text add to our picture of who Jesus is?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/baptism-of-jesus/check/5",
+   "@type": "bgo:StudyQuestion",
+   "bgo:questionFor": {
+    "@id": "bg:baptism-of-jesus"
+   },
+   "rdfs:label": "Jesus stood in the water among people confessing their sins. What does that tell you about the kind of Saviour he chose to be, and how might it shape the way your church welcomes people?"
+  },
+  {
    "@id": "https://github.com/john1hsu/bible-graph/id/barnabas/check/1",
    "@type": "bgo:StudyQuestion",
    "bgo:questionFor": {
@@ -18393,6 +18587,188 @@
    "dcterms:title": "Matthew 1 (World English Bible)",
    "schema:url": {
     "@id": "https://biblehub.com/web/matthew/1.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s1",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-01"
+   },
+   "dcterms:publisher": "Bible Hub",
+   "dcterms:title": "Mark 1 (World English Bible)",
+   "schema:url": {
+    "@id": "https://biblehub.com/web/mark/1.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s10",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "encyclopedia",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-01"
+   },
+   "dcterms:publisher": "Encyclopaedia Britannica",
+   "dcterms:title": "Feast of Baptism of Christ",
+   "schema:url": {
+    "@id": "https://www.britannica.com/topic/Feast-of-Baptism-of-Christ"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s11",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "confessional",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-01"
+   },
+   "dcterms:publisher": "Catholic Culture (USCCB English translation)",
+   "dcterms:title": "Catechism of the Catholic Church 535-537: The baptism of Jesus",
+   "schema:url": {
+    "@id": "https://www.catholicculture.org/culture/library/catechism/index.cfm?recnum=2255"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s12",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "confessional",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-01"
+   },
+   "dcterms:publisher": "Orthodox Church in America",
+   "dcterms:title": "Epiphany (The Orthodox Faith, Volume II: Worship, The Church Year)",
+   "schema:url": {
+    "@id": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-church-year/epiphany"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s13",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "academic",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-01"
+   },
+   "dcterms:publisher": "The Good Book Blog, Talbot School of Theology, Biola University",
+   "dcterms:title": "Life of Jesus, Part Two: The Baptism of Jesus (Matthew Williams)",
+   "schema:url": {
+    "@id": "https://www.biola.edu/blogs/good-book-blog/2018/the-baptism-of-jesus"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s2",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-01"
+   },
+   "dcterms:publisher": "Bible Hub",
+   "dcterms:title": "Luke 3 (World English Bible)",
+   "schema:url": {
+    "@id": "https://biblehub.com/web/luke/3.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s3",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-01"
+   },
+   "dcterms:publisher": "Crossway (ESV.org)",
+   "dcterms:title": "Matthew 3:13-17; Mark 1:9-13; Luke 3:21-22; Luke 4:1-13; John 1:29-34 (English Standard Version)",
+   "schema:url": {
+    "@id": "https://www.esv.org/Matthew+3:13–17;Mark+1:9–13;Luke+3:21–22;Luke+4:1–13;John+1:29–34/"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s4",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-01"
+   },
+   "dcterms:publisher": "Bible Gateway",
+   "dcterms:title": "Matthew 3:15 (World English Bible, KJV, ASV and other versions)",
+   "schema:url": {
+    "@id": "https://www.biblegateway.com/verse/en/Matthew%203:15"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s5",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-01"
+   },
+   "dcterms:publisher": "Bible Gateway",
+   "dcterms:title": "John 1:29 (World English Bible, KJV, ASV and other versions)",
+   "schema:url": {
+    "@id": "https://www.biblegateway.com/verse/en/John_1:29"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s6",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-01"
+   },
+   "dcterms:publisher": "Bible Hub",
+   "dcterms:title": "Isaiah 42 (World English Bible)",
+   "schema:url": {
+    "@id": "https://biblehub.com/web/isaiah/42.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s7",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-01"
+   },
+   "dcterms:publisher": "Bible Gateway",
+   "dcterms:title": "Psalm 2:7 (World English Bible, KJV, ASV and other versions)",
+   "schema:url": {
+    "@id": "https://www.biblegateway.com/verse/en/Psalm%202:7"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s8",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "academic",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-01"
+   },
+   "dcterms:publisher": "Bible Odyssey, Society of Biblical Literature",
+   "dcterms:title": "The Baptism of Jesus (Sarah E. Rollens)",
+   "schema:url": {
+    "@id": "https://www.bibleodyssey.org/passages/main-articles/the-baptism-of-jesus"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/baptism-of-jesus/s9",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "reference-work",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-01"
+   },
+   "dcterms:publisher": "New Advent",
+   "dcterms:title": "Epiphany (Catholic Encyclopedia, 1909, C. C. Martindale)",
+   "schema:url": {
+    "@id": "https://www.newadvent.org/cathen/05504c.htm"
    }
   },
   {

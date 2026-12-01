@@ -460,6 +460,17 @@ Study questions:
 
 ## life-and-teachings-of-jesus
 
+### [Baptism of Jesus](../articles/life-and-teachings-of-jesus/baptism-of-jesus.md) — Event
+
+Read: Mark 1:4-13; Matthew 3:13-17; Luke 3:21-23; John 1:29-34; Isaiah 42:1; Psalm 2:7
+
+Study questions:
+- Read Mark 1:9-11 and Luke 3:21-22. What three things happen as (or after) Jesus is baptized, and what extra detail does Luke give about what Jesus was doing?
+- Why does John try to stop Jesus in Matthew 3:14, and how does Jesus answer him in Matthew 3:15?
+- The Fourth Gospel never narrates the baptism itself. What does John the Baptist testify he saw in John 1:32-34, and what does he call Jesus in John 1:29?
+- Compare the heavenly voice with Psalm 2:7 and Isaiah 42:1. What does each Old Testament text add to our picture of who Jesus is?
+- Jesus stood in the water among people confessing their sins. What does that tell you about the kind of Saviour he chose to be, and how might it shape the way your church welcomes people?
+
 ### [Calling of the First Disciples](../articles/life-and-teachings-of-jesus/calling-of-the-first-disciples.md) — Event
 
 Read: Mark 1:14-21; Mark 1:29; Matthew 4:18-22; Luke 5:1-11; John 1:35-51; 1 Kings 19:19-21; Luke 9:61-62; Jeremiah 16:14-18
