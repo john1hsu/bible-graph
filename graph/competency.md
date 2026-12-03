@@ -102,7 +102,9 @@ _No results._
 
 _Which written people, groups, places and events are not yet linked to any book, passage or event they appear in?_ — `queries/07-unanchored.rq`
 
-_No results._
+| node | type |
+|---|---|
+| `bg:ancient-near-east` | bgo:Place |
 
 ## Orphan articles (gap)
 

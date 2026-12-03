@@ -1,5 +1,25 @@
 # Per-article named graphs. Default graph holds provenance about each named graph.
 
+<https://github.com/john1hsu/bible-graph/id/ancient-near-east#graph> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Entity> .
+<https://github.com/john1hsu/bible-graph/id/ancient-near-east#graph> <http://purl.org/dc/terms/subject> <https://github.com/john1hsu/bible-graph/id/ancient-near-east> .
+<https://github.com/john1hsu/bible-graph/id/ancient-near-east#graph> <http://purl.org/dc/terms/source> "https://github.com/john1hsu/bible-graph/blob/main/articles/background-and-culture/ancient-near-east.md" .
+<https://github.com/john1hsu/bible-graph/id/ancient-near-east#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s1> .
+<https://github.com/john1hsu/bible-graph/id/ancient-near-east#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s2> .
+<https://github.com/john1hsu/bible-graph/id/ancient-near-east#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s3> .
+<https://github.com/john1hsu/bible-graph/id/ancient-near-east#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s4> .
+<https://github.com/john1hsu/bible-graph/id/ancient-near-east#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s5> .
+<https://github.com/john1hsu/bible-graph/id/ancient-near-east#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s6> .
+<https://github.com/john1hsu/bible-graph/id/ancient-near-east#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s7> .
+<https://github.com/john1hsu/bible-graph/id/ancient-near-east#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s8> .
+<https://github.com/john1hsu/bible-graph/id/ancient-near-east#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s9> .
+<https://github.com/john1hsu/bible-graph/id/ancient-near-east#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s10> .
+<https://github.com/john1hsu/bible-graph/id/ancient-near-east#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s17> .
+<https://github.com/john1hsu/bible-graph/id/ancient-near-east#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s11> .
+<https://github.com/john1hsu/bible-graph/id/ancient-near-east#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s12> .
+<https://github.com/john1hsu/bible-graph/id/ancient-near-east#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s13> .
+<https://github.com/john1hsu/bible-graph/id/ancient-near-east#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s14> .
+<https://github.com/john1hsu/bible-graph/id/ancient-near-east#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s15> .
+<https://github.com/john1hsu/bible-graph/id/ancient-near-east#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s16> .
 <https://github.com/john1hsu/bible-graph/id/pharisees#graph> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Entity> .
 <https://github.com/john1hsu/bible-graph/id/pharisees#graph> <http://purl.org/dc/terms/subject> <https://github.com/john1hsu/bible-graph/id/pharisees> .
 <https://github.com/john1hsu/bible-graph/id/pharisees#graph> <http://purl.org/dc/terms/source> "https://github.com/john1hsu/bible-graph/blob/main/articles/background-and-culture/pharisees.md" .
@@ -1711,6 +1731,178 @@
 <https://github.com/john1hsu/bible-graph/id/mosaic-covenant#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/mosaic-covenant/s21> .
 <https://github.com/john1hsu/bible-graph/id/mosaic-covenant#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/mosaic-covenant/s22> .
 <https://github.com/john1hsu/bible-graph/id/mosaic-covenant#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/mosaic-covenant/s23> .
+
+<https://github.com/john1hsu/bible-graph/id/ancient-near-east#graph> {
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#StudyQuestion> .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east/check/1> <http://www.w3.org/2000/01/rdf-schema#label> "Trace Abram's family in Genesis 11:27-32 and 12:10. Which great centres of the ancient Near East does the story touch before Abram ever settles in Canaan?" .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east/check/1> <https://github.com/john1hsu/bible-graph/ontology#questionFor> <https://github.com/john1hsu/bible-graph/id/ancient-near-east> .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east/check/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#StudyQuestion> .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east/check/2> <http://www.w3.org/2000/01/rdf-schema#label> "Genesis 1:14-18 calls the sun and moon \"the greater light\" and \"the lesser light\" and gives them a job. Why might that wording have mattered to readers whose neighbours worshipped the sun and moon as gods?" .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east/check/2> <https://github.com/john1hsu/bible-graph/ontology#questionFor> <https://github.com/john1hsu/bible-graph/id/ancient-near-east> .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east/check/3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#StudyQuestion> .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east/check/3> <http://www.w3.org/2000/01/rdf-schema#label> "Daniel 1:4 says the young exiles were taught \"the learning and the language of the Chaldeans.\" How did Daniel and his friends live faithfully inside another nation's culture, and what might that say to Christians today?" .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east/check/3> <https://github.com/john1hsu/bible-graph/ontology#questionFor> <https://github.com/john1hsu/bible-graph/id/ancient-near-east> .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east/check/4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#StudyQuestion> .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east/check/4> <http://www.w3.org/2000/01/rdf-schema#label> "Romans 15:4 says the older Scriptures were written \"for our learning.\" How can we receive them as written for us while remembering they were first written to ancient people in their own world?" .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east/check/4> <https://github.com/john1hsu/bible-graph/ontology#questionFor> <https://github.com/john1hsu/bible-graph/id/ancient-near-east> .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east> <http://purl.org/dc/terms/created> "2026-12-03"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Place> .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east> <http://www.w3.org/2000/01/rdf-schema#label> "Ancient Near East" .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east> <http://www.w3.org/2004/02/skos/core#altLabel> "ANE" .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east> <http://www.w3.org/2004/02/skos/core#altLabel> "Israel's ancient neighbours" .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east> <http://www.w3.org/2004/02/skos/core#altLabel> "the ancient Near Eastern world" .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/bible-graph/id/biblical-world> .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east> <http://www.w3.org/2004/02/skos/core#definition> "The modern name for the ancient world of Egypt, Mesopotamia, Anatolia, Persia, Arabia and the Levant between which Israel lived, from about the fourth millennium to the fourth century BC; the setting of most of the Old Testament and the cultural world its writers shared, used and answered." .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east> <http://www.w3.org/2004/02/skos/core#inScheme> <https://github.com/john1hsu/bible-graph/id/scheme/background-and-culture> .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east> <http://www.w3.org/2004/02/skos/core#prefLabel> "Ancient Near East" .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/abraham> .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/ancient-near-eastern-treaties> .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/babylon> .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/babylonian-exile> .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/egypt-in-the-bible> .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/genesis> .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/greco-roman-world> .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/solomons-dream-at-gibeon> .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s10> .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s11> .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s12> .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s13> .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s14> .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s15> .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s16> .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s17> .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s1> .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s2> .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s3> .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s4> .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s5> .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s6> .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s7> .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s8> .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s9> .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east> <https://github.com/john1hsu/bible-graph/ontology#basis> "debated" .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east> <https://github.com/john1hsu/bible-graph/ontology#contrastsWith> <https://github.com/john1hsu/bible-graph/id/greco-roman-world> .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east> <https://github.com/john1hsu/bible-graph/ontology#domain> "background-and-culture" .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east> <https://github.com/john1hsu/bible-graph/ontology#file> "articles/background-and-culture/ancient-near-east.md" .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "2 Kings 18:13-14" .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Acts 7:22" .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Daniel 1:1-4" .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Deuteronomy 26:5" .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Ezra 1:1-3" .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Genesis 11:27-32" .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Genesis 12:10" .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Genesis 1:1-2" .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Genesis 1:14-18" .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Genesis 1:27" .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Isaiah 44:9-20" .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Proverbs 22:17-21" .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Romans 15:4" .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east> <https://github.com/john1hsu/bible-graph/ontology#level> "introductory" .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east> <https://github.com/john1hsu/bible-graph/ontology#studiedIn> <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s10> <http://purl.org/dc/terms/date> "2026-12-03"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s10> <http://purl.org/dc/terms/publisher> "eBible.org" .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s10> <http://purl.org/dc/terms/title> "Acts 7 (World English Bible Updated)" .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s10> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s10> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s10> <https://schema.org/url> <https://ebible.org/engwebu/ACT07.htm> .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s11> <http://purl.org/dc/terms/date> "2026-12-03"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s11> <http://purl.org/dc/terms/publisher> "Lexham Press / Biblia.com" .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s11> <http://purl.org/dc/terms/title> "Ancient Near East (The Lexham Bible Dictionary)" .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s11> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s11> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "reference-work" .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s11> <https://schema.org/url> <https://biblia.com/books/lbd/word/Ancient_Near_East> .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s12> <http://purl.org/dc/terms/date> "2026-12-03"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s12> <http://purl.org/dc/terms/publisher> "Bible Gateway" .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s12> <http://purl.org/dc/terms/title> "Fertile Crescent (Encyclopedia of the Bible)" .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s12> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s12> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "reference-work" .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s12> <https://schema.org/url> <https://biblegateway.com/resources/encyclopedia-of-the-bible/Fertile-Crescent> .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s13> <http://purl.org/dc/terms/date> "2026-12-03"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s13> <http://purl.org/dc/terms/publisher> "Open Yale Courses, Yale University" .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s13> <http://purl.org/dc/terms/title> "Lecture 2: The Hebrew Bible in Its Ancient Near Eastern Setting: Biblical Religion in Context (Christine Hayes, RLST 145)" .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s13> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s13> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "academic" .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s13> <https://schema.org/url> <https://oyc.yale.edu/node/1725> .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s14> <http://purl.org/dc/terms/date> "2026-12-03"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s14> <http://purl.org/dc/terms/publisher> "Open Yale Courses, Yale University" .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s14> <http://purl.org/dc/terms/title> "Lecture 3: The Hebrew Bible in Its Ancient Near Eastern Setting: Genesis 1-4 in Context (Christine Hayes, RLST 145)" .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s14> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s14> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "academic" .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s14> <https://schema.org/url> <https://oyc.yale.edu/religious-studies/rlst-145/lecture-3> .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s15> <http://purl.org/dc/terms/date> "2026-12-03"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s15> <http://purl.org/dc/terms/publisher> "Vanderbilt University (author's posted copy)" .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s15> <http://purl.org/dc/terms/title> "The Bible and the Ancient Near East (Jack M. Sasson, in The Jewish Study Bible, 2nd ed., Oxford University Press, 2014, pp. 2137-43)" .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s15> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s15> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "textbook" .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s15> <https://schema.org/url> <https://cdn.vanderbilt.edu/t2-my/my-prd/wp-content/uploads/sites/240/2018/05/Sasson-2014-Bible-ANE-JSB.pdf> .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s16> <http://purl.org/dc/terms/date> "2026-12-03"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s16> <http://purl.org/dc/terms/publisher> "Talbot School of Theology, Biola University" .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s16> <http://purl.org/dc/terms/title> "Scripture is for us, but not to us (Kenneth Way, The Good Book Blog)" .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s16> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s16> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "academic" .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s16> <https://schema.org/url> <https://www.biola.edu/blogs/good-book-blog/2021/scripture-is-for-us-but-not-to-us> .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s17> <http://purl.org/dc/terms/date> "2026-12-03"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s17> <http://purl.org/dc/terms/publisher> "eBible.org" .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s17> <http://purl.org/dc/terms/title> "Romans 15 (World English Bible Updated)" .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s17> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s17> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s17> <https://schema.org/url> <https://ebible.org/engwebu/ROM15.htm> .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s1> <http://purl.org/dc/terms/date> "2026-12-03"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s1> <http://purl.org/dc/terms/publisher> "eBible.org" .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s1> <http://purl.org/dc/terms/title> "Genesis 1 (World English Bible Updated)" .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s1> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s1> <https://schema.org/url> <https://ebible.org/engwebu/GEN01.htm> .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s2> <http://purl.org/dc/terms/date> "2026-12-03"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s2> <http://purl.org/dc/terms/publisher> "eBible.org" .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s2> <http://purl.org/dc/terms/title> "Genesis 11 (World English Bible Updated)" .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s2> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s2> <https://schema.org/url> <https://ebible.org/engwebu/GEN11.htm> .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s3> <http://purl.org/dc/terms/date> "2026-12-03"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s3> <http://purl.org/dc/terms/publisher> "eBible.org" .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s3> <http://purl.org/dc/terms/title> "Genesis 12 (World English Bible Updated)" .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s3> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s3> <https://schema.org/url> <https://ebible.org/engwebu/GEN12.htm> .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s4> <http://purl.org/dc/terms/date> "2026-12-03"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s4> <http://purl.org/dc/terms/publisher> "eBible.org" .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s4> <http://purl.org/dc/terms/title> "Deuteronomy 26 (World English Bible Updated)" .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s4> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s4> <https://schema.org/url> <https://ebible.org/engwebu/DEU26.htm> .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s5> <http://purl.org/dc/terms/date> "2026-12-03"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s5> <http://purl.org/dc/terms/publisher> "eBible.org" .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s5> <http://purl.org/dc/terms/title> "Proverbs 22 (World English Bible Updated)" .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s5> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s5> <https://schema.org/url> <https://ebible.org/engwebu/PRO22.htm> .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s6> <http://purl.org/dc/terms/date> "2026-12-03"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s6> <http://purl.org/dc/terms/publisher> "eBible.org" .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s6> <http://purl.org/dc/terms/title> "2 Kings 18 (World English Bible Updated)" .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s6> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s6> <https://schema.org/url> <https://ebible.org/engwebu/2KI18.htm> .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s7> <http://purl.org/dc/terms/date> "2026-12-03"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s7> <http://purl.org/dc/terms/publisher> "eBible.org" .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s7> <http://purl.org/dc/terms/title> "Ezra 1 (World English Bible Updated)" .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s7> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s7> <https://schema.org/url> <https://ebible.org/engwebu/EZR01.htm> .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s8> <http://purl.org/dc/terms/date> "2026-12-03"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s8> <http://purl.org/dc/terms/publisher> "eBible.org" .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s8> <http://purl.org/dc/terms/title> "Isaiah 44 (World English Bible Updated)" .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s8> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s8> <https://schema.org/url> <https://ebible.org/engwebu/ISA44.htm> .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s9> <http://purl.org/dc/terms/date> "2026-12-03"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s9> <http://purl.org/dc/terms/publisher> "eBible.org" .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s9> <http://purl.org/dc/terms/title> "Daniel 1 (World English Bible Updated)" .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s9> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+  <https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s9> <https://schema.org/url> <https://ebible.org/engwebu/DAN01.htm> .
+}
 
 <https://github.com/john1hsu/bible-graph/id/pharisees#graph> {
   <https://github.com/john1hsu/bible-graph/id/pharisees/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#StudyQuestion> .
@@ -17535,6 +17727,7 @@
   <https://github.com/john1hsu/bible-graph/id/abraham/check/6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
   <https://github.com/john1hsu/bible-graph/id/abraham> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
   <https://github.com/john1hsu/bible-graph/id/abraham> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/bible-graph/id/patriarchs> .
+  <https://github.com/john1hsu/bible-graph/id/abraham> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/ancient-near-east> .
   <https://github.com/john1hsu/bible-graph/id/abraham> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/faith> .
   <https://github.com/john1hsu/bible-graph/id/abraham> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/israelites> .
   <https://github.com/john1hsu/bible-graph/id/abraham> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/ruths-vow-to-naomi> .
@@ -17592,8 +17785,14 @@
   <https://github.com/john1hsu/bible-graph/id/allegory> <https://github.com/john1hsu/bible-graph/ontology#contrastsWith> <https://github.com/john1hsu/bible-graph/id/parables-of-jesus> .
   <https://github.com/john1hsu/bible-graph/id/amarna-letters> <https://github.com/john1hsu/bible-graph/ontology#corroborates> <https://github.com/john1hsu/bible-graph/id/bethlehem> .
   <https://github.com/john1hsu/bible-graph/id/amarna-letters> <https://github.com/john1hsu/bible-graph/ontology#corroborates> <https://github.com/john1hsu/bible-graph/id/jerusalem> .
-  <https://github.com/john1hsu/bible-graph/id/ancient-near-east> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east/check/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east/check/3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east/check/4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-east> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/bible-graph/id/biblical-world> .
   <https://github.com/john1hsu/bible-graph/id/ancient-near-east> <https://github.com/john1hsu/bible-graph/ontology#explains> <https://github.com/john1hsu/bible-graph/id/solomons-dream-at-gibeon> .
+  <https://github.com/john1hsu/bible-graph/id/ancient-near-eastern-treaties> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/ancient-near-east> .
   <https://github.com/john1hsu/bible-graph/id/ancient-near-eastern-treaties> <https://github.com/john1hsu/bible-graph/ontology#explains> <https://github.com/john1hsu/bible-graph/id/abrahamic-covenant> .
   <https://github.com/john1hsu/bible-graph/id/ancient-near-eastern-treaties> <https://github.com/john1hsu/bible-graph/ontology#explains> <https://github.com/john1hsu/bible-graph/id/deuteronomy> .
   <https://github.com/john1hsu/bible-graph/id/ancient-near-eastern-treaties> <https://github.com/john1hsu/bible-graph/ontology#explains> <https://github.com/john1hsu/bible-graph/id/giving-of-the-law-at-sinai> .
@@ -17656,6 +17855,7 @@
   <https://github.com/john1hsu/bible-graph/id/baal> <https://github.com/john1hsu/bible-graph/ontology#explains> <https://github.com/john1hsu/bible-graph/id/elijah> .
   <https://github.com/john1hsu/bible-graph/id/babylon> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
   <https://github.com/john1hsu/bible-graph/id/babylon> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Place> .
+  <https://github.com/john1hsu/bible-graph/id/babylon> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/ancient-near-east> .
   <https://github.com/john1hsu/bible-graph/id/babylon> <https://github.com/john1hsu/bible-graph/ontology#siteOf> <https://github.com/john1hsu/bible-graph/id/babylonian-exile> .
   <https://github.com/john1hsu/bible-graph/id/babylonian-chronicle> <https://github.com/john1hsu/bible-graph/ontology#corroborates> <https://github.com/john1hsu/bible-graph/id/babylonian-exile> .
   <https://github.com/john1hsu/bible-graph/id/babylonian-exile/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
@@ -17667,6 +17867,7 @@
   <https://github.com/john1hsu/bible-graph/id/babylonian-exile> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/bible-graph/id/the-bible> .
   <https://github.com/john1hsu/bible-graph/id/babylonian-exile> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/bible-graph/id/the-story-of-the-bible> .
   <https://github.com/john1hsu/bible-graph/id/babylonian-exile> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/1-kings> .
+  <https://github.com/john1hsu/bible-graph/id/babylonian-exile> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/ancient-near-east> .
   <https://github.com/john1hsu/bible-graph/id/babylonian-exile> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/book-of-jeremiah> .
   <https://github.com/john1hsu/bible-graph/id/babylonian-exile> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/israelites> .
   <https://github.com/john1hsu/bible-graph/id/babylonian-exile> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/jeremiahs-temple-sermon> .
@@ -17799,6 +18000,8 @@
   <https://github.com/john1hsu/bible-graph/id/biblical-theology> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Field> .
   <https://github.com/john1hsu/bible-graph/id/biblical-theology> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/biblical-interpretation> .
   <https://github.com/john1hsu/bible-graph/id/biblical-theology> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/scripture-interprets-scripture> .
+  <https://github.com/john1hsu/bible-graph/id/biblical-world> <http://www.w3.org/2004/02/skos/core#narrower> <https://github.com/john1hsu/bible-graph/id/ancient-near-east> .
+  <https://github.com/john1hsu/bible-graph/id/biblical-world> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/bible-graph/id/ancient-near-east> .
   <https://github.com/john1hsu/bible-graph/id/binding-of-isaac/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
   <https://github.com/john1hsu/bible-graph/id/binding-of-isaac/check/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
   <https://github.com/john1hsu/bible-graph/id/binding-of-isaac/check/3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
@@ -18153,6 +18356,7 @@
   <https://github.com/john1hsu/bible-graph/id/edward-robinson> <https://github.com/john1hsu/bible-graph/ontology#introduced> <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> .
   <https://github.com/john1hsu/bible-graph/id/egypt-in-the-bible> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
   <https://github.com/john1hsu/bible-graph/id/egypt-in-the-bible> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Place> .
+  <https://github.com/john1hsu/bible-graph/id/egypt-in-the-bible> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/ancient-near-east> .
   <https://github.com/john1hsu/bible-graph/id/egypt-in-the-bible> <https://github.com/john1hsu/bible-graph/ontology#siteOf> <https://github.com/john1hsu/bible-graph/id/the-exodus> .
   <https://github.com/john1hsu/bible-graph/id/eisegesis> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/biblical-interpretation> .
   <https://github.com/john1hsu/bible-graph/id/eisegesis> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/reading-in-context> .
@@ -18254,6 +18458,7 @@
   <https://github.com/john1hsu/bible-graph/id/genesis> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/bible-graph/id/the-bible> .
   <https://github.com/john1hsu/bible-graph/id/genesis> <http://www.w3.org/2004/02/skos/core#narrower> <https://github.com/john1hsu/bible-graph/id/binding-of-isaac> .
   <https://github.com/john1hsu/bible-graph/id/genesis> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/bible-graph/id/binding-of-isaac> .
+  <https://github.com/john1hsu/bible-graph/id/genesis> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/ancient-near-east> .
   <https://github.com/john1hsu/bible-graph/id/genesis> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/deuteronomy> .
   <https://github.com/john1hsu/bible-graph/id/genesis> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/ruths-vow-to-naomi> .
   <https://github.com/john1hsu/bible-graph/id/genesis> <https://github.com/john1hsu/bible-graph/ontology#hasPart> <https://github.com/john1hsu/bible-graph/id/binding-of-isaac> .
@@ -18443,6 +18648,8 @@
   <https://github.com/john1hsu/bible-graph/id/great-commission> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/calling-of-the-first-disciples> .
   <https://github.com/john1hsu/bible-graph/id/great-commission> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/galilee> .
   <https://github.com/john1hsu/bible-graph/id/great-commission> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/gospel-of-matthew> .
+  <https://github.com/john1hsu/bible-graph/id/greco-roman-world> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/ancient-near-east> .
+  <https://github.com/john1hsu/bible-graph/id/greco-roman-world> <https://github.com/john1hsu/bible-graph/ontology#contrastsWith> <https://github.com/john1hsu/bible-graph/id/ancient-near-east> .
   <https://github.com/john1hsu/bible-graph/id/greco-roman-world> <https://github.com/john1hsu/bible-graph/ontology#explains> <https://github.com/john1hsu/bible-graph/id/paul-at-the-areopagus> .
   <https://github.com/john1hsu/bible-graph/id/grief/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
   <https://github.com/john1hsu/bible-graph/id/grief/check/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
@@ -19654,6 +19861,7 @@
   <https://github.com/john1hsu/bible-graph/id/solomons-dream-at-gibeon> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/bible-graph/id/historical-books> .
   <https://github.com/john1hsu/bible-graph/id/solomons-dream-at-gibeon> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/bible-graph/id/old-testament> .
   <https://github.com/john1hsu/bible-graph/id/solomons-dream-at-gibeon> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/bible-graph/id/the-bible> .
+  <https://github.com/john1hsu/bible-graph/id/solomons-dream-at-gibeon> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/ancient-near-east> .
   <https://github.com/john1hsu/bible-graph/id/solomons-dream-at-gibeon> <https://github.com/john1hsu/bible-graph/ontology#requires> <https://github.com/john1hsu/bible-graph/id/old-testament> .
   <https://github.com/john1hsu/bible-graph/id/song-of-the-sea/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
   <https://github.com/john1hsu/bible-graph/id/song-of-the-sea/check/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .

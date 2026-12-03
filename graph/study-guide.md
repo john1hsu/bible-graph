@@ -4,6 +4,16 @@ Every study question, step-by-step practice and before/after reading in the grap
 
 ## background-and-culture
 
+### [Ancient Near East](../articles/background-and-culture/ancient-near-east.md) — Place
+
+Read: Genesis 1:1-2; Genesis 1:14-18; Genesis 1:27; Genesis 11:27-32; Genesis 12:10; Deuteronomy 26:5; 2 Kings 18:13-14; Proverbs 22:17-21; Isaiah 44:9-20; Daniel 1:1-4; Ezra 1:1-3; Acts 7:22; Romans 15:4
+
+Study questions:
+- Trace Abram's family in Genesis 11:27-32 and 12:10. Which great centres of the ancient Near East does the story touch before Abram ever settles in Canaan?
+- Genesis 1:14-18 calls the sun and moon "the greater light" and "the lesser light" and gives them a job. Why might that wording have mattered to readers whose neighbours worshipped the sun and moon as gods?
+- Daniel 1:4 says the young exiles were taught "the learning and the language of the Chaldeans." How did Daniel and his friends live faithfully inside another nation's culture, and what might that say to Christians today?
+- Romans 15:4 says the older Scriptures were written "for our learning." How can we receive them as written for us while remembering they were first written to ancient people in their own world?
+
 ### [Pharisees](../articles/background-and-culture/pharisees.md) — Group
 
 Read: Matthew 23:1-28; Mark 7:1-13; Acts 23:6-9; Philippians 3:5-6; Acts 5:34-39; John 3:1-2; Luke 13:31; Luke 7:36

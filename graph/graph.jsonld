@@ -673,6 +673,135 @@
    ]
   },
   {
+   "@id": "bg:ancient-near-east",
+   "@type": "bgo:Place",
+   "bgo:basis": "debated",
+   "bgo:contrastsWith": {
+    "@id": "bg:greco-roman-world"
+   },
+   "bgo:domain": "background-and-culture",
+   "bgo:file": "articles/background-and-culture/ancient-near-east.md",
+   "bgo:keyReference": [
+    "2 Kings 18:13-14",
+    "Acts 7:22",
+    "Daniel 1:1-4",
+    "Deuteronomy 26:5",
+    "Ezra 1:1-3",
+    "Genesis 11:27-32",
+    "Genesis 12:10",
+    "Genesis 1:1-2",
+    "Genesis 1:14-18",
+    "Genesis 1:27",
+    "Isaiah 44:9-20",
+    "Proverbs 22:17-21",
+    "Romans 15:4"
+   ],
+   "bgo:level": "introductory",
+   "bgo:studiedIn": {
+    "@id": "bg:biblical-archaeology"
+   },
+   "dcterms:created": {
+    "@type": "xsd:date",
+    "@value": "2026-12-03"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s10"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s11"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s12"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s13"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s14"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s15"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s16"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s17"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s4"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s5"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s6"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s7"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s8"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s9"
+    }
+   ],
+   "rdfs:label": "Ancient Near East",
+   "skos:altLabel": [
+    "ANE",
+    "Israel's ancient neighbours",
+    "the ancient Near Eastern world"
+   ],
+   "skos:broader": {
+    "@id": "bg:biblical-world"
+   },
+   "skos:definition": "The modern name for the ancient world of Egypt, Mesopotamia, Anatolia, Persia, Arabia and the Levant between which Israel lived, from about the fourth millennium to the fourth century BC; the setting of most of the Old Testament and the cultural world its writers shared, used and answered.",
+   "skos:inScheme": {
+    "@id": "https://github.com/john1hsu/bible-graph/id/scheme/background-and-culture"
+   },
+   "skos:prefLabel": "Ancient Near East",
+   "skos:related": [
+    {
+     "@id": "bg:abraham"
+    },
+    {
+     "@id": "bg:ancient-near-eastern-treaties"
+    },
+    {
+     "@id": "bg:babylon"
+    },
+    {
+     "@id": "bg:babylonian-exile"
+    },
+    {
+     "@id": "bg:biblical-archaeology"
+    },
+    {
+     "@id": "bg:egypt-in-the-bible"
+    },
+    {
+     "@id": "bg:genesis"
+    },
+    {
+     "@id": "bg:greco-roman-world"
+    },
+    {
+     "@id": "bg:solomons-dream-at-gibeon"
+    }
+   ]
+  },
+  {
    "@id": "bg:antiquities-of-the-jews",
    "@type": "bgo:Work",
    "bgo:authoredBy": {
@@ -12876,6 +13005,38 @@
    "rdfs:label": "Acts ends with Paul under guard in Rome yet preaching \"with all boldness, none forbidding him\" (28:31). Why might Luke end there rather than with Paul's trial, and what does that say about the ongoing story the church still lives in?"
   },
   {
+   "@id": "https://github.com/john1hsu/bible-graph/id/ancient-near-east/check/1",
+   "@type": "bgo:StudyQuestion",
+   "bgo:questionFor": {
+    "@id": "bg:ancient-near-east"
+   },
+   "rdfs:label": "Trace Abram's family in Genesis 11:27-32 and 12:10. Which great centres of the ancient Near East does the story touch before Abram ever settles in Canaan?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/ancient-near-east/check/2",
+   "@type": "bgo:StudyQuestion",
+   "bgo:questionFor": {
+    "@id": "bg:ancient-near-east"
+   },
+   "rdfs:label": "Genesis 1:14-18 calls the sun and moon \"the greater light\" and \"the lesser light\" and gives them a job. Why might that wording have mattered to readers whose neighbours worshipped the sun and moon as gods?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/ancient-near-east/check/3",
+   "@type": "bgo:StudyQuestion",
+   "bgo:questionFor": {
+    "@id": "bg:ancient-near-east"
+   },
+   "rdfs:label": "Daniel 1:4 says the young exiles were taught \"the learning and the language of the Chaldeans.\" How did Daniel and his friends live faithfully inside another nation's culture, and what might that say to Christians today?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/ancient-near-east/check/4",
+   "@type": "bgo:StudyQuestion",
+   "bgo:questionFor": {
+    "@id": "bg:ancient-near-east"
+   },
+   "rdfs:label": "Romans 15:4 says the older Scriptures were written \"for our learning.\" How can we receive them as written for us while remembering they were first written to ancient people in their own world?"
+  },
+  {
    "@id": "https://github.com/john1hsu/bible-graph/id/antiquities-of-the-jews/check/1",
    "@type": "bgo:StudyQuestion",
    "bgo:questionFor": {
@@ -17887,6 +18048,244 @@
    "dcterms:title": "Colossians 4:14 (World English Bible and King James Version, parallel)",
    "schema:url": {
     "@id": "https://biblehub.com/parallel/colossians/4-14.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s1",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-03"
+   },
+   "dcterms:publisher": "eBible.org",
+   "dcterms:title": "Genesis 1 (World English Bible Updated)",
+   "schema:url": {
+    "@id": "https://ebible.org/engwebu/GEN01.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s10",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-03"
+   },
+   "dcterms:publisher": "eBible.org",
+   "dcterms:title": "Acts 7 (World English Bible Updated)",
+   "schema:url": {
+    "@id": "https://ebible.org/engwebu/ACT07.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s11",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "reference-work",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-03"
+   },
+   "dcterms:publisher": "Lexham Press / Biblia.com",
+   "dcterms:title": "Ancient Near East (The Lexham Bible Dictionary)",
+   "schema:url": {
+    "@id": "https://biblia.com/books/lbd/word/Ancient_Near_East"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s12",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "reference-work",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-03"
+   },
+   "dcterms:publisher": "Bible Gateway",
+   "dcterms:title": "Fertile Crescent (Encyclopedia of the Bible)",
+   "schema:url": {
+    "@id": "https://biblegateway.com/resources/encyclopedia-of-the-bible/Fertile-Crescent"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s13",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "academic",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-03"
+   },
+   "dcterms:publisher": "Open Yale Courses, Yale University",
+   "dcterms:title": "Lecture 2: The Hebrew Bible in Its Ancient Near Eastern Setting: Biblical Religion in Context (Christine Hayes, RLST 145)",
+   "schema:url": {
+    "@id": "https://oyc.yale.edu/node/1725"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s14",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "academic",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-03"
+   },
+   "dcterms:publisher": "Open Yale Courses, Yale University",
+   "dcterms:title": "Lecture 3: The Hebrew Bible in Its Ancient Near Eastern Setting: Genesis 1-4 in Context (Christine Hayes, RLST 145)",
+   "schema:url": {
+    "@id": "https://oyc.yale.edu/religious-studies/rlst-145/lecture-3"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s15",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "textbook",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-03"
+   },
+   "dcterms:publisher": "Vanderbilt University (author's posted copy)",
+   "dcterms:title": "The Bible and the Ancient Near East (Jack M. Sasson, in The Jewish Study Bible, 2nd ed., Oxford University Press, 2014, pp. 2137-43)",
+   "schema:url": {
+    "@id": "https://cdn.vanderbilt.edu/t2-my/my-prd/wp-content/uploads/sites/240/2018/05/Sasson-2014-Bible-ANE-JSB.pdf"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s16",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "academic",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-03"
+   },
+   "dcterms:publisher": "Talbot School of Theology, Biola University",
+   "dcterms:title": "Scripture is for us, but not to us (Kenneth Way, The Good Book Blog)",
+   "schema:url": {
+    "@id": "https://www.biola.edu/blogs/good-book-blog/2021/scripture-is-for-us-but-not-to-us"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s17",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-03"
+   },
+   "dcterms:publisher": "eBible.org",
+   "dcterms:title": "Romans 15 (World English Bible Updated)",
+   "schema:url": {
+    "@id": "https://ebible.org/engwebu/ROM15.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s2",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-03"
+   },
+   "dcterms:publisher": "eBible.org",
+   "dcterms:title": "Genesis 11 (World English Bible Updated)",
+   "schema:url": {
+    "@id": "https://ebible.org/engwebu/GEN11.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s3",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-03"
+   },
+   "dcterms:publisher": "eBible.org",
+   "dcterms:title": "Genesis 12 (World English Bible Updated)",
+   "schema:url": {
+    "@id": "https://ebible.org/engwebu/GEN12.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s4",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-03"
+   },
+   "dcterms:publisher": "eBible.org",
+   "dcterms:title": "Deuteronomy 26 (World English Bible Updated)",
+   "schema:url": {
+    "@id": "https://ebible.org/engwebu/DEU26.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s5",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-03"
+   },
+   "dcterms:publisher": "eBible.org",
+   "dcterms:title": "Proverbs 22 (World English Bible Updated)",
+   "schema:url": {
+    "@id": "https://ebible.org/engwebu/PRO22.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s6",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-03"
+   },
+   "dcterms:publisher": "eBible.org",
+   "dcterms:title": "2 Kings 18 (World English Bible Updated)",
+   "schema:url": {
+    "@id": "https://ebible.org/engwebu/2KI18.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s7",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-03"
+   },
+   "dcterms:publisher": "eBible.org",
+   "dcterms:title": "Ezra 1 (World English Bible Updated)",
+   "schema:url": {
+    "@id": "https://ebible.org/engwebu/EZR01.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s8",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-03"
+   },
+   "dcterms:publisher": "eBible.org",
+   "dcterms:title": "Isaiah 44 (World English Bible Updated)",
+   "schema:url": {
+    "@id": "https://ebible.org/engwebu/ISA44.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/ancient-near-east/s9",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-03"
+   },
+   "dcterms:publisher": "eBible.org",
+   "dcterms:title": "Daniel 1 (World English Bible Updated)",
+   "schema:url": {
+    "@id": "https://ebible.org/engwebu/DAN01.htm"
    }
   },
   {

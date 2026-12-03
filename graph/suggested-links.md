@@ -27,5 +27,5 @@ Pairs of written nodes that share many neighbours but are not yet connected (Ada
 | 2.71 | `bg:acts-of-the-apostles` | `bg:gospel-of-mark` | `bg:apostles`, `bg:book-of-isaiah`, `bg:gospel-of-luke`, `bg:gospels`, `bg:kingdom-of-god` |
 | 2.69 | `bg:crucifixion-of-jesus` | `bg:kingdom-of-god` | `bg:gospel-of-mark`, `bg:gospels`, `bg:jerusalem`, `bg:jesus`, `bg:psalm-22` |
 | 2.68 | `bg:gospel-of-luke` | `bg:public-ministry-of-jesus` | `bg:baptism-of-jesus`, `bg:calling-of-the-first-disciples`, `bg:gospels`, `bg:jerusalem`, `bg:john-the-baptist` |
-| 2.66 | `bg:book-of-ezra` | `bg:book-of-isaiah` | `bg:babylonian-exile`, `bg:book-of-jeremiah`, `bg:cyrus-the-great`, `bg:jerusalem`, `bg:old-testament` |
+| 2.65 | `bg:book-of-ezra` | `bg:book-of-isaiah` | `bg:babylonian-exile`, `bg:book-of-jeremiah`, `bg:cyrus-the-great`, `bg:jerusalem`, `bg:old-testament` |
 | 2.64 | `bg:book-of-isaiah` | `bg:public-ministry-of-jesus` | `bg:baptism-of-jesus`, `bg:crucifixion-of-jesus`, `bg:galilee`, `bg:gospels`, `bg:jerusalem` |

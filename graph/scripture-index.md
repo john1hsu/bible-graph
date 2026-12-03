@@ -6,7 +6,10 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 
 - **Genesis 1:1** — [Masoretic Text](../articles/manuscripts-translations-and-archaeology/masoretic-text.md) (Manuscript)
 - **Genesis 1:1** — [The Story of the Bible](../articles/bible-basics/the-story-of-the-bible.md) (Concept)
+- **Genesis 1:1-2** — [Ancient Near East](../articles/background-and-culture/ancient-near-east.md) (Place)
 - **Genesis 1:1–2:3** — [Genesis](../articles/old-testament-books/genesis.md) (Book)
+- **Genesis 1:14-18** — [Ancient Near East](../articles/background-and-culture/ancient-near-east.md) (Place)
+- **Genesis 1:27** — [Ancient Near East](../articles/background-and-culture/ancient-near-east.md) (Place)
 - **Genesis 1:27** — [The Story of the Bible](../articles/bible-basics/the-story-of-the-bible.md) (Concept)
 - **Genesis 1:31** — [The Story of the Bible](../articles/bible-basics/the-story-of-the-bible.md) (Concept)
 - **Genesis 2:4-7** — [Genesis](../articles/old-testament-books/genesis.md) (Book)
@@ -15,11 +18,13 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 - **Genesis 6:8** — [Grace](../articles/themes-and-theology/grace.md) (Theme)
 - **Genesis 11:1-9** — [Pentecost](../articles/events-and-timeline/pentecost.md) (Event)
 - **Genesis 11:26-32** — [Abraham](../articles/old-testament-people/abraham.md) (Person)
+- **Genesis 11:27-32** — [Ancient Near East](../articles/background-and-culture/ancient-near-east.md) (Place)
 - **Genesis 12:1** — [Ruth's Vow to Naomi](../articles/key-passages/ruths-vow-to-naomi.md) (Passage)
 - **Genesis 12:1-3** — [Genesis](../articles/old-testament-books/genesis.md) (Book)
 - **Genesis 12:1-3** — [The Story of the Bible](../articles/bible-basics/the-story-of-the-bible.md) (Concept)
 - **Genesis 12:1-7** — [Abrahamic Covenant](../articles/themes-and-theology/abrahamic-covenant.md) (Covenant)
 - **Genesis 12:1-9** — [Abraham](../articles/old-testament-people/abraham.md) (Person)
+- **Genesis 12:10** — [Ancient Near East](../articles/background-and-culture/ancient-near-east.md) (Place)
 - **Genesis 12:10-20** — [Abraham](../articles/old-testament-people/abraham.md) (Person)
 - **Genesis 13:10-11** — [Jordan River](../articles/places-and-geography/jordan-river.md) (Place)
 - **Genesis 14:18-20** — [Jerusalem](../articles/places-and-geography/jerusalem.md) (Place)
@@ -148,6 +153,7 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 - **Deuteronomy 25:5-6** — [Sadducees](../articles/background-and-culture/sadducees.md) (Group)
 - **Deuteronomy 25:5-10** — [Book of Ruth](../articles/old-testament-books/book-of-ruth.md) (Book)
 - **Deuteronomy 25:5-10** — [The Sadducees' Question about the Resurrection](../articles/life-and-teachings-of-jesus/sadducees-question-about-the-resurrection.md) (Passage)
+- **Deuteronomy 26:5** — [Ancient Near East](../articles/background-and-culture/ancient-near-east.md) (Place)
 - **Deuteronomy 28:64** — [Babylonian Exile](../articles/events-and-timeline/babylonian-exile.md) (Event)
 - **Deuteronomy 29:1** — [Mosaic Covenant](../articles/themes-and-theology/mosaic-covenant.md) (Covenant)
 - **Deuteronomy 29:10-15** — [Mosaic Covenant](../articles/themes-and-theology/mosaic-covenant.md) (Covenant)
@@ -251,6 +257,7 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 - **2 Kings 5:1-15** — [Jordan River](../articles/places-and-geography/jordan-river.md) (Place)
 - **2 Kings 15:29** — [Galilee](../articles/places-and-geography/galilee.md) (Place)
 - **2 Kings 17:5-18** — [Israelites](../articles/old-testament-people/israelites.md) (Group)
+- **2 Kings 18:13-14** — [Ancient Near East](../articles/background-and-culture/ancient-near-east.md) (Place)
 - **2 Kings 20:20** — [Biblical Archaeology](../articles/manuscripts-translations-and-archaeology/biblical-archaeology.md) (Field)
 - **2 Kings 20:20** — [Jerusalem](../articles/places-and-geography/jerusalem.md) (Place)
 - **2 Kings 22:8-13** — [Deuteronomy](../articles/old-testament-books/deuteronomy.md) (Book)
@@ -276,6 +283,7 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 
 ## Ezra
 
+- **Ezra 1:1-3** — [Ancient Near East](../articles/background-and-culture/ancient-near-east.md) (Place)
 - **Ezra 1:1-4** — [Book of Ezra](../articles/old-testament-books/book-of-ezra.md) (Book)
 - **Ezra 1:1-11** — [Babylonian Exile](../articles/events-and-timeline/babylonian-exile.md) (Event)
 - **Ezra 2:21** — [Bethlehem](../articles/places-and-geography/bethlehem.md) (Place)
@@ -357,6 +365,7 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 
 - **Proverbs 7:3** — [Scripture Memorization](../articles/study-practices/scripture-memorization.md) (Practice)
 - **Proverbs 11:1-3** — [Hebrew Poetry](../articles/interpretation/hebrew-poetry.md) (Genre)
+- **Proverbs 22:17-21** — [Ancient Near East](../articles/background-and-culture/ancient-near-east.md) (Place)
 - **Proverbs 26:4-5** — [Genre in the Bible](../articles/interpretation/genre-in-the-bible.md) (Method)
 - **Proverbs 30:7-9** — [Money and Generosity](../articles/living-the-word/money-and-generosity.md) (LifeSituation)
 
@@ -386,6 +395,7 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 - **Isaiah 41:8** — [Abraham](../articles/old-testament-people/abraham.md) (Person)
 - **Isaiah 42:1** — [Baptism of Jesus](../articles/life-and-teachings-of-jesus/baptism-of-jesus.md) (Event)
 - **Isaiah 42:1** — [The Suffering Servant](../articles/key-passages/suffering-servant.md) (Passage)
+- **Isaiah 44:9-20** — [Ancient Near East](../articles/background-and-culture/ancient-near-east.md) (Place)
 - **Isaiah 45:1** — [Book of Isaiah](../articles/old-testament-books/book-of-isaiah.md) (Book)
 - **Isaiah 49:3** — [The Suffering Servant](../articles/key-passages/suffering-servant.md) (Passage)
 - **Isaiah 52:7** — [Kingdom of God](../articles/themes-and-theology/kingdom-of-god.md) (Theme)
@@ -445,6 +455,7 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 
 ## Daniel
 
+- **Daniel 1:1-4** — [Ancient Near East](../articles/background-and-culture/ancient-near-east.md) (Place)
 - **Daniel 1:1-7** — [Babylonian Exile](../articles/events-and-timeline/babylonian-exile.md) (Event)
 - **Daniel 2:4** — [Old Testament](../articles/bible-basics/old-testament.md) (Collection)
 - **Daniel 2:44** — [Kingdom of God](../articles/themes-and-theology/kingdom-of-god.md) (Theme)
@@ -830,6 +841,7 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 - **Acts 5:17-18** — [Sadducees](../articles/background-and-culture/sadducees.md) (Group)
 - **Acts 5:34-39** — [Pharisees](../articles/background-and-culture/pharisees.md) (Group)
 - **Acts 7:20-24** — [Moses](../articles/old-testament-people/moses.md) (Person)
+- **Acts 7:22** — [Ancient Near East](../articles/background-and-culture/ancient-near-east.md) (Place)
 - **Acts 7:47-50** — [1 Kings](../articles/old-testament-books/1-kings.md) (Book)
 - **Acts 7:48-50** — [Paul at the Areopagus](../articles/key-passages/paul-at-the-areopagus.md) (Passage)
 - **Acts 7:58** — [Acts of the Apostles](../articles/new-testament-books/acts-of-the-apostles.md) (Book)
@@ -933,6 +945,7 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 - **Romans 12:17-21** — [Forgiveness in the Bible](../articles/living-the-word/forgiveness-in-the-bible.md) (LifeSituation)
 - **Romans 13:8-10** — [Loving Your Neighbor](../articles/living-the-word/loving-your-neighbor.md) (LifeSituation)
 - **Romans 14:17** — [Kingdom of God](../articles/themes-and-theology/kingdom-of-god.md) (Theme)
+- **Romans 15:4** — [Ancient Near East](../articles/background-and-culture/ancient-near-east.md) (Place)
 - **Romans 15:4** — [Old Testament](../articles/bible-basics/old-testament.md) (Collection)
 - **Romans 16:7** — [The Apostles of Jesus](../articles/new-testament-people/apostles.md) (Group)
 
