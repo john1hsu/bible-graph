@@ -12300,6 +12300,148 @@
    ]
   },
   {
+   "@id": "bg:table-of-nations",
+   "@type": "bgo:Passage",
+   "bgo:basis": "debated",
+   "bgo:domain": "key-passages",
+   "bgo:features": [
+    {
+     "@id": "bg:ancient-near-east"
+    },
+    {
+     "@id": "bg:babylon"
+    },
+    {
+     "@id": "bg:egypt-in-the-bible"
+    },
+    {
+     "@id": "bg:noah"
+    }
+   ],
+   "bgo:file": "articles/key-passages/table-of-nations.md",
+   "bgo:keyReference": [
+    "1 Chronicles 1:4-23",
+    "Acts 17:26-27",
+    "Acts 2:5-11",
+    "Deuteronomy 32:8-9",
+    "Genesis 10",
+    "Genesis 11:1-26",
+    "Genesis 12:1-3",
+    "Genesis 9:1, 9:18-27",
+    "Luke 10:1-17",
+    "Revelation 7:9"
+   ],
+   "bgo:level": "introductory",
+   "bgo:partOf": {
+    "@id": "bg:genesis"
+   },
+   "bgo:requires": {
+    "@id": "bg:genesis"
+   },
+   "bgo:teaches": {
+    "@id": "bg:the-nations"
+   },
+   "dcterms:created": {
+    "@type": "xsd:date",
+    "@value": "2026-12-04"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s10"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s11"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s12"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s13"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s14"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s15"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s16"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s4"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s5"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s6"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s7"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s8"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s9"
+    }
+   ],
+   "rdfs:label": "The Table of Nations",
+   "skos:altLabel": [
+    "Genesis 10",
+    "Table of the Nations",
+    "the descendants of Shem Ham and Japheth",
+    "the generations of the sons of Noah",
+    "the seventy nations"
+   ],
+   "skos:broader": {
+    "@id": "bg:genesis"
+   },
+   "skos:definition": "The genealogy in Genesis 10 that traces the peoples of the known world to Noah's three sons, Japheth, Ham and Shem, \"after their families, according to their languages, in their lands and their nations\"; a map of the ancient Near Eastern world in the form of a family tree, which presents all nations as one human family and sets the stage for God's call of Abram to bless \"all the families of the earth\".",
+   "skos:inScheme": {
+    "@id": "https://github.com/john1hsu/bible-graph/id/scheme/key-passages"
+   },
+   "skos:prefLabel": "The Table of Nations",
+   "skos:related": [
+    {
+     "@id": "bg:abraham"
+    },
+    {
+     "@id": "bg:abrahamic-covenant"
+    },
+    {
+     "@id": "bg:ancient-near-east"
+    },
+    {
+     "@id": "bg:babylon"
+    },
+    {
+     "@id": "bg:egypt-in-the-bible"
+    },
+    {
+     "@id": "bg:paul-at-the-areopagus"
+    },
+    {
+     "@id": "bg:pentecost"
+    },
+    {
+     "@id": "bg:septuagint"
+    },
+    {
+     "@id": "bg:tower-of-babel"
+    }
+   ]
+  },
+  {
    "@id": "bg:textual-criticism",
    "@type": "bgo:Field",
    "bgo:basis": "debated",
@@ -36377,6 +36519,230 @@
    }
   },
   {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s1",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-04"
+   },
+   "dcterms:publisher": "eBible.org",
+   "dcterms:title": "Genesis 10 (World English Bible Updated)",
+   "schema:url": {
+    "@id": "https://ebible.org/engwebu/GEN10.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s10",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-04"
+   },
+   "dcterms:publisher": "United States Conference of Catholic Bishops",
+   "dcterms:title": "Genesis, chapter 10, with notes (New American Bible, Revised Edition)",
+   "schema:url": {
+    "@id": "https://bible.usccb.org/bible/genesis/10"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s11",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "institutional",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-04"
+   },
+   "dcterms:publisher": "TheTorah.com",
+   "dcterms:title": "The Table of Nations: The Geography of the World in Genesis 10 (John Day)",
+   "schema:url": {
+    "@id": "https://www.thetorah.com/article/the-table-of-nations-the-geography-of-the-world-in-genesis-10"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s12",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "reference-work",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-04"
+   },
+   "dcterms:publisher": "Encyclopedia.com",
+   "dcterms:title": "Nations, The Seventy, Encyclopaedia Judaica",
+   "schema:url": {
+    "@id": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/nations-seventy"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s13",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "reference-work",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-04"
+   },
+   "dcterms:publisher": "Bible History Online",
+   "dcterms:title": "Table of Nations (T. G. Pinches), International Standard Bible Encyclopedia (1915)",
+   "schema:url": {
+    "@id": "https://bible-history.com/isbe/t/table+of+nations"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s14",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "primary",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-04"
+   },
+   "dcterms:publisher": "New Advent",
+   "dcterms:title": "Augustine, City of God, Book XVI, chapter 3",
+   "schema:url": {
+    "@id": "https://www.newadvent.org/fathers/120116.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s15",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "academic",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-04"
+   },
+   "dcterms:publisher": "Bryn Mawr Classical Review",
+   "dcterms:title": "Review of David M. Goldenberg, The Curse of Ham: Race and Slavery in Early Judaism, Christianity, and Islam (BMCR 2004.02.53)",
+   "schema:url": {
+    "@id": "https://bmcr.brynmawr.edu/2004/2004.02.53"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s16",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-04"
+   },
+   "dcterms:publisher": "eBible.org",
+   "dcterms:title": "Luke 10 (World English Bible Updated)",
+   "schema:url": {
+    "@id": "https://ebible.org/engwebu/LUK10.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s2",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-04"
+   },
+   "dcterms:publisher": "eBible.org",
+   "dcterms:title": "Genesis 9 (World English Bible Updated)",
+   "schema:url": {
+    "@id": "https://ebible.org/engwebu/GEN09.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s3",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-04"
+   },
+   "dcterms:publisher": "eBible.org",
+   "dcterms:title": "Genesis 11 (World English Bible Updated)",
+   "schema:url": {
+    "@id": "https://ebible.org/engwebu/GEN11.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s4",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-04"
+   },
+   "dcterms:publisher": "eBible.org",
+   "dcterms:title": "Genesis 12 (World English Bible Updated)",
+   "schema:url": {
+    "@id": "https://ebible.org/engwebu/GEN12.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s5",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-04"
+   },
+   "dcterms:publisher": "eBible.org",
+   "dcterms:title": "1 Chronicles 1 (World English Bible Updated)",
+   "schema:url": {
+    "@id": "https://ebible.org/engwebu/1CH01.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s6",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-04"
+   },
+   "dcterms:publisher": "eBible.org",
+   "dcterms:title": "Acts 2 (World English Bible Updated)",
+   "schema:url": {
+    "@id": "https://ebible.org/engwebu/ACT02.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s7",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-04"
+   },
+   "dcterms:publisher": "eBible.org",
+   "dcterms:title": "Acts 17 (World English Bible Updated)",
+   "schema:url": {
+    "@id": "https://ebible.org/engwebu/ACT17.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s8",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-04"
+   },
+   "dcterms:publisher": "eBible.org",
+   "dcterms:title": "Deuteronomy 32 (World English Bible Updated)",
+   "schema:url": {
+    "@id": "https://ebible.org/engwebu/DEU32.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s9",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-04"
+   },
+   "dcterms:publisher": "eBible.org",
+   "dcterms:title": "Revelation 7 (World English Bible Updated)",
+   "schema:url": {
+    "@id": "https://ebible.org/engwebu/REV07.htm"
+   }
+  },
+  {
    "@id": "https://github.com/john1hsu/bible-graph/id/source/textual-criticism/s1",
    "@type": "bgo:Source",
    "bgo:sourceType": "encyclopedia",
@@ -37447,6 +37813,54 @@
     "@id": "bg:synagogue"
    },
    "rdfs:label": "Luke says Jesus went to the synagogue \"as was his custom\" (Luke 4:16). What would it look like for regular, shared hearing of Scripture to become a custom in your own life or small group?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/table-of-nations/check/1",
+   "@type": "bgo:StudyQuestion",
+   "bgo:questionFor": {
+    "@id": "bg:table-of-nations"
+   },
+   "rdfs:label": "Genesis 10 lists Noah's sons as \"Shem, Ham, and Japheth\" in verse 1, then describes their descendants in a different order (verses 2, 6 and 21). What is that order, and why might the writer save Shem for last?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/table-of-nations/check/2",
+   "@type": "bgo:StudyQuestion",
+   "bgo:questionFor": {
+    "@id": "bg:table-of-nations"
+   },
+   "rdfs:label": "Which phrase about families, languages, lands and nations is repeated in Genesis 10:5, 20, 31 and 32? What does the repetition suggest the chapter is mainly about?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/table-of-nations/check/3",
+   "@type": "bgo:StudyQuestion",
+   "bgo:questionFor": {
+    "@id": "bg:table-of-nations"
+   },
+   "rdfs:label": "Read Genesis 9:25-27. Whom does Noah actually curse? How does checking the text answer people who have used this passage to rank human races?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/table-of-nations/check/4",
+   "@type": "bgo:StudyQuestion",
+   "bgo:questionFor": {
+    "@id": "bg:table-of-nations"
+   },
+   "rdfs:label": "Genesis 10 ends with the nations spread over the earth, and Genesis 12:3 promises that \"all the families of the earth\" will be blessed through Abram. How does reading the two chapters together change the way you hear God's call to Abram?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/table-of-nations/check/5",
+   "@type": "bgo:StudyQuestion",
+   "bgo:questionFor": {
+    "@id": "bg:table-of-nations"
+   },
+   "rdfs:label": "Compare the list of nations in Acts 2:9-11 and the \"great multitude\" of Revelation 7:9 with Genesis 10. Where is the story of the nations heading?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/table-of-nations/check/6",
+   "@type": "bgo:StudyQuestion",
+   "bgo:questionFor": {
+    "@id": "bg:table-of-nations"
+   },
+   "rdfs:label": "Paul tells the Athenians that God \"made from one blood every nation\" (Acts 17:26, WEB). How might that conviction shape the way your church welcomes people from other backgrounds?"
   },
   {
    "@id": "https://github.com/john1hsu/bible-graph/id/textual-criticism/check/1",

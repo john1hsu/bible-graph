@@ -9,11 +9,11 @@ Pairs of written nodes that share many neighbours but are not yet connected (Ada
 | 4.04 | `bg:gospel-of-mark` | `bg:jesus` | `bg:apostles`, `bg:baptism-of-jesus`, `bg:book-of-isaiah`, `bg:calling-of-the-first-disciples`, `bg:crucifixion-of-jesus` |
 | 3.81 | `bg:book-of-isaiah` | `bg:kingdom-of-god` | `bg:acts-of-the-apostles`, `bg:galilee`, `bg:gospel-of-luke`, `bg:gospel-of-mark`, `bg:gospel-of-matthew` |
 | 3.69 | `bg:gospel-of-luke` | `bg:sermon-on-the-mount` | `bg:calling-of-the-first-disciples`, `bg:forgiveness-in-the-bible`, `bg:gospel-of-matthew`, `bg:kingdom-of-god`, `bg:lords-prayer` |
-| 3.68 | `bg:acts-of-the-apostles` | `bg:jesus` | `bg:apostles`, `bg:book-of-isaiah`, `bg:gospels`, `bg:jerusalem`, `bg:kingdom-of-god` |
-| 3.66 | `bg:book-of-isaiah` | `bg:second-temple-judaism` | `bg:babylonian-exile`, `bg:dead-sea-scrolls`, `bg:galilee`, `bg:jerusalem`, `bg:jesus` |
+| 3.67 | `bg:acts-of-the-apostles` | `bg:jesus` | `bg:apostles`, `bg:book-of-isaiah`, `bg:gospels`, `bg:jerusalem`, `bg:kingdom-of-god` |
+| 3.65 | `bg:book-of-isaiah` | `bg:second-temple-judaism` | `bg:babylonian-exile`, `bg:dead-sea-scrolls`, `bg:galilee`, `bg:jerusalem`, `bg:jesus` |
 | 3.40 | `bg:1-kings` | `bg:book-of-ezra` | `bg:2-chronicles`, `bg:babylonian-exile`, `bg:book-of-jeremiah`, `bg:historical-books`, `bg:jerusalem` |
 | 3.26 | `bg:calling-of-the-first-disciples` | `bg:gospels` | `bg:gospel-of-john`, `bg:gospel-of-luke`, `bg:gospel-of-mark`, `bg:gospel-of-matthew`, `bg:jesus` |
-| 3.24 | `bg:acts-of-the-apostles` | `bg:second-temple-judaism` | `bg:apostles`, `bg:barnabas`, `bg:jerusalem`, `bg:kingdom-of-god`, `bg:nazareth-sermon` |
+| 3.22 | `bg:acts-of-the-apostles` | `bg:second-temple-judaism` | `bg:apostles`, `bg:barnabas`, `bg:jerusalem`, `bg:kingdom-of-god`, `bg:nazareth-sermon` |
 | 3.05 | `bg:second-temple-judaism` | `bg:sermon-on-the-mount` | `bg:calling-of-the-first-disciples`, `bg:galilee`, `bg:jesus`, `bg:kingdom-of-god`, `bg:loving-your-neighbor` |
 | 3.04 | `bg:gospel-of-luke` | `bg:second-temple-judaism` | `bg:apostles`, `bg:calling-of-the-first-disciples`, `bg:jerusalem`, `bg:john-the-baptist`, `bg:kingdom-of-god` |
 | 2.93 | `bg:book-of-isaiah` | `bg:calling-of-the-first-disciples` | `bg:baptism-of-jesus`, `bg:book-of-jeremiah`, `bg:galilee`, `bg:gospel-of-luke`, `bg:gospel-of-mark` |
@@ -23,7 +23,7 @@ Pairs of written nodes that share many neighbours but are not yet connected (Ada
 | 2.79 | `bg:biblical-archaeology` | `bg:book-of-isaiah` | `bg:dead-sea-scrolls`, `bg:galilee`, `bg:hezekiah`, `bg:jerusalem`, `bg:the-temple` |
 | 2.78 | `bg:jerusalem` | `bg:nazareth-sermon` | `bg:1-kings`, `bg:acts-of-the-apostles`, `bg:book-of-isaiah`, `bg:galilee`, `bg:gospel-of-luke` |
 | 2.77 | `bg:book-of-isaiah` | `bg:psalm-22` | `bg:crucifixion-of-jesus`, `bg:dead-sea-scrolls`, `bg:gospel-of-mark`, `bg:gospel-of-matthew`, `bg:jesus` |
-| 2.73 | `bg:catholic-church` | `bg:grace` | `bg:abrahamic-covenant`, `bg:eastern-orthodoxy`, `bg:faith`, `bg:lutheranism`, `bg:mosaic-covenant` |
+| 2.72 | `bg:catholic-church` | `bg:grace` | `bg:abrahamic-covenant`, `bg:eastern-orthodoxy`, `bg:faith`, `bg:lutheranism`, `bg:mosaic-covenant` |
 | 2.71 | `bg:acts-of-the-apostles` | `bg:gospel-of-mark` | `bg:apostles`, `bg:book-of-isaiah`, `bg:gospel-of-luke`, `bg:gospels`, `bg:kingdom-of-god` |
 | 2.69 | `bg:crucifixion-of-jesus` | `bg:kingdom-of-god` | `bg:gospel-of-mark`, `bg:gospels`, `bg:jerusalem`, `bg:jesus`, `bg:psalm-22` |
 | 2.68 | `bg:gospel-of-luke` | `bg:public-ministry-of-jesus` | `bg:baptism-of-jesus`, `bg:calling-of-the-first-disciples`, `bg:gospels`, `bg:jerusalem`, `bg:john-the-baptist` |

@@ -16,12 +16,16 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 - **Genesis 3** — [The Story of the Bible](../articles/bible-basics/the-story-of-the-bible.md) (Concept)
 - **Genesis 3:15** — [Genesis](../articles/old-testament-books/genesis.md) (Book)
 - **Genesis 6:8** — [Grace](../articles/themes-and-theology/grace.md) (Theme)
+- **Genesis 9:1, 9:18-27** — [The Table of Nations](../articles/key-passages/table-of-nations.md) (Passage)
+- **Genesis 10** — [The Table of Nations](../articles/key-passages/table-of-nations.md) (Passage)
 - **Genesis 11:1-9** — [Pentecost](../articles/events-and-timeline/pentecost.md) (Event)
+- **Genesis 11:1-26** — [The Table of Nations](../articles/key-passages/table-of-nations.md) (Passage)
 - **Genesis 11:26-32** — [Abraham](../articles/old-testament-people/abraham.md) (Person)
 - **Genesis 11:27-32** — [Ancient Near East](../articles/background-and-culture/ancient-near-east.md) (Place)
 - **Genesis 12:1** — [Ruth's Vow to Naomi](../articles/key-passages/ruths-vow-to-naomi.md) (Passage)
 - **Genesis 12:1-3** — [Genesis](../articles/old-testament-books/genesis.md) (Book)
 - **Genesis 12:1-3** — [The Story of the Bible](../articles/bible-basics/the-story-of-the-bible.md) (Concept)
+- **Genesis 12:1-3** — [The Table of Nations](../articles/key-passages/table-of-nations.md) (Passage)
 - **Genesis 12:1-7** — [Abrahamic Covenant](../articles/themes-and-theology/abrahamic-covenant.md) (Covenant)
 - **Genesis 12:1-9** — [Abraham](../articles/old-testament-people/abraham.md) (Person)
 - **Genesis 12:10** — [Ancient Near East](../articles/background-and-culture/ancient-near-east.md) (Place)
@@ -161,6 +165,7 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 - **Deuteronomy 30:11-20** — [Deuteronomy](../articles/old-testament-books/deuteronomy.md) (Book)
 - **Deuteronomy 32:8** — [Dead Sea Scrolls](../articles/manuscripts-translations-and-archaeology/dead-sea-scrolls.md) (Manuscript)
 - **Deuteronomy 32:8** — [Textual Criticism](../articles/manuscripts-translations-and-archaeology/textual-criticism.md) (Field)
+- **Deuteronomy 32:8-9** — [The Table of Nations](../articles/key-passages/table-of-nations.md) (Passage)
 - **Deuteronomy 34:1-12** — [Deuteronomy](../articles/old-testament-books/deuteronomy.md) (Book)
 - **Deuteronomy 34:1-12** — [Moses](../articles/old-testament-people/moses.md) (Person)
 
@@ -267,6 +272,10 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 - **2 Kings 25:8-13** — [The Temple](../articles/places-and-geography/the-temple.md) (Place)
 - **2 Kings 25:21** — [Babylonian Exile](../articles/events-and-timeline/babylonian-exile.md) (Event)
 - **2 Kings 25:27-30** — [Babylonian Exile](../articles/events-and-timeline/babylonian-exile.md) (Event)
+
+## 1 Chronicles
+
+- **1 Chronicles 1:4-23** — [The Table of Nations](../articles/key-passages/table-of-nations.md) (Passage)
 
 ## 2 Chronicles
 
@@ -732,6 +741,7 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 - **Luke 9:51-56** — [Parable of the Good Samaritan](../articles/key-passages/parable-of-the-good-samaritan.md) (Parable)
 - **Luke 9:54-55** — [Elijah](../articles/old-testament-people/elijah.md) (Person)
 - **Luke 9:61-62** — [Calling of the First Disciples](../articles/life-and-teachings-of-jesus/calling-of-the-first-disciples.md) (Event)
+- **Luke 10:1-17** — [The Table of Nations](../articles/key-passages/table-of-nations.md) (Passage)
 - **Luke 10:25-37** — [Gospel of Luke](../articles/new-testament-books/gospel-of-luke.md) (Book)
 - **Luke 10:25-37** — [Loving Your Neighbor](../articles/living-the-word/loving-your-neighbor.md) (LifeSituation)
 - **Luke 10:25-37** — [Parable of the Good Samaritan](../articles/key-passages/parable-of-the-good-samaritan.md) (Parable)
@@ -829,6 +839,7 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 - **Acts 2:1-4** — [Acts of the Apostles](../articles/new-testament-books/acts-of-the-apostles.md) (Book)
 - **Acts 2:1-4** — [The Giving of the Law at Sinai](../articles/events-and-timeline/giving-of-the-law-at-sinai.md) (Event)
 - **Acts 2:1-47** — [Pentecost](../articles/events-and-timeline/pentecost.md) (Event)
+- **Acts 2:5-11** — [The Table of Nations](../articles/key-passages/table-of-nations.md) (Passage)
 - **Acts 2:6-8** — [Choosing a Bible Translation](../articles/study-practices/choosing-a-bible-translation.md) (Practice)
 - **Acts 2:14-41** — [Peter](../articles/new-testament-people/peter.md) (Person)
 - **Acts 2:39** — [Reformed Tradition](../articles/interpretation/reformed-tradition.md) (Tradition)
@@ -895,6 +906,7 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 - **Acts 17:16-34** — [Paul at the Areopagus](../articles/key-passages/paul-at-the-areopagus.md) (Passage)
 - **Acts 17:22-31** — [Paul at the Areopagus](../articles/key-passages/paul-at-the-areopagus.md) (Passage)
 - **Acts 17:23** — [Paul at the Areopagus](../articles/key-passages/paul-at-the-areopagus.md) (Passage)
+- **Acts 17:26-27** — [The Table of Nations](../articles/key-passages/table-of-nations.md) (Passage)
 - **Acts 17:28** — [Paul at the Areopagus](../articles/key-passages/paul-at-the-areopagus.md) (Passage)
 - **Acts 17:30-31** — [Paul at the Areopagus](../articles/key-passages/paul-at-the-areopagus.md) (Passage)
 - **Acts 18:3** — [Paul](../articles/new-testament-people/paul.md) (Person)
@@ -1118,6 +1130,7 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 
 - **Revelation 1:1-4** — [Genre in the Bible](../articles/interpretation/genre-in-the-bible.md) (Method)
 - **Revelation 3:14-22** — [Reading in Context](../articles/interpretation/reading-in-context.md) (Method)
+- **Revelation 7:9** — [The Table of Nations](../articles/key-passages/table-of-nations.md) (Passage)
 - **Revelation 11:15** — [Kingdom of God](../articles/themes-and-theology/kingdom-of-god.md) (Theme)
 - **Revelation 15:2-3** — [The Song of the Sea](../articles/key-passages/song-of-the-sea.md) (Passage)
 - **Revelation 21:1-5** — [The Story of the Bible](../articles/bible-basics/the-story-of-the-bible.md) (Concept)

@@ -11924,6 +11924,146 @@
   ]
  },
  {
+  "id": "bg:table-of-nations",
+  "title": "The Table of Nations",
+  "aliases": [
+   "Table of the Nations",
+   "Genesis 10",
+   "the generations of the sons of Noah",
+   "the seventy nations",
+   "the descendants of Shem Ham and Japheth"
+  ],
+  "type": "Passage",
+  "domain": "key-passages",
+  "level": "introductory",
+  "basis": "debated",
+  "file": "articles/key-passages/table-of-nations.md",
+  "created": "2026-12-04",
+  "summary": "The genealogy in Genesis 10 that traces the peoples of the known world to Noah's three sons, Japheth, Ham and Shem, \"after their families, according to their languages, in their lands and their nations\"; a map of the ancient Near Eastern world in the form of a family tree, which presents all nations as one human family and sets the stage for God's call of Abram to bless \"all the families of the earth\".",
+  "edges": [
+   {
+    "predicate": "skos:broader",
+    "object": "bg:genesis"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:tower-of-babel"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:ancient-near-east"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:abraham"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:abrahamic-covenant"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:pentecost"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:paul-at-the-areopagus"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:septuagint"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:egypt-in-the-bible"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:babylon"
+   },
+   {
+    "predicate": "bgo:requires",
+    "object": "bg:genesis"
+   },
+   {
+    "predicate": "bgo:partOf",
+    "object": "bg:genesis",
+    "source": "s1",
+    "confidence": "high"
+   },
+   {
+    "predicate": "bgo:features",
+    "object": "bg:noah",
+    "source": "s1",
+    "confidence": "high"
+   },
+   {
+    "predicate": "bgo:features",
+    "object": "bg:ancient-near-east",
+    "source": "s11",
+    "confidence": "high"
+   },
+   {
+    "predicate": "bgo:features",
+    "object": "bg:egypt-in-the-bible",
+    "source": "s1",
+    "confidence": "high"
+   },
+   {
+    "predicate": "bgo:features",
+    "object": "bg:babylon",
+    "source": "s1",
+    "confidence": "high"
+   },
+   {
+    "predicate": "bgo:teaches",
+    "object": "bg:the-nations",
+    "source": "s10",
+    "confidence": "medium"
+   }
+  ],
+  "references": [
+   "Genesis 10",
+   "Genesis 9:1, 9:18-27",
+   "Genesis 11:1-26",
+   "Genesis 12:1-3",
+   "1 Chronicles 1:4-23",
+   "Deuteronomy 32:8-9",
+   "Acts 2:5-11",
+   "Acts 17:26-27",
+   "Revelation 7:9",
+   "Luke 10:1-17"
+  ],
+  "studyQuestions": [
+   "Genesis 10 lists Noah's sons as \"Shem, Ham, and Japheth\" in verse 1, then describes their descendants in a different order (verses 2, 6 and 21). What is that order, and why might the writer save Shem for last?",
+   "Which phrase about families, languages, lands and nations is repeated in Genesis 10:5, 20, 31 and 32? What does the repetition suggest the chapter is mainly about?",
+   "Read Genesis 9:25-27. Whom does Noah actually curse? How does checking the text answer people who have used this passage to rank human races?",
+   "Genesis 10 ends with the nations spread over the earth, and Genesis 12:3 promises that \"all the families of the earth\" will be blessed through Abram. How does reading the two chapters together change the way you hear God's call to Abram?",
+   "Compare the list of nations in Acts 2:9-11 and the \"great multitude\" of Revelation 7:9 with Genesis 10. Where is the story of the nations heading?",
+   "Paul tells the Athenians that God \"made from one blood every nation\" (Acts 17:26, WEB). How might that conviction shape the way your church welcomes people from other backgrounds?"
+  ],
+  "steps": [],
+  "example": null,
+  "source_urls": [
+   "https://ebible.org/engwebu/GEN10.htm",
+   "https://ebible.org/engwebu/GEN09.htm",
+   "https://ebible.org/engwebu/GEN11.htm",
+   "https://ebible.org/engwebu/GEN12.htm",
+   "https://ebible.org/engwebu/1CH01.htm",
+   "https://ebible.org/engwebu/ACT02.htm",
+   "https://ebible.org/engwebu/ACT17.htm",
+   "https://ebible.org/engwebu/DEU32.htm",
+   "https://ebible.org/engwebu/REV07.htm",
+   "https://bible.usccb.org/bible/genesis/10",
+   "https://www.thetorah.com/article/the-table-of-nations-the-geography-of-the-world-in-genesis-10",
+   "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/nations-seventy",
+   "https://bible-history.com/isbe/t/table+of+nations",
+   "https://www.newadvent.org/fathers/120116.htm",
+   "https://bmcr.brynmawr.edu/2004/2004.02.53",
+   "https://ebible.org/engwebu/LUK10.htm"
+  ]
+ },
+ {
   "id": "bg:textual-criticism",
   "title": "Textual Criticism",
   "aliases": [

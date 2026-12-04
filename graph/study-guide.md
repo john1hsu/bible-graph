@@ -468,6 +468,18 @@ Study questions:
 - Jesus applies Isaiah 53:12 to himself in Luke 22:37, and 1 Peter 2:24 echoes Isaiah 53:5. What does each writer want you to understand about the cross?
 - The early Christian letter 1 Clement used this poem to call a church to humility. Where in your own life or church does the Servant's way of suffering for others speak most directly?
 
+### [The Table of Nations](../articles/key-passages/table-of-nations.md) — Passage
+
+Read: Genesis 10; Genesis 9:1, 9:18-27; Genesis 11:1-26; Genesis 12:1-3; 1 Chronicles 1:4-23; Deuteronomy 32:8-9; Acts 2:5-11; Acts 17:26-27; Revelation 7:9; Luke 10:1-17
+
+Study questions:
+- Genesis 10 lists Noah's sons as "Shem, Ham, and Japheth" in verse 1, then describes their descendants in a different order (verses 2, 6 and 21). What is that order, and why might the writer save Shem for last?
+- Which phrase about families, languages, lands and nations is repeated in Genesis 10:5, 20, 31 and 32? What does the repetition suggest the chapter is mainly about?
+- Read Genesis 9:25-27. Whom does Noah actually curse? How does checking the text answer people who have used this passage to rank human races?
+- Genesis 10 ends with the nations spread over the earth, and Genesis 12:3 promises that "all the families of the earth" will be blessed through Abram. How does reading the two chapters together change the way you hear God's call to Abram?
+- Compare the list of nations in Acts 2:9-11 and the "great multitude" of Revelation 7:9 with Genesis 10. Where is the story of the nations heading?
+- Paul tells the Athenians that God "made from one blood every nation" (Acts 17:26, WEB). How might that conviction shape the way your church welcomes people from other backgrounds?
+
 ## life-and-teachings-of-jesus
 
 ### [Baptism of Jesus](../articles/life-and-teachings-of-jesus/baptism-of-jesus.md) — Event

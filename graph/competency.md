@@ -49,6 +49,7 @@ _For each theme, covenant and doctrine, which books and passages teach it and wh
 | `bg:redemption` | Book of Ruth, Jordan River, The Exodus, The Song of the Sea |
 | `bg:repentance` | Jeremiah's Temple Sermon, John the Baptist |
 | `bg:resurrection-of-the-dead` | Deuterocanonical Books, Paul at the Areopagus, The Sadducees' Question about the Resurrection |
+| `bg:the-nations` | The Table of Nations |
 | `bg:trinity` | Baptism of Jesus |
 | `bg:wisdom` | Solomon's Dream at Gibeon |
 | `bg:worship` | Jeremiah's Temple Sermon, Laying the Foundation of the Second Temple, Synagogue |
@@ -90,7 +91,7 @@ _Which people, groups, places and events appear in each book, passage or event?_
 | `bg:book-of-jeremiah` | `bg:babylonian-exile` |
 | `bg:book-of-jeremiah` | `bg:baruch` |
 
-…and 67 more.
+…and 71 more.
 
 ## Popular misconceptions and what corrects them
 
@@ -102,9 +103,7 @@ _No results._
 
 _Which written people, groups, places and events are not yet linked to any book, passage or event they appear in?_ — `queries/07-unanchored.rq`
 
-| node | type |
-|---|---|
-| `bg:ancient-near-east` | bgo:Place |
+_No results._
 
 ## Orphan articles (gap)
 

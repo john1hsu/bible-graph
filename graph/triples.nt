@@ -14777,6 +14777,102 @@
 <https://github.com/john1hsu/bible-graph/id/source/synagogue/s9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
 <https://github.com/john1hsu/bible-graph/id/source/synagogue/s9> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
 <https://github.com/john1hsu/bible-graph/id/source/synagogue/s9> <https://schema.org/url> <https://biblehub.com/web/nehemiah/8.htm> .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s10> <http://purl.org/dc/terms/date> "2026-12-04"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s10> <http://purl.org/dc/terms/publisher> "United States Conference of Catholic Bishops" .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s10> <http://purl.org/dc/terms/title> "Genesis, chapter 10, with notes (New American Bible, Revised Edition)" .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s10> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s10> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s10> <https://schema.org/url> <https://bible.usccb.org/bible/genesis/10> .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s11> <http://purl.org/dc/terms/date> "2026-12-04"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s11> <http://purl.org/dc/terms/publisher> "TheTorah.com" .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s11> <http://purl.org/dc/terms/title> "The Table of Nations: The Geography of the World in Genesis 10 (John Day)" .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s11> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s11> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "institutional" .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s11> <https://schema.org/url> <https://www.thetorah.com/article/the-table-of-nations-the-geography-of-the-world-in-genesis-10> .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s12> <http://purl.org/dc/terms/date> "2026-12-04"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s12> <http://purl.org/dc/terms/publisher> "Encyclopedia.com" .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s12> <http://purl.org/dc/terms/title> "Nations, The Seventy, Encyclopaedia Judaica" .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s12> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s12> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "reference-work" .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s12> <https://schema.org/url> <https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/nations-seventy> .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s13> <http://purl.org/dc/terms/date> "2026-12-04"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s13> <http://purl.org/dc/terms/publisher> "Bible History Online" .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s13> <http://purl.org/dc/terms/title> "Table of Nations (T. G. Pinches), International Standard Bible Encyclopedia (1915)" .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s13> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s13> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "reference-work" .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s13> <https://schema.org/url> <https://bible-history.com/isbe/t/table+of+nations> .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s14> <http://purl.org/dc/terms/date> "2026-12-04"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s14> <http://purl.org/dc/terms/publisher> "New Advent" .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s14> <http://purl.org/dc/terms/title> "Augustine, City of God, Book XVI, chapter 3" .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s14> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s14> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "primary" .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s14> <https://schema.org/url> <https://www.newadvent.org/fathers/120116.htm> .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s15> <http://purl.org/dc/terms/date> "2026-12-04"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s15> <http://purl.org/dc/terms/publisher> "Bryn Mawr Classical Review" .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s15> <http://purl.org/dc/terms/title> "Review of David M. Goldenberg, The Curse of Ham: Race and Slavery in Early Judaism, Christianity, and Islam (BMCR 2004.02.53)" .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s15> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s15> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "academic" .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s15> <https://schema.org/url> <https://bmcr.brynmawr.edu/2004/2004.02.53> .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s16> <http://purl.org/dc/terms/date> "2026-12-04"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s16> <http://purl.org/dc/terms/publisher> "eBible.org" .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s16> <http://purl.org/dc/terms/title> "Luke 10 (World English Bible Updated)" .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s16> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s16> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s16> <https://schema.org/url> <https://ebible.org/engwebu/LUK10.htm> .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s1> <http://purl.org/dc/terms/date> "2026-12-04"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s1> <http://purl.org/dc/terms/publisher> "eBible.org" .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s1> <http://purl.org/dc/terms/title> "Genesis 10 (World English Bible Updated)" .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s1> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s1> <https://schema.org/url> <https://ebible.org/engwebu/GEN10.htm> .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s2> <http://purl.org/dc/terms/date> "2026-12-04"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s2> <http://purl.org/dc/terms/publisher> "eBible.org" .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s2> <http://purl.org/dc/terms/title> "Genesis 9 (World English Bible Updated)" .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s2> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s2> <https://schema.org/url> <https://ebible.org/engwebu/GEN09.htm> .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s3> <http://purl.org/dc/terms/date> "2026-12-04"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s3> <http://purl.org/dc/terms/publisher> "eBible.org" .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s3> <http://purl.org/dc/terms/title> "Genesis 11 (World English Bible Updated)" .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s3> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s3> <https://schema.org/url> <https://ebible.org/engwebu/GEN11.htm> .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s4> <http://purl.org/dc/terms/date> "2026-12-04"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s4> <http://purl.org/dc/terms/publisher> "eBible.org" .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s4> <http://purl.org/dc/terms/title> "Genesis 12 (World English Bible Updated)" .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s4> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s4> <https://schema.org/url> <https://ebible.org/engwebu/GEN12.htm> .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s5> <http://purl.org/dc/terms/date> "2026-12-04"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s5> <http://purl.org/dc/terms/publisher> "eBible.org" .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s5> <http://purl.org/dc/terms/title> "1 Chronicles 1 (World English Bible Updated)" .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s5> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s5> <https://schema.org/url> <https://ebible.org/engwebu/1CH01.htm> .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s6> <http://purl.org/dc/terms/date> "2026-12-04"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s6> <http://purl.org/dc/terms/publisher> "eBible.org" .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s6> <http://purl.org/dc/terms/title> "Acts 2 (World English Bible Updated)" .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s6> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s6> <https://schema.org/url> <https://ebible.org/engwebu/ACT02.htm> .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s7> <http://purl.org/dc/terms/date> "2026-12-04"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s7> <http://purl.org/dc/terms/publisher> "eBible.org" .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s7> <http://purl.org/dc/terms/title> "Acts 17 (World English Bible Updated)" .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s7> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s7> <https://schema.org/url> <https://ebible.org/engwebu/ACT17.htm> .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s8> <http://purl.org/dc/terms/date> "2026-12-04"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s8> <http://purl.org/dc/terms/publisher> "eBible.org" .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s8> <http://purl.org/dc/terms/title> "Deuteronomy 32 (World English Bible Updated)" .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s8> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s8> <https://schema.org/url> <https://ebible.org/engwebu/DEU32.htm> .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s9> <http://purl.org/dc/terms/date> "2026-12-04"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s9> <http://purl.org/dc/terms/publisher> "eBible.org" .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s9> <http://purl.org/dc/terms/title> "Revelation 7 (World English Bible Updated)" .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s9> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+<https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s9> <https://schema.org/url> <https://ebible.org/engwebu/REV07.htm> .
 <https://github.com/john1hsu/bible-graph/id/source/textual-criticism/s10> <http://purl.org/dc/terms/date> "2026-11-18"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://github.com/john1hsu/bible-graph/id/source/textual-criticism/s10> <http://purl.org/dc/terms/publisher> "Biblical Archaeology Society Library" .
 <https://github.com/john1hsu/bible-graph/id/source/textual-criticism/s10> <http://purl.org/dc/terms/title> "Deuteronomy 32:8 (sidebar to \"Combine the Best from Each Tradition\")" .
@@ -15415,6 +15511,82 @@
 <https://github.com/john1hsu/bible-graph/id/synagogue> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Nehemiah 8:1-8" .
 <https://github.com/john1hsu/bible-graph/id/synagogue> <https://github.com/john1hsu/bible-graph/ontology#level> "introductory" .
 <https://github.com/john1hsu/bible-graph/id/synagogue> <https://github.com/john1hsu/bible-graph/ontology#studiedIn> <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#StudyQuestion> .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations/check/1> <http://www.w3.org/2000/01/rdf-schema#label> "Genesis 10 lists Noah's sons as \"Shem, Ham, and Japheth\" in verse 1, then describes their descendants in a different order (verses 2, 6 and 21). What is that order, and why might the writer save Shem for last?" .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations/check/1> <https://github.com/john1hsu/bible-graph/ontology#questionFor> <https://github.com/john1hsu/bible-graph/id/table-of-nations> .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations/check/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#StudyQuestion> .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations/check/2> <http://www.w3.org/2000/01/rdf-schema#label> "Which phrase about families, languages, lands and nations is repeated in Genesis 10:5, 20, 31 and 32? What does the repetition suggest the chapter is mainly about?" .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations/check/2> <https://github.com/john1hsu/bible-graph/ontology#questionFor> <https://github.com/john1hsu/bible-graph/id/table-of-nations> .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations/check/3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#StudyQuestion> .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations/check/3> <http://www.w3.org/2000/01/rdf-schema#label> "Read Genesis 9:25-27. Whom does Noah actually curse? How does checking the text answer people who have used this passage to rank human races?" .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations/check/3> <https://github.com/john1hsu/bible-graph/ontology#questionFor> <https://github.com/john1hsu/bible-graph/id/table-of-nations> .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations/check/4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#StudyQuestion> .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations/check/4> <http://www.w3.org/2000/01/rdf-schema#label> "Genesis 10 ends with the nations spread over the earth, and Genesis 12:3 promises that \"all the families of the earth\" will be blessed through Abram. How does reading the two chapters together change the way you hear God's call to Abram?" .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations/check/4> <https://github.com/john1hsu/bible-graph/ontology#questionFor> <https://github.com/john1hsu/bible-graph/id/table-of-nations> .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations/check/5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#StudyQuestion> .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations/check/5> <http://www.w3.org/2000/01/rdf-schema#label> "Compare the list of nations in Acts 2:9-11 and the \"great multitude\" of Revelation 7:9 with Genesis 10. Where is the story of the nations heading?" .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations/check/5> <https://github.com/john1hsu/bible-graph/ontology#questionFor> <https://github.com/john1hsu/bible-graph/id/table-of-nations> .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations/check/6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#StudyQuestion> .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations/check/6> <http://www.w3.org/2000/01/rdf-schema#label> "Paul tells the Athenians that God \"made from one blood every nation\" (Acts 17:26, WEB). How might that conviction shape the way your church welcomes people from other backgrounds?" .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations/check/6> <https://github.com/john1hsu/bible-graph/ontology#questionFor> <https://github.com/john1hsu/bible-graph/id/table-of-nations> .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations> <http://purl.org/dc/terms/created> "2026-12-04"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Passage> .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations> <http://www.w3.org/2000/01/rdf-schema#label> "The Table of Nations" .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations> <http://www.w3.org/2004/02/skos/core#altLabel> "Genesis 10" .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations> <http://www.w3.org/2004/02/skos/core#altLabel> "Table of the Nations" .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations> <http://www.w3.org/2004/02/skos/core#altLabel> "the descendants of Shem Ham and Japheth" .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations> <http://www.w3.org/2004/02/skos/core#altLabel> "the generations of the sons of Noah" .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations> <http://www.w3.org/2004/02/skos/core#altLabel> "the seventy nations" .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/bible-graph/id/genesis> .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations> <http://www.w3.org/2004/02/skos/core#definition> "The genealogy in Genesis 10 that traces the peoples of the known world to Noah's three sons, Japheth, Ham and Shem, \"after their families, according to their languages, in their lands and their nations\"; a map of the ancient Near Eastern world in the form of a family tree, which presents all nations as one human family and sets the stage for God's call of Abram to bless \"all the families of the earth\"." .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations> <http://www.w3.org/2004/02/skos/core#inScheme> <https://github.com/john1hsu/bible-graph/id/scheme/key-passages> .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations> <http://www.w3.org/2004/02/skos/core#prefLabel> "The Table of Nations" .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/abraham> .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/abrahamic-covenant> .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/ancient-near-east> .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/babylon> .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/egypt-in-the-bible> .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/paul-at-the-areopagus> .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/pentecost> .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/septuagint> .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/tower-of-babel> .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s10> .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s11> .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s12> .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s13> .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s14> .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s15> .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s16> .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s1> .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s2> .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s3> .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s4> .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s5> .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s6> .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s7> .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s8> .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/table-of-nations/s9> .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations> <https://github.com/john1hsu/bible-graph/ontology#basis> "debated" .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations> <https://github.com/john1hsu/bible-graph/ontology#domain> "key-passages" .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations> <https://github.com/john1hsu/bible-graph/ontology#features> <https://github.com/john1hsu/bible-graph/id/ancient-near-east> .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations> <https://github.com/john1hsu/bible-graph/ontology#features> <https://github.com/john1hsu/bible-graph/id/babylon> .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations> <https://github.com/john1hsu/bible-graph/ontology#features> <https://github.com/john1hsu/bible-graph/id/egypt-in-the-bible> .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations> <https://github.com/john1hsu/bible-graph/ontology#features> <https://github.com/john1hsu/bible-graph/id/noah> .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations> <https://github.com/john1hsu/bible-graph/ontology#file> "articles/key-passages/table-of-nations.md" .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "1 Chronicles 1:4-23" .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Acts 17:26-27" .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Acts 2:5-11" .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Deuteronomy 32:8-9" .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Genesis 10" .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Genesis 11:1-26" .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Genesis 12:1-3" .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Genesis 9:1, 9:18-27" .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Luke 10:1-17" .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Revelation 7:9" .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations> <https://github.com/john1hsu/bible-graph/ontology#level> "introductory" .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations> <https://github.com/john1hsu/bible-graph/ontology#partOf> <https://github.com/john1hsu/bible-graph/id/genesis> .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations> <https://github.com/john1hsu/bible-graph/ontology#requires> <https://github.com/john1hsu/bible-graph/id/genesis> .
+<https://github.com/john1hsu/bible-graph/id/table-of-nations> <https://github.com/john1hsu/bible-graph/ontology#teaches> <https://github.com/john1hsu/bible-graph/id/the-nations> .
 <https://github.com/john1hsu/bible-graph/id/textual-criticism/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#StudyQuestion> .
 <https://github.com/john1hsu/bible-graph/id/textual-criticism/check/1> <http://www.w3.org/2000/01/rdf-schema#label> "Read Jeremiah 36. What happened to the first scroll of Jeremiah's prophecies, and how were its words preserved?" .
 <https://github.com/john1hsu/bible-graph/id/textual-criticism/check/1> <https://github.com/john1hsu/bible-graph/ontology#questionFor> <https://github.com/john1hsu/bible-graph/id/textual-criticism> .
