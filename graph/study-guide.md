@@ -1207,3 +1207,14 @@ Study questions:
 - In Deuteronomy 29:14-15 Moses says the covenant is made also with those "not here with us this day". How do Joshua 24 and 2 Kings 23 show later generations taking it up as their own?
 - Jeremiah 31:32-33 says the new covenant will be "not according to" the one made at the Exodus. What exactly is new, and what stays the same? How does that shape the way you read the laws of Exodus and Leviticus?
 
+### [Prayer](../articles/themes-and-theology/prayer.md) — Theme
+
+Read: Genesis 4:26; Genesis 18:22-33; Exodus 32:11-14; 1 Samuel 1:9-18; 1 Kings 8:27-30; Psalm 13; Psalm 55:17; Psalm 141:2; Daniel 6:10; Mark 1:35; Luke 6:12; Luke 11:1-4; Matthew 6:5-8; Mark 14:32-36; Matthew 26:44; Acts 2:42; Romans 8:26-27; 2 Corinthians 12:7-9; Philippians 4:6-7; 1 Thessalonians 5:16-18; James 5:13-18; 1 John 5:14-15; Revelation 8:3-4
+
+Study questions:
+- In Genesis 18:22-33, what does Abraham appeal to when he pleads for Sodom, and how does he speak to God while doing it?
+- What did Hannah do in 1 Samuel 1:9-18 that made Eli misunderstand her, and how does she describe her own prayer?
+- Compare Jesus' prayer in Gethsemane (Mark 14:32-36) with Paul's request about his "thorn in the flesh" (2 Corinthians 12:7-9). What did each ask for, and what did each receive?
+- According to Romans 8:26-27, what happens when we "don't know how to pray as we ought"? How might that encourage someone who finds prayer hard?
+- Philippians 4:6-7 joins prayer to thanksgiving and peace. What worries could you or your group bring to God this week, and what would it look like to do so "with thanksgiving"?
+

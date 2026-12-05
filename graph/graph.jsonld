@@ -9651,6 +9651,134 @@
    ]
   },
   {
+   "@id": "bg:prayer",
+   "@type": "bgo:Theme",
+   "bgo:basis": "scriptural",
+   "bgo:complements": {
+    "@id": "bg:faith"
+   },
+   "bgo:domain": "themes-and-theology",
+   "bgo:explainedBy": {
+    "@id": "bg:the-temple"
+   },
+   "bgo:file": "articles/themes-and-theology/prayer.md",
+   "bgo:keyReference": [
+    "1 John 5:14-15",
+    "1 Kings 8:27-30",
+    "1 Samuel 1:9-18",
+    "1 Thessalonians 5:16-18",
+    "2 Corinthians 12:7-9",
+    "Acts 2:42",
+    "Daniel 6:10",
+    "Exodus 32:11-14",
+    "Genesis 18:22-33",
+    "Genesis 4:26",
+    "James 5:13-18",
+    "Luke 11:1-4",
+    "Luke 6:12",
+    "Mark 14:32-36",
+    "Mark 1:35",
+    "Matthew 26:44",
+    "Matthew 6:5-8",
+    "Philippians 4:6-7",
+    "Psalm 13",
+    "Psalm 141:2",
+    "Psalm 55:17",
+    "Revelation 8:3-4",
+    "Romans 8:26-27"
+   ],
+   "bgo:level": "introductory",
+   "bgo:speaksTo": [
+    {
+     "@id": "bg:anxiety-and-worry"
+    },
+    {
+     "@id": "bg:suffering-and-lament"
+    }
+   ],
+   "dcterms:created": {
+    "@type": "xsd:date",
+    "@value": "2026-12-05"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/prayer/s1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/prayer/s2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/prayer/s3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/prayer/s4"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/prayer/s5"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/prayer/s6"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/prayer/s7"
+    }
+   ],
+   "rdfs:label": "Prayer",
+   "skos:altLabel": [
+    "biblical prayer",
+    "calling on the name of the Lord",
+    "prayer in the Bible",
+    "praying",
+    "tefillah"
+   ],
+   "skos:broader": {
+    "@id": "bg:worship"
+   },
+   "skos:definition": "Speaking with God in praise, confession, thanksgiving and petition, traced in Scripture from the first people who \"call on Yahweh's name\" through Abraham, Moses, Hannah, Solomon, the Psalms and Daniel to the prayer life and teaching of Jesus and the praying church of Acts and the epistles.",
+   "skos:inScheme": {
+    "@id": "https://github.com/john1hsu/bible-graph/id/scheme/themes-and-theology"
+   },
+   "skos:prefLabel": "Prayer",
+   "skos:related": [
+    {
+     "@id": "bg:abraham"
+    },
+    {
+     "@id": "bg:book-of-psalms"
+    },
+    {
+     "@id": "bg:elijah"
+    },
+    {
+     "@id": "bg:jesus"
+    },
+    {
+     "@id": "bg:lectio-divina"
+    },
+    {
+     "@id": "bg:lords-prayer"
+    },
+    {
+     "@id": "bg:moses"
+    },
+    {
+     "@id": "bg:praying-the-psalms"
+    },
+    {
+     "@id": "bg:psalm-22"
+    },
+    {
+     "@id": "bg:shema"
+    },
+    {
+     "@id": "bg:solomons-dream-at-gibeon"
+    },
+    {
+     "@id": "bg:synagogue"
+    }
+   ]
+  },
+  {
    "@id": "bg:praying-the-psalms",
    "@type": "bgo:Practice",
    "bgo:basis": "devotional",
@@ -16126,6 +16254,46 @@
     "@id": "bg:pharisees"
    },
    "rdfs:label": "Jesus's sharpest warnings were aimed at devout, Bible-loving people. Where might Matthew 23:23-28 speak to our own church life today?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/prayer/check/1",
+   "@type": "bgo:StudyQuestion",
+   "bgo:questionFor": {
+    "@id": "bg:prayer"
+   },
+   "rdfs:label": "In Genesis 18:22-33, what does Abraham appeal to when he pleads for Sodom, and how does he speak to God while doing it?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/prayer/check/2",
+   "@type": "bgo:StudyQuestion",
+   "bgo:questionFor": {
+    "@id": "bg:prayer"
+   },
+   "rdfs:label": "What did Hannah do in 1 Samuel 1:9-18 that made Eli misunderstand her, and how does she describe her own prayer?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/prayer/check/3",
+   "@type": "bgo:StudyQuestion",
+   "bgo:questionFor": {
+    "@id": "bg:prayer"
+   },
+   "rdfs:label": "Compare Jesus' prayer in Gethsemane (Mark 14:32-36) with Paul's request about his \"thorn in the flesh\" (2 Corinthians 12:7-9). What did each ask for, and what did each receive?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/prayer/check/4",
+   "@type": "bgo:StudyQuestion",
+   "bgo:questionFor": {
+    "@id": "bg:prayer"
+   },
+   "rdfs:label": "According to Romans 8:26-27, what happens when we \"don't know how to pray as we ought\"? How might that encourage someone who finds prayer hard?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/prayer/check/5",
+   "@type": "bgo:StudyQuestion",
+   "bgo:questionFor": {
+    "@id": "bg:prayer"
+   },
+   "rdfs:label": "Philippians 4:6-7 joins prayer to thanksgiving and peace. What worries could you or your group bring to God this week, and what would it look like to do so \"with thanksgiving\"?"
   },
   {
    "@id": "https://github.com/john1hsu/bible-graph/id/praying-the-psalms/check/1",
@@ -32414,6 +32582,104 @@
    "dcterms:title": "Notes on the Correct Way to Present the Jews and Judaism in Preaching and Catechesis (Commission for Religious Relations with the Jews, 1985)",
    "schema:url": {
     "@id": "https://www.jcrelations.net/article/notes-on-the-correct-way-to-present-the-jews-and-judaism-in-preaching-and-catechesis.html"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/prayer/s1",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-05"
+   },
+   "dcterms:publisher": "Bible Gateway",
+   "dcterms:title": "Genesis 4:26; 18:22-33; Exodus 32:11-14; 1 Samuel 1:9-18; 1 Kings 8:27-30; Psalms 13, 55:17, 141:2; Daniel 6:10 (World English Bible)",
+   "schema:url": {
+    "@id": "https://www.biblegateway.com/passage/?search=Genesis%204%3A26%3B%20Genesis%2018%3A22-33%3B%20Exodus%2032%3A11-14%3B%201%20Samuel%201%3A9-18%3B%201%20Kings%208%3A27-30%3B%20Psalm%2013%3B%20Psalm%2055%3A17%3B%20Psalm%20141%3A2%3B%20Daniel%206%3A10&version=WEB"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/prayer/s2",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-05"
+   },
+   "dcterms:publisher": "Bible Gateway",
+   "dcterms:title": "Mark 1:35; Luke 6:12; 11:1-4; Matthew 6:5-8; Mark 14:32-36; Matthew 26:44; Acts 2:42; Romans 8:26-27; 2 Corinthians 12:7-9; Philippians 4:6-7; 1 Thessalonians 5:16-18; James 5:13-18; 1 John 5:14-15; Revelation 8:3-4 (World English Bible)",
+   "schema:url": {
+    "@id": "https://www.biblegateway.com/passage/?search=Mark%201%3A35%3B%20Luke%206%3A12%3B%20Luke%2011%3A1-4%3B%20Matthew%206%3A5-8%3B%20Mark%2014%3A32-36%3B%20Matthew%2026%3A44%3B%20Acts%202%3A42%3B%20Romans%208%3A26-27%3B%202%20Corinthians%2012%3A7-9%3B%20Philippians%204%3A6-7%3B%201%20Thessalonians%205%3A16-18%3B%20James%205%3A13-18%3B%201%20John%205%3A14-15%3B%20Revelation%208%3A3-4&version=WEB"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/prayer/s3",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "reference-work",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-05"
+   },
+   "dcterms:publisher": "Bible Gateway",
+   "dcterms:title": "Prayer (Encyclopedia of the Bible)",
+   "schema:url": {
+    "@id": "https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Prayer"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/prayer/s4",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "reference-work",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-05"
+   },
+   "dcterms:publisher": "Bible Study Tools",
+   "dcterms:title": "Prayer (Baker's Evangelical Dictionary of Biblical Theology, ed. Walter A. Elwell)",
+   "schema:url": {
+    "@id": "https://www.biblestudytools.com/dictionaries/bakers-evangelical-dictionary/prayer.html"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/prayer/s5",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "reference-work",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-05"
+   },
+   "dcterms:publisher": "JewishEncyclopedia.com",
+   "dcterms:title": "Prayer (Jewish Encyclopedia, 1906; Cyrus Adler, M. H. Harris, Judah David Eisenstein)",
+   "schema:url": {
+    "@id": "https://www.jewishencyclopedia.com/articles/12331-prayer"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/prayer/s6",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "primary",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-05"
+   },
+   "dcterms:publisher": "New Advent",
+   "dcterms:title": "The Didache, chapter 8 (Concerning Fasting and Prayer)",
+   "schema:url": {
+    "@id": "https://www.newadvent.org/fathers/0714.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/prayer/s7",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "confessional",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-05"
+   },
+   "dcterms:publisher": "The Holy See",
+   "dcterms:title": "Catechism of the Catholic Church, Part Four, Section One (Prayer in the Christian Life), 2558-2561",
+   "schema:url": {
+    "@id": "https://www.vatican.va/archive/ENG0015/__P8Z.HTM"
    }
   },
   {

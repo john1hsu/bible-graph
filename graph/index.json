@@ -9322,6 +9322,145 @@
   ]
  },
  {
+  "id": "bg:prayer",
+  "title": "Prayer",
+  "aliases": [
+   "prayer in the Bible",
+   "biblical prayer",
+   "praying",
+   "calling on the name of the Lord",
+   "tefillah"
+  ],
+  "type": "Theme",
+  "domain": "themes-and-theology",
+  "level": "introductory",
+  "basis": "scriptural",
+  "file": "articles/themes-and-theology/prayer.md",
+  "created": "2026-12-05",
+  "summary": "Speaking with God in praise, confession, thanksgiving and petition, traced in Scripture from the first people who \"call on Yahweh's name\" through Abraham, Moses, Hannah, Solomon, the Psalms and Daniel to the prayer life and teaching of Jesus and the praying church of Acts and the epistles.",
+  "edges": [
+   {
+    "predicate": "skos:broader",
+    "object": "bg:worship"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:lords-prayer"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:praying-the-psalms"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:lectio-divina"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:book-of-psalms"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:psalm-22"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:shema"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:synagogue"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:elijah"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:abraham"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:moses"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:jesus"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:solomons-dream-at-gibeon"
+   },
+   {
+    "predicate": "bgo:complements",
+    "object": "bg:faith",
+    "source": "s4",
+    "confidence": "high"
+   },
+   {
+    "predicate": "bgo:speaksTo",
+    "object": "bg:suffering-and-lament",
+    "source": "s2",
+    "confidence": "high"
+   },
+   {
+    "predicate": "bgo:speaksTo",
+    "object": "bg:anxiety-and-worry",
+    "source": "s2",
+    "confidence": "high"
+   },
+   {
+    "predicate": "bgo:explainedBy",
+    "object": "bg:the-temple",
+    "source": "s5",
+    "confidence": "high"
+   }
+  ],
+  "references": [
+   "Genesis 4:26",
+   "Genesis 18:22-33",
+   "Exodus 32:11-14",
+   "1 Samuel 1:9-18",
+   "1 Kings 8:27-30",
+   "Psalm 13",
+   "Psalm 55:17",
+   "Psalm 141:2",
+   "Daniel 6:10",
+   "Mark 1:35",
+   "Luke 6:12",
+   "Luke 11:1-4",
+   "Matthew 6:5-8",
+   "Mark 14:32-36",
+   "Matthew 26:44",
+   "Acts 2:42",
+   "Romans 8:26-27",
+   "2 Corinthians 12:7-9",
+   "Philippians 4:6-7",
+   "1 Thessalonians 5:16-18",
+   "James 5:13-18",
+   "1 John 5:14-15",
+   "Revelation 8:3-4"
+  ],
+  "studyQuestions": [
+   "In Genesis 18:22-33, what does Abraham appeal to when he pleads for Sodom, and how does he speak to God while doing it?",
+   "What did Hannah do in 1 Samuel 1:9-18 that made Eli misunderstand her, and how does she describe her own prayer?",
+   "Compare Jesus' prayer in Gethsemane (Mark 14:32-36) with Paul's request about his \"thorn in the flesh\" (2 Corinthians 12:7-9). What did each ask for, and what did each receive?",
+   "According to Romans 8:26-27, what happens when we \"don't know how to pray as we ought\"? How might that encourage someone who finds prayer hard?",
+   "Philippians 4:6-7 joins prayer to thanksgiving and peace. What worries could you or your group bring to God this week, and what would it look like to do so \"with thanksgiving\"?"
+  ],
+  "steps": [],
+  "example": null,
+  "source_urls": [
+   "https://www.biblegateway.com/passage/?search=Genesis%204%3A26%3B%20Genesis%2018%3A22-33%3B%20Exodus%2032%3A11-14%3B%201%20Samuel%201%3A9-18%3B%201%20Kings%208%3A27-30%3B%20Psalm%2013%3B%20Psalm%2055%3A17%3B%20Psalm%20141%3A2%3B%20Daniel%206%3A10&version=WEB",
+   "https://www.biblegateway.com/passage/?search=Mark%201%3A35%3B%20Luke%206%3A12%3B%20Luke%2011%3A1-4%3B%20Matthew%206%3A5-8%3B%20Mark%2014%3A32-36%3B%20Matthew%2026%3A44%3B%20Acts%202%3A42%3B%20Romans%208%3A26-27%3B%202%20Corinthians%2012%3A7-9%3B%20Philippians%204%3A6-7%3B%201%20Thessalonians%205%3A16-18%3B%20James%205%3A13-18%3B%201%20John%205%3A14-15%3B%20Revelation%208%3A3-4&version=WEB",
+   "https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Prayer",
+   "https://www.biblestudytools.com/dictionaries/bakers-evangelical-dictionary/prayer.html",
+   "https://www.jewishencyclopedia.com/articles/12331-prayer",
+   "https://www.newadvent.org/fathers/0714.htm",
+   "https://www.vatican.va/archive/ENG0015/__P8Z.HTM"
+  ]
+ },
+ {
   "id": "bg:praying-the-psalms",
   "title": "Praying the Psalms",
   "aliases": [

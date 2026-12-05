@@ -15,6 +15,7 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 - **Genesis 2:4-7** — [Genesis](../articles/old-testament-books/genesis.md) (Book)
 - **Genesis 3** — [The Story of the Bible](../articles/bible-basics/the-story-of-the-bible.md) (Concept)
 - **Genesis 3:15** — [Genesis](../articles/old-testament-books/genesis.md) (Book)
+- **Genesis 4:26** — [Prayer](../articles/themes-and-theology/prayer.md) (Theme)
 - **Genesis 6:8** — [Grace](../articles/themes-and-theology/grace.md) (Theme)
 - **Genesis 9:1, 9:18-27** — [The Table of Nations](../articles/key-passages/table-of-nations.md) (Passage)
 - **Genesis 10** — [The Table of Nations](../articles/key-passages/table-of-nations.md) (Passage)
@@ -41,6 +42,7 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 - **Genesis 17:1-27** — [Abrahamic Covenant](../articles/themes-and-theology/abrahamic-covenant.md) (Covenant)
 - **Genesis 17:7** — [Reformed Tradition](../articles/interpretation/reformed-tradition.md) (Tradition)
 - **Genesis 18:1-33** — [Abraham](../articles/old-testament-people/abraham.md) (Person)
+- **Genesis 18:22-33** — [Prayer](../articles/themes-and-theology/prayer.md) (Theme)
 - **Genesis 21:1-18** — [Abraham](../articles/old-testament-people/abraham.md) (Person)
 - **Genesis 22:1-18** — [Abraham](../articles/old-testament-people/abraham.md) (Person)
 - **Genesis 22:1-19** — [The Binding of Isaac](../articles/key-passages/binding-of-isaac.md) (Passage)
@@ -95,6 +97,7 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 - **Exodus 31:12-18** — [Mosaic Covenant](../articles/themes-and-theology/mosaic-covenant.md) (Covenant)
 - **Exodus 32:1-20** — [The Giving of the Law at Sinai](../articles/events-and-timeline/giving-of-the-law-at-sinai.md) (Event)
 - **Exodus 32:1-32** — [Moses](../articles/old-testament-people/moses.md) (Person)
+- **Exodus 32:11-14** — [Prayer](../articles/themes-and-theology/prayer.md) (Theme)
 - **Exodus 33:11-23** — [Moses](../articles/old-testament-people/moses.md) (Person)
 - **Exodus 34:1-10** — [The Giving of the Law at Sinai](../articles/events-and-timeline/giving-of-the-law-at-sinai.md) (Event)
 - **Exodus 34:6** — [Grace](../articles/themes-and-theology/grace.md) (Theme)
@@ -192,6 +195,7 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 
 ## 1 Samuel
 
+- **1 Samuel 1:9-18** — [Prayer](../articles/themes-and-theology/prayer.md) (Theme)
 - **1 Samuel 10:27** — [Dead Sea Scrolls](../articles/manuscripts-translations-and-archaeology/dead-sea-scrolls.md) (Manuscript)
 - **1 Samuel 13:14** — [David](../articles/old-testament-people/david.md) (Person)
 - **1 Samuel 16:1-13** — [Bethlehem](../articles/places-and-geography/bethlehem.md) (Place)
@@ -233,6 +237,7 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 - **1 Kings 6:11-13** — [1 Kings](../articles/old-testament-books/1-kings.md) (Book)
 - **1 Kings 8:10-13** — [The Temple](../articles/places-and-geography/the-temple.md) (Place)
 - **1 Kings 8:22-30** — [1 Kings](../articles/old-testament-books/1-kings.md) (Book)
+- **1 Kings 8:27-30** — [Prayer](../articles/themes-and-theology/prayer.md) (Theme)
 - **1 Kings 8:27-30** — [The Temple](../articles/places-and-geography/the-temple.md) (Place)
 - **1 Kings 8:41-50** — [1 Kings](../articles/old-testament-books/1-kings.md) (Book)
 - **1 Kings 9:11** — [Galilee](../articles/places-and-geography/galilee.md) (Place)
@@ -333,6 +338,7 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 - **Psalm 1** — [Hebrew Poetry](../articles/interpretation/hebrew-poetry.md) (Genre)
 - **Psalm 1:1-3** — [Lectio Divina](../articles/study-practices/lectio-divina.md) (Practice)
 - **Psalm 2:7** — [Baptism of Jesus](../articles/life-and-teachings-of-jesus/baptism-of-jesus.md) (Event)
+- **Psalm 13** — [Prayer](../articles/themes-and-theology/prayer.md) (Theme)
 - **Psalm 13** — [Praying the Psalms](../articles/study-practices/praying-the-psalms.md) (Practice)
 - **Psalm 13** — [Suffering and Lament](../articles/living-the-word/suffering-and-lament.md) (LifeSituation)
 - **Psalm 19:1-4** — [Hebrew Poetry](../articles/interpretation/hebrew-poetry.md) (Genre)
@@ -350,6 +356,7 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 - **Psalm 34:18** — [Grief](../articles/living-the-word/grief.md) (LifeSituation)
 - **Psalm 40:6** — [Septuagint](../articles/manuscripts-translations-and-archaeology/septuagint.md) (Translation)
 - **Psalm 51** — [David](../articles/old-testament-people/david.md) (Person)
+- **Psalm 55:17** — [Prayer](../articles/themes-and-theology/prayer.md) (Theme)
 - **Psalm 76:2** — [Jerusalem](../articles/places-and-geography/jerusalem.md) (Place)
 - **Psalm 78:60** — [Jeremiah's Temple Sermon](../articles/key-passages/jeremiahs-temple-sermon.md) (Passage)
 - **Psalm 88** — [Praying the Psalms](../articles/study-practices/praying-the-psalms.md) (Practice)
@@ -368,6 +375,7 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 - **Psalm 122** — [Jerusalem](../articles/places-and-geography/jerusalem.md) (Place)
 - **Psalm 136:1** — [Laying the Foundation of the Second Temple](../articles/key-passages/laying-the-foundation-of-the-second-temple.md) (Passage)
 - **Psalm 137:1-4** — [Babylonian Exile](../articles/events-and-timeline/babylonian-exile.md) (Event)
+- **Psalm 141:2** — [Prayer](../articles/themes-and-theology/prayer.md) (Theme)
 - **Psalm 145:11-13** — [Kingdom of God](../articles/themes-and-theology/kingdom-of-god.md) (Theme)
 
 ## Proverbs
@@ -468,6 +476,7 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 - **Daniel 1:1-7** — [Babylonian Exile](../articles/events-and-timeline/babylonian-exile.md) (Event)
 - **Daniel 2:4** — [Old Testament](../articles/bible-basics/old-testament.md) (Collection)
 - **Daniel 2:44** — [Kingdom of God](../articles/themes-and-theology/kingdom-of-god.md) (Theme)
+- **Daniel 6:10** — [Prayer](../articles/themes-and-theology/prayer.md) (Theme)
 - **Daniel 12:2** — [The Sadducees' Question about the Resurrection](../articles/life-and-teachings-of-jesus/sadducees-question-about-the-resurrection.md) (Passage)
 
 ## Hosea
@@ -569,6 +578,7 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 - **Matthew 5:43-48** — [Loving Your Neighbor](../articles/living-the-word/loving-your-neighbor.md) (LifeSituation)
 - **Matthew 6:1-4** — [Money and Generosity](../articles/living-the-word/money-and-generosity.md) (LifeSituation)
 - **Matthew 6:1-34** — [Sermon on the Mount](../articles/life-and-teachings-of-jesus/sermon-on-the-mount.md) (Passage)
+- **Matthew 6:5-8** — [Prayer](../articles/themes-and-theology/prayer.md) (Theme)
 - **Matthew 6:5-15** — [The Lord's Prayer](../articles/life-and-teachings-of-jesus/lords-prayer.md) (Passage)
 - **Matthew 6:9-13** — [The Lord's Prayer](../articles/life-and-teachings-of-jesus/lords-prayer.md) (Passage)
 - **Matthew 6:10** — [Kingdom of God](../articles/themes-and-theology/kingdom-of-god.md) (Theme)
@@ -605,6 +615,7 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 - **Matthew 23:2** — [Rabbinic Judaism](../articles/background-and-culture/rabbinic-judaism.md) (Tradition)
 - **Matthew 26:26-28** — [Lutheranism](../articles/interpretation/lutheranism.md) (Tradition)
 - **Matthew 26:42** — [The Lord's Prayer](../articles/life-and-teachings-of-jesus/lords-prayer.md) (Passage)
+- **Matthew 26:44** — [Prayer](../articles/themes-and-theology/prayer.md) (Theme)
 - **Matthew 27:35** — [Psalm 22](../articles/key-passages/psalm-22.md) (Passage)
 - **Matthew 27:39** — [Psalm 22](../articles/key-passages/psalm-22.md) (Passage)
 - **Matthew 27:43** — [Psalm 22](../articles/key-passages/psalm-22.md) (Passage)
@@ -634,6 +645,7 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 - **Mark 1:21-22** — [Synagogue](../articles/background-and-culture/synagogue.md) (Place)
 - **Mark 1:29** — [Calling of the First Disciples](../articles/life-and-teachings-of-jesus/calling-of-the-first-disciples.md) (Event)
 - **Mark 1:29-31** — [Peter](../articles/new-testament-people/peter.md) (Person)
+- **Mark 1:35** — [Prayer](../articles/themes-and-theology/prayer.md) (Theme)
 - **Mark 1:38-39** — [The Public Ministry of Jesus](../articles/events-and-timeline/public-ministry-of-jesus.md) (Period)
 - **Mark 1:39** — [Synagogue](../articles/background-and-culture/synagogue.md) (Place)
 - **Mark 2:5** — [Gospel of Mark](../articles/new-testament-books/gospel-of-mark.md) (Book)
@@ -677,6 +689,7 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 - **Mark 13:9-13** — [Gospel of Mark](../articles/new-testament-books/gospel-of-mark.md) (Book)
 - **Mark 14:24** — [The Giving of the Law at Sinai](../articles/events-and-timeline/giving-of-the-law-at-sinai.md) (Event)
 - **Mark 14:26** — [Praying the Psalms](../articles/study-practices/praying-the-psalms.md) (Practice)
+- **Mark 14:32-36** — [Prayer](../articles/themes-and-theology/prayer.md) (Theme)
 - **Mark 14:51-52** — [Gospel of Mark](../articles/new-testament-books/gospel-of-mark.md) (Book)
 - **Mark 14:70** — [Galilee](../articles/places-and-geography/galilee.md) (Place)
 - **Mark 15:1-47** — [Crucifixion of Jesus](../articles/life-and-teachings-of-jesus/crucifixion-of-jesus.md) (Event)
@@ -729,6 +742,7 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 - **Luke 4:31-33** — [Synagogue](../articles/background-and-culture/synagogue.md) (Place)
 - **Luke 4:43** — [Gospel of Luke](../articles/new-testament-books/gospel-of-luke.md) (Book)
 - **Luke 5:1-11** — [Calling of the First Disciples](../articles/life-and-teachings-of-jesus/calling-of-the-first-disciples.md) (Event)
+- **Luke 6:12** — [Prayer](../articles/themes-and-theology/prayer.md) (Theme)
 - **Luke 6:13-16** — [The Apostles of Jesus](../articles/new-testament-people/apostles.md) (Group)
 - **Luke 6:17-49** — [Gospel of Luke](../articles/new-testament-books/gospel-of-luke.md) (Book)
 - **Luke 6:17-49** — [Sermon on the Mount](../articles/life-and-teachings-of-jesus/sermon-on-the-mount.md) (Passage)
@@ -747,6 +761,7 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 - **Luke 10:25-37** — [Parable of the Good Samaritan](../articles/key-passages/parable-of-the-good-samaritan.md) (Parable)
 - **Luke 10:38-42** — [Lectio Divina](../articles/study-practices/lectio-divina.md) (Practice)
 - **Luke 10:38-42** — [Parable of the Good Samaritan](../articles/key-passages/parable-of-the-good-samaritan.md) (Parable)
+- **Luke 11:1-4** — [Prayer](../articles/themes-and-theology/prayer.md) (Theme)
 - **Luke 11:1-13** — [The Lord's Prayer](../articles/life-and-teachings-of-jesus/lords-prayer.md) (Passage)
 - **Luke 11:20** — [Kingdom of God](../articles/themes-and-theology/kingdom-of-god.md) (Theme)
 - **Luke 12:13-21** — [Money and Generosity](../articles/living-the-word/money-and-generosity.md) (LifeSituation)
@@ -845,6 +860,7 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 - **Acts 2:39** — [Reformed Tradition](../articles/interpretation/reformed-tradition.md) (Tradition)
 - **Acts 2:41-42** — [Acts of the Apostles](../articles/new-testament-books/acts-of-the-apostles.md) (Book)
 - **Acts 2:42** — [Catholic Church](../articles/interpretation/catholic-church.md) (Tradition)
+- **Acts 2:42** — [Prayer](../articles/themes-and-theology/prayer.md) (Theme)
 - **Acts 4:1-3** — [Sadducees](../articles/background-and-culture/sadducees.md) (Group)
 - **Acts 4:25** — [Praying the Psalms](../articles/study-practices/praying-the-psalms.md) (Practice)
 - **Acts 4:32-37** — [Money and Generosity](../articles/living-the-word/money-and-generosity.md) (LifeSituation)
@@ -942,6 +958,7 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 - **Romans 6:14-15** — [Grace](../articles/themes-and-theology/grace.md) (Theme)
 - **Romans 8:15** — [The Lord's Prayer](../articles/life-and-teachings-of-jesus/lords-prayer.md) (Passage)
 - **Romans 8:18-28** — [Suffering and Lament](../articles/living-the-word/suffering-and-lament.md) (LifeSituation)
+- **Romans 8:26-27** — [Prayer](../articles/themes-and-theology/prayer.md) (Theme)
 - **Romans 8:32** — [The Binding of Isaac](../articles/key-passages/binding-of-isaac.md) (Passage)
 - **Romans 9:3-8** — [Israelites](../articles/old-testament-people/israelites.md) (Group)
 - **Romans 9:4** — [Mosaic Covenant](../articles/themes-and-theology/mosaic-covenant.md) (Covenant)
@@ -991,6 +1008,7 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 - **2 Corinthians 8:1-15** — [Money and Generosity](../articles/living-the-word/money-and-generosity.md) (LifeSituation)
 - **2 Corinthians 9:6-15** — [Money and Generosity](../articles/living-the-word/money-and-generosity.md) (LifeSituation)
 - **2 Corinthians 11:25** — [Paul](../articles/new-testament-people/paul.md) (Person)
+- **2 Corinthians 12:7-9** — [Prayer](../articles/themes-and-theology/prayer.md) (Theme)
 - **2 Corinthians 12:9** — [Grace](../articles/themes-and-theology/grace.md) (Theme)
 
 ## Galatians
@@ -1027,6 +1045,7 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 - **Philippians 2:8** — [Crucifixion of Jesus](../articles/life-and-teachings-of-jesus/crucifixion-of-jesus.md) (Event)
 - **Philippians 3:4-14** — [Paul](../articles/new-testament-people/paul.md) (Person)
 - **Philippians 3:5-6** — [Pharisees](../articles/background-and-culture/pharisees.md) (Group)
+- **Philippians 4:6-7** — [Prayer](../articles/themes-and-theology/prayer.md) (Theme)
 - **Philippians 4:10-14** — [Reading in Context](../articles/interpretation/reading-in-context.md) (Method)
 
 ## Colossians
@@ -1043,6 +1062,7 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 ## 1 Thessalonians
 
 - **1 Thessalonians 4:13-18** — [Grief](../articles/living-the-word/grief.md) (LifeSituation)
+- **1 Thessalonians 5:16-18** — [Prayer](../articles/themes-and-theology/prayer.md) (Theme)
 
 ## 2 Thessalonians
 
@@ -1102,6 +1122,7 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 - **James 2:21-23** — [The Binding of Isaac](../articles/key-passages/binding-of-isaac.md) (Passage)
 - **James 2:21-24** — [Abraham](../articles/old-testament-people/abraham.md) (Person)
 - **James 5:13** — [Praying the Psalms](../articles/study-practices/praying-the-psalms.md) (Practice)
+- **James 5:13-18** — [Prayer](../articles/themes-and-theology/prayer.md) (Theme)
 - **James 5:16-18** — [Elijah](../articles/old-testament-people/elijah.md) (Person)
 
 ## 1 Peter
@@ -1125,12 +1146,14 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 
 - **1 John 4:19-21** — [Loving Your Neighbor](../articles/living-the-word/loving-your-neighbor.md) (LifeSituation)
 - **1 John 5:7** — [Textual Criticism](../articles/manuscripts-translations-and-archaeology/textual-criticism.md) (Field)
+- **1 John 5:14-15** — [Prayer](../articles/themes-and-theology/prayer.md) (Theme)
 
 ## Revelation
 
 - **Revelation 1:1-4** — [Genre in the Bible](../articles/interpretation/genre-in-the-bible.md) (Method)
 - **Revelation 3:14-22** — [Reading in Context](../articles/interpretation/reading-in-context.md) (Method)
 - **Revelation 7:9** — [The Table of Nations](../articles/key-passages/table-of-nations.md) (Passage)
+- **Revelation 8:3-4** — [Prayer](../articles/themes-and-theology/prayer.md) (Theme)
 - **Revelation 11:15** — [Kingdom of God](../articles/themes-and-theology/kingdom-of-god.md) (Theme)
 - **Revelation 15:2-3** — [The Song of the Sea](../articles/key-passages/song-of-the-sea.md) (Passage)
 - **Revelation 21:1-5** — [The Story of the Bible](../articles/bible-basics/the-story-of-the-bible.md) (Concept)

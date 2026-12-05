@@ -1750,6 +1750,16 @@
 <https://github.com/john1hsu/bible-graph/id/mosaic-covenant#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/mosaic-covenant/s21> .
 <https://github.com/john1hsu/bible-graph/id/mosaic-covenant#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/mosaic-covenant/s22> .
 <https://github.com/john1hsu/bible-graph/id/mosaic-covenant#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/mosaic-covenant/s23> .
+<https://github.com/john1hsu/bible-graph/id/prayer#graph> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Entity> .
+<https://github.com/john1hsu/bible-graph/id/prayer#graph> <http://purl.org/dc/terms/subject> <https://github.com/john1hsu/bible-graph/id/prayer> .
+<https://github.com/john1hsu/bible-graph/id/prayer#graph> <http://purl.org/dc/terms/source> "https://github.com/john1hsu/bible-graph/blob/main/articles/themes-and-theology/prayer.md" .
+<https://github.com/john1hsu/bible-graph/id/prayer#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/prayer/s1> .
+<https://github.com/john1hsu/bible-graph/id/prayer#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/prayer/s2> .
+<https://github.com/john1hsu/bible-graph/id/prayer#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/prayer/s3> .
+<https://github.com/john1hsu/bible-graph/id/prayer#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/prayer/s4> .
+<https://github.com/john1hsu/bible-graph/id/prayer#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/prayer/s5> .
+<https://github.com/john1hsu/bible-graph/id/prayer#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/prayer/s6> .
+<https://github.com/john1hsu/bible-graph/id/prayer#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/prayer/s7> .
 
 <https://github.com/john1hsu/bible-graph/id/ancient-near-east#graph> {
   <https://github.com/john1hsu/bible-graph/id/ancient-near-east/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#StudyQuestion> .
@@ -17871,6 +17881,128 @@
   <https://github.com/john1hsu/bible-graph/id/source/mosaic-covenant/s9> <https://schema.org/url> <https://bibliaparalela.com/web/2_kings/23.htm> .
 }
 
+<https://github.com/john1hsu/bible-graph/id/prayer#graph> {
+  <https://github.com/john1hsu/bible-graph/id/prayer/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#StudyQuestion> .
+  <https://github.com/john1hsu/bible-graph/id/prayer/check/1> <http://www.w3.org/2000/01/rdf-schema#label> "In Genesis 18:22-33, what does Abraham appeal to when he pleads for Sodom, and how does he speak to God while doing it?" .
+  <https://github.com/john1hsu/bible-graph/id/prayer/check/1> <https://github.com/john1hsu/bible-graph/ontology#questionFor> <https://github.com/john1hsu/bible-graph/id/prayer> .
+  <https://github.com/john1hsu/bible-graph/id/prayer/check/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#StudyQuestion> .
+  <https://github.com/john1hsu/bible-graph/id/prayer/check/2> <http://www.w3.org/2000/01/rdf-schema#label> "What did Hannah do in 1 Samuel 1:9-18 that made Eli misunderstand her, and how does she describe her own prayer?" .
+  <https://github.com/john1hsu/bible-graph/id/prayer/check/2> <https://github.com/john1hsu/bible-graph/ontology#questionFor> <https://github.com/john1hsu/bible-graph/id/prayer> .
+  <https://github.com/john1hsu/bible-graph/id/prayer/check/3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#StudyQuestion> .
+  <https://github.com/john1hsu/bible-graph/id/prayer/check/3> <http://www.w3.org/2000/01/rdf-schema#label> "Compare Jesus' prayer in Gethsemane (Mark 14:32-36) with Paul's request about his \"thorn in the flesh\" (2 Corinthians 12:7-9). What did each ask for, and what did each receive?" .
+  <https://github.com/john1hsu/bible-graph/id/prayer/check/3> <https://github.com/john1hsu/bible-graph/ontology#questionFor> <https://github.com/john1hsu/bible-graph/id/prayer> .
+  <https://github.com/john1hsu/bible-graph/id/prayer/check/4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#StudyQuestion> .
+  <https://github.com/john1hsu/bible-graph/id/prayer/check/4> <http://www.w3.org/2000/01/rdf-schema#label> "According to Romans 8:26-27, what happens when we \"don't know how to pray as we ought\"? How might that encourage someone who finds prayer hard?" .
+  <https://github.com/john1hsu/bible-graph/id/prayer/check/4> <https://github.com/john1hsu/bible-graph/ontology#questionFor> <https://github.com/john1hsu/bible-graph/id/prayer> .
+  <https://github.com/john1hsu/bible-graph/id/prayer/check/5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#StudyQuestion> .
+  <https://github.com/john1hsu/bible-graph/id/prayer/check/5> <http://www.w3.org/2000/01/rdf-schema#label> "Philippians 4:6-7 joins prayer to thanksgiving and peace. What worries could you or your group bring to God this week, and what would it look like to do so \"with thanksgiving\"?" .
+  <https://github.com/john1hsu/bible-graph/id/prayer/check/5> <https://github.com/john1hsu/bible-graph/ontology#questionFor> <https://github.com/john1hsu/bible-graph/id/prayer> .
+  <https://github.com/john1hsu/bible-graph/id/prayer> <http://purl.org/dc/terms/created> "2026-12-05"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/prayer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Theme> .
+  <https://github.com/john1hsu/bible-graph/id/prayer> <http://www.w3.org/2000/01/rdf-schema#label> "Prayer" .
+  <https://github.com/john1hsu/bible-graph/id/prayer> <http://www.w3.org/2004/02/skos/core#altLabel> "biblical prayer" .
+  <https://github.com/john1hsu/bible-graph/id/prayer> <http://www.w3.org/2004/02/skos/core#altLabel> "calling on the name of the Lord" .
+  <https://github.com/john1hsu/bible-graph/id/prayer> <http://www.w3.org/2004/02/skos/core#altLabel> "prayer in the Bible" .
+  <https://github.com/john1hsu/bible-graph/id/prayer> <http://www.w3.org/2004/02/skos/core#altLabel> "praying" .
+  <https://github.com/john1hsu/bible-graph/id/prayer> <http://www.w3.org/2004/02/skos/core#altLabel> "tefillah" .
+  <https://github.com/john1hsu/bible-graph/id/prayer> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/bible-graph/id/worship> .
+  <https://github.com/john1hsu/bible-graph/id/prayer> <http://www.w3.org/2004/02/skos/core#definition> "Speaking with God in praise, confession, thanksgiving and petition, traced in Scripture from the first people who \"call on Yahweh's name\" through Abraham, Moses, Hannah, Solomon, the Psalms and Daniel to the prayer life and teaching of Jesus and the praying church of Acts and the epistles." .
+  <https://github.com/john1hsu/bible-graph/id/prayer> <http://www.w3.org/2004/02/skos/core#inScheme> <https://github.com/john1hsu/bible-graph/id/scheme/themes-and-theology> .
+  <https://github.com/john1hsu/bible-graph/id/prayer> <http://www.w3.org/2004/02/skos/core#prefLabel> "Prayer" .
+  <https://github.com/john1hsu/bible-graph/id/prayer> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/abraham> .
+  <https://github.com/john1hsu/bible-graph/id/prayer> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/book-of-psalms> .
+  <https://github.com/john1hsu/bible-graph/id/prayer> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/elijah> .
+  <https://github.com/john1hsu/bible-graph/id/prayer> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/jesus> .
+  <https://github.com/john1hsu/bible-graph/id/prayer> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/lectio-divina> .
+  <https://github.com/john1hsu/bible-graph/id/prayer> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/lords-prayer> .
+  <https://github.com/john1hsu/bible-graph/id/prayer> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/moses> .
+  <https://github.com/john1hsu/bible-graph/id/prayer> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/praying-the-psalms> .
+  <https://github.com/john1hsu/bible-graph/id/prayer> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/psalm-22> .
+  <https://github.com/john1hsu/bible-graph/id/prayer> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/shema> .
+  <https://github.com/john1hsu/bible-graph/id/prayer> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/solomons-dream-at-gibeon> .
+  <https://github.com/john1hsu/bible-graph/id/prayer> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/synagogue> .
+  <https://github.com/john1hsu/bible-graph/id/prayer> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/prayer/s1> .
+  <https://github.com/john1hsu/bible-graph/id/prayer> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/prayer/s2> .
+  <https://github.com/john1hsu/bible-graph/id/prayer> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/prayer/s3> .
+  <https://github.com/john1hsu/bible-graph/id/prayer> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/prayer/s4> .
+  <https://github.com/john1hsu/bible-graph/id/prayer> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/prayer/s5> .
+  <https://github.com/john1hsu/bible-graph/id/prayer> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/prayer/s6> .
+  <https://github.com/john1hsu/bible-graph/id/prayer> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/prayer/s7> .
+  <https://github.com/john1hsu/bible-graph/id/prayer> <https://github.com/john1hsu/bible-graph/ontology#basis> "scriptural" .
+  <https://github.com/john1hsu/bible-graph/id/prayer> <https://github.com/john1hsu/bible-graph/ontology#complements> <https://github.com/john1hsu/bible-graph/id/faith> .
+  <https://github.com/john1hsu/bible-graph/id/prayer> <https://github.com/john1hsu/bible-graph/ontology#domain> "themes-and-theology" .
+  <https://github.com/john1hsu/bible-graph/id/prayer> <https://github.com/john1hsu/bible-graph/ontology#explainedBy> <https://github.com/john1hsu/bible-graph/id/the-temple> .
+  <https://github.com/john1hsu/bible-graph/id/prayer> <https://github.com/john1hsu/bible-graph/ontology#file> "articles/themes-and-theology/prayer.md" .
+  <https://github.com/john1hsu/bible-graph/id/prayer> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "1 John 5:14-15" .
+  <https://github.com/john1hsu/bible-graph/id/prayer> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "1 Kings 8:27-30" .
+  <https://github.com/john1hsu/bible-graph/id/prayer> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "1 Samuel 1:9-18" .
+  <https://github.com/john1hsu/bible-graph/id/prayer> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "1 Thessalonians 5:16-18" .
+  <https://github.com/john1hsu/bible-graph/id/prayer> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "2 Corinthians 12:7-9" .
+  <https://github.com/john1hsu/bible-graph/id/prayer> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Acts 2:42" .
+  <https://github.com/john1hsu/bible-graph/id/prayer> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Daniel 6:10" .
+  <https://github.com/john1hsu/bible-graph/id/prayer> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Exodus 32:11-14" .
+  <https://github.com/john1hsu/bible-graph/id/prayer> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Genesis 18:22-33" .
+  <https://github.com/john1hsu/bible-graph/id/prayer> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Genesis 4:26" .
+  <https://github.com/john1hsu/bible-graph/id/prayer> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "James 5:13-18" .
+  <https://github.com/john1hsu/bible-graph/id/prayer> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Luke 11:1-4" .
+  <https://github.com/john1hsu/bible-graph/id/prayer> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Luke 6:12" .
+  <https://github.com/john1hsu/bible-graph/id/prayer> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Mark 14:32-36" .
+  <https://github.com/john1hsu/bible-graph/id/prayer> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Mark 1:35" .
+  <https://github.com/john1hsu/bible-graph/id/prayer> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Matthew 26:44" .
+  <https://github.com/john1hsu/bible-graph/id/prayer> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Matthew 6:5-8" .
+  <https://github.com/john1hsu/bible-graph/id/prayer> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Philippians 4:6-7" .
+  <https://github.com/john1hsu/bible-graph/id/prayer> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Psalm 13" .
+  <https://github.com/john1hsu/bible-graph/id/prayer> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Psalm 141:2" .
+  <https://github.com/john1hsu/bible-graph/id/prayer> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Psalm 55:17" .
+  <https://github.com/john1hsu/bible-graph/id/prayer> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Revelation 8:3-4" .
+  <https://github.com/john1hsu/bible-graph/id/prayer> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Romans 8:26-27" .
+  <https://github.com/john1hsu/bible-graph/id/prayer> <https://github.com/john1hsu/bible-graph/ontology#level> "introductory" .
+  <https://github.com/john1hsu/bible-graph/id/prayer> <https://github.com/john1hsu/bible-graph/ontology#speaksTo> <https://github.com/john1hsu/bible-graph/id/anxiety-and-worry> .
+  <https://github.com/john1hsu/bible-graph/id/prayer> <https://github.com/john1hsu/bible-graph/ontology#speaksTo> <https://github.com/john1hsu/bible-graph/id/suffering-and-lament> .
+  <https://github.com/john1hsu/bible-graph/id/source/prayer/s1> <http://purl.org/dc/terms/date> "2026-12-05"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/prayer/s1> <http://purl.org/dc/terms/publisher> "Bible Gateway" .
+  <https://github.com/john1hsu/bible-graph/id/source/prayer/s1> <http://purl.org/dc/terms/title> "Genesis 4:26; 18:22-33; Exodus 32:11-14; 1 Samuel 1:9-18; 1 Kings 8:27-30; Psalms 13, 55:17, 141:2; Daniel 6:10 (World English Bible)" .
+  <https://github.com/john1hsu/bible-graph/id/source/prayer/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/prayer/s1> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+  <https://github.com/john1hsu/bible-graph/id/source/prayer/s1> <https://schema.org/url> <https://www.biblegateway.com/passage/?search=Genesis%204%3A26%3B%20Genesis%2018%3A22-33%3B%20Exodus%2032%3A11-14%3B%201%20Samuel%201%3A9-18%3B%201%20Kings%208%3A27-30%3B%20Psalm%2013%3B%20Psalm%2055%3A17%3B%20Psalm%20141%3A2%3B%20Daniel%206%3A10&version=WEB> .
+  <https://github.com/john1hsu/bible-graph/id/source/prayer/s2> <http://purl.org/dc/terms/date> "2026-12-05"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/prayer/s2> <http://purl.org/dc/terms/publisher> "Bible Gateway" .
+  <https://github.com/john1hsu/bible-graph/id/source/prayer/s2> <http://purl.org/dc/terms/title> "Mark 1:35; Luke 6:12; 11:1-4; Matthew 6:5-8; Mark 14:32-36; Matthew 26:44; Acts 2:42; Romans 8:26-27; 2 Corinthians 12:7-9; Philippians 4:6-7; 1 Thessalonians 5:16-18; James 5:13-18; 1 John 5:14-15; Revelation 8:3-4 (World English Bible)" .
+  <https://github.com/john1hsu/bible-graph/id/source/prayer/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/prayer/s2> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+  <https://github.com/john1hsu/bible-graph/id/source/prayer/s2> <https://schema.org/url> <https://www.biblegateway.com/passage/?search=Mark%201%3A35%3B%20Luke%206%3A12%3B%20Luke%2011%3A1-4%3B%20Matthew%206%3A5-8%3B%20Mark%2014%3A32-36%3B%20Matthew%2026%3A44%3B%20Acts%202%3A42%3B%20Romans%208%3A26-27%3B%202%20Corinthians%2012%3A7-9%3B%20Philippians%204%3A6-7%3B%201%20Thessalonians%205%3A16-18%3B%20James%205%3A13-18%3B%201%20John%205%3A14-15%3B%20Revelation%208%3A3-4&version=WEB> .
+  <https://github.com/john1hsu/bible-graph/id/source/prayer/s3> <http://purl.org/dc/terms/date> "2026-12-05"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/prayer/s3> <http://purl.org/dc/terms/publisher> "Bible Gateway" .
+  <https://github.com/john1hsu/bible-graph/id/source/prayer/s3> <http://purl.org/dc/terms/title> "Prayer (Encyclopedia of the Bible)" .
+  <https://github.com/john1hsu/bible-graph/id/source/prayer/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/prayer/s3> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "reference-work" .
+  <https://github.com/john1hsu/bible-graph/id/source/prayer/s3> <https://schema.org/url> <https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Prayer> .
+  <https://github.com/john1hsu/bible-graph/id/source/prayer/s4> <http://purl.org/dc/terms/date> "2026-12-05"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/prayer/s4> <http://purl.org/dc/terms/publisher> "Bible Study Tools" .
+  <https://github.com/john1hsu/bible-graph/id/source/prayer/s4> <http://purl.org/dc/terms/title> "Prayer (Baker's Evangelical Dictionary of Biblical Theology, ed. Walter A. Elwell)" .
+  <https://github.com/john1hsu/bible-graph/id/source/prayer/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/prayer/s4> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "reference-work" .
+  <https://github.com/john1hsu/bible-graph/id/source/prayer/s4> <https://schema.org/url> <https://www.biblestudytools.com/dictionaries/bakers-evangelical-dictionary/prayer.html> .
+  <https://github.com/john1hsu/bible-graph/id/source/prayer/s5> <http://purl.org/dc/terms/date> "2026-12-05"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/prayer/s5> <http://purl.org/dc/terms/publisher> "JewishEncyclopedia.com" .
+  <https://github.com/john1hsu/bible-graph/id/source/prayer/s5> <http://purl.org/dc/terms/title> "Prayer (Jewish Encyclopedia, 1906; Cyrus Adler, M. H. Harris, Judah David Eisenstein)" .
+  <https://github.com/john1hsu/bible-graph/id/source/prayer/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/prayer/s5> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "reference-work" .
+  <https://github.com/john1hsu/bible-graph/id/source/prayer/s5> <https://schema.org/url> <https://www.jewishencyclopedia.com/articles/12331-prayer> .
+  <https://github.com/john1hsu/bible-graph/id/source/prayer/s6> <http://purl.org/dc/terms/date> "2026-12-05"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/prayer/s6> <http://purl.org/dc/terms/publisher> "New Advent" .
+  <https://github.com/john1hsu/bible-graph/id/source/prayer/s6> <http://purl.org/dc/terms/title> "The Didache, chapter 8 (Concerning Fasting and Prayer)" .
+  <https://github.com/john1hsu/bible-graph/id/source/prayer/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/prayer/s6> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "primary" .
+  <https://github.com/john1hsu/bible-graph/id/source/prayer/s6> <https://schema.org/url> <https://www.newadvent.org/fathers/0714.htm> .
+  <https://github.com/john1hsu/bible-graph/id/source/prayer/s7> <http://purl.org/dc/terms/date> "2026-12-05"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/prayer/s7> <http://purl.org/dc/terms/publisher> "The Holy See" .
+  <https://github.com/john1hsu/bible-graph/id/source/prayer/s7> <http://purl.org/dc/terms/title> "Catechism of the Catholic Church, Part Four, Section One (Prayer in the Christian Life), 2558-2561" .
+  <https://github.com/john1hsu/bible-graph/id/source/prayer/s7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/prayer/s7> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "confessional" .
+  <https://github.com/john1hsu/bible-graph/id/source/prayer/s7> <https://schema.org/url> <https://www.vatican.va/archive/ENG0015/__P8Z.HTM> .
+}
+
 <https://github.com/john1hsu/bible-graph/id/inferred> {
   <https://github.com/john1hsu/bible-graph/id/1-kings/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
   <https://github.com/john1hsu/bible-graph/id/1-kings/check/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
@@ -17924,6 +18056,7 @@
   <https://github.com/john1hsu/bible-graph/id/abraham> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/ancient-near-east> .
   <https://github.com/john1hsu/bible-graph/id/abraham> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/faith> .
   <https://github.com/john1hsu/bible-graph/id/abraham> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/israelites> .
+  <https://github.com/john1hsu/bible-graph/id/abraham> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/prayer> .
   <https://github.com/john1hsu/bible-graph/id/abraham> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/ruths-vow-to-naomi> .
   <https://github.com/john1hsu/bible-graph/id/abraham> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/sadducees-question-about-the-resurrection> .
   <https://github.com/john1hsu/bible-graph/id/abraham> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/table-of-nations> .
@@ -18020,6 +18153,10 @@
   <https://github.com/john1hsu/bible-graph/id/antiquities-of-the-jews> <https://github.com/john1hsu/bible-graph/ontology#corroborates> <https://github.com/john1hsu/bible-graph/id/sadducees> .
   <https://github.com/john1hsu/bible-graph/id/antiquities-of-the-jews> <https://github.com/john1hsu/bible-graph/ontology#corroborates> <https://github.com/john1hsu/bible-graph/id/second-temple-judaism> .
   <https://github.com/john1hsu/bible-graph/id/antiquities-of-the-jews> <https://github.com/john1hsu/bible-graph/ontology#corroborates> <https://github.com/john1hsu/bible-graph/id/the-temple> .
+  <https://github.com/john1hsu/bible-graph/id/anxiety-and-worry> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Concept> .
+  <https://github.com/john1hsu/bible-graph/id/anxiety-and-worry> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
+  <https://github.com/john1hsu/bible-graph/id/anxiety-and-worry> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#LifeSituation> .
+  <https://github.com/john1hsu/bible-graph/id/anxiety-and-worry> <https://github.com/john1hsu/bible-graph/ontology#drawsOn> <https://github.com/john1hsu/bible-graph/id/prayer> .
   <https://github.com/john1hsu/bible-graph/id/apocalyptic-literature> <https://github.com/john1hsu/bible-graph/ontology#readWith> <https://github.com/john1hsu/bible-graph/id/genre-in-the-bible> .
   <https://github.com/john1hsu/bible-graph/id/apostles/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
   <https://github.com/john1hsu/bible-graph/id/apostles/check/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
@@ -18309,6 +18446,7 @@
   <https://github.com/john1hsu/bible-graph/id/book-of-psalms> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/bible-graph/id/psalm-22> .
   <https://github.com/john1hsu/bible-graph/id/book-of-psalms> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/david> .
   <https://github.com/john1hsu/bible-graph/id/book-of-psalms> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/hebrew-poetry> .
+  <https://github.com/john1hsu/bible-graph/id/book-of-psalms> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/prayer> .
   <https://github.com/john1hsu/bible-graph/id/book-of-psalms> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/praying-the-psalms> .
   <https://github.com/john1hsu/bible-graph/id/book-of-psalms> <https://github.com/john1hsu/bible-graph/ontology#hasPart> <https://github.com/john1hsu/bible-graph/id/psalm-22> .
   <https://github.com/john1hsu/bible-graph/id/book-of-psalms> <https://github.com/john1hsu/bible-graph/ontology#readWith> <https://github.com/john1hsu/bible-graph/id/praying-the-psalms> .
@@ -18575,6 +18713,7 @@
   <https://github.com/john1hsu/bible-graph/id/elijah> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/bible-graph/id/prophets> .
   <https://github.com/john1hsu/bible-graph/id/elijah> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/jordan-river> .
   <https://github.com/john1hsu/bible-graph/id/elijah> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/nazareth-sermon> .
+  <https://github.com/john1hsu/bible-graph/id/elijah> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/prayer> .
   <https://github.com/john1hsu/bible-graph/id/elijah> <https://github.com/john1hsu/bible-graph/ontology#featuredIn> <https://github.com/john1hsu/bible-graph/id/1-kings> .
   <https://github.com/john1hsu/bible-graph/id/elisha> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/elijah> .
   <https://github.com/john1hsu/bible-graph/id/elisha> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/jordan-river> .
@@ -18609,6 +18748,7 @@
   <https://github.com/john1hsu/bible-graph/id/faith> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
   <https://github.com/john1hsu/bible-graph/id/faith> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/bible-graph/id/the-bible> .
   <https://github.com/john1hsu/bible-graph/id/faith> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/bible-graph/id/the-story-of-the-bible> .
+  <https://github.com/john1hsu/bible-graph/id/faith> <https://github.com/john1hsu/bible-graph/ontology#complements> <https://github.com/john1hsu/bible-graph/id/prayer> .
   <https://github.com/john1hsu/bible-graph/id/faith> <https://github.com/john1hsu/bible-graph/ontology#illustratedBy> <https://github.com/john1hsu/bible-graph/id/abraham> .
   <https://github.com/john1hsu/bible-graph/id/faith> <https://github.com/john1hsu/bible-graph/ontology#illustratedBy> <https://github.com/john1hsu/bible-graph/id/moses> .
   <https://github.com/john1hsu/bible-graph/id/faith> <https://github.com/john1hsu/bible-graph/ontology#taughtIn> <https://github.com/john1hsu/bible-graph/id/binding-of-isaac> .
@@ -18866,6 +19006,7 @@
   <https://github.com/john1hsu/bible-graph/id/grief> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
   <https://github.com/john1hsu/bible-graph/id/grief> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/bible-graph/id/prayer> .
   <https://github.com/john1hsu/bible-graph/id/grief> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/bible-graph/id/suffering-and-lament> .
+  <https://github.com/john1hsu/bible-graph/id/grief> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/bible-graph/id/worship> .
   <https://github.com/john1hsu/bible-graph/id/grief> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/suffering-and-lament> .
   <https://github.com/john1hsu/bible-graph/id/grief> <https://github.com/john1hsu/bible-graph/ontology#complements> <https://github.com/john1hsu/bible-graph/id/suffering-and-lament> .
   <https://github.com/john1hsu/bible-graph/id/grief> <https://github.com/john1hsu/bible-graph/ontology#drawsOn> <https://github.com/john1hsu/bible-graph/id/laying-the-foundation-of-the-second-temple> .
@@ -19049,6 +19190,7 @@
   <https://github.com/john1hsu/bible-graph/id/jesus> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/jordan-river> .
   <https://github.com/john1hsu/bible-graph/id/jesus> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/nazareth-sermon> .
   <https://github.com/john1hsu/bible-graph/id/jesus> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/pentecost> .
+  <https://github.com/john1hsu/bible-graph/id/jesus> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/prayer> .
   <https://github.com/john1hsu/bible-graph/id/jesus> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/psalm-22> .
   <https://github.com/john1hsu/bible-graph/id/jesus> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/suffering-servant> .
   <https://github.com/john1hsu/bible-graph/id/jesus> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/synagogue> .
@@ -19202,7 +19344,9 @@
   <https://github.com/john1hsu/bible-graph/id/lectio-divina> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Concept> .
   <https://github.com/john1hsu/bible-graph/id/lectio-divina> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
   <https://github.com/john1hsu/bible-graph/id/lectio-divina> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/bible-graph/id/prayer> .
+  <https://github.com/john1hsu/bible-graph/id/lectio-divina> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/bible-graph/id/worship> .
   <https://github.com/john1hsu/bible-graph/id/lectio-divina> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/catholic-church> .
+  <https://github.com/john1hsu/bible-graph/id/lectio-divina> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/prayer> .
   <https://github.com/john1hsu/bible-graph/id/lectio-divina> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/praying-the-psalms> .
   <https://github.com/john1hsu/bible-graph/id/lectio-divina> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/scripture-memorization> .
   <https://github.com/john1hsu/bible-graph/id/lectures-on-the-sacred-poetry-of-the-hebrews> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
@@ -19231,6 +19375,7 @@
   <https://github.com/john1hsu/bible-graph/id/lords-prayer> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/bible-graph/id/new-testament> .
   <https://github.com/john1hsu/bible-graph/id/lords-prayer> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/bible-graph/id/sermon-on-the-mount> .
   <https://github.com/john1hsu/bible-graph/id/lords-prayer> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/bible-graph/id/the-bible> .
+  <https://github.com/john1hsu/bible-graph/id/lords-prayer> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/prayer> .
   <https://github.com/john1hsu/bible-graph/id/lords-prayer> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/sermon-on-the-mount> .
   <https://github.com/john1hsu/bible-graph/id/lords-prayer> <https://github.com/john1hsu/bible-graph/ontology#partOf> <https://github.com/john1hsu/bible-graph/id/gospel-of-matthew> .
   <https://github.com/john1hsu/bible-graph/id/lords-prayer> <https://github.com/john1hsu/bible-graph/ontology#partOf> <https://github.com/john1hsu/bible-graph/id/gospels> .
@@ -19380,6 +19525,7 @@
   <https://github.com/john1hsu/bible-graph/id/moses> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/israelites> .
   <https://github.com/john1hsu/bible-graph/id/moses> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/jesus> .
   <https://github.com/john1hsu/bible-graph/id/moses> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/mosaic-covenant> .
+  <https://github.com/john1hsu/bible-graph/id/moses> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/prayer> .
   <https://github.com/john1hsu/bible-graph/id/moses> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/sadducees-question-about-the-resurrection> .
   <https://github.com/john1hsu/bible-graph/id/moses> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/song-of-the-sea> .
   <https://github.com/john1hsu/bible-graph/id/moses> <https://github.com/john1hsu/bible-graph/ontology#attributedAuthorOf> <https://github.com/john1hsu/bible-graph/id/deuteronomy> .
@@ -19672,6 +19818,14 @@
   <https://github.com/john1hsu/bible-graph/id/philo-of-alexandria> <https://github.com/john1hsu/bible-graph/ontology#influenced> <https://github.com/john1hsu/bible-graph/id/biblical-interpretation> .
   <https://github.com/john1hsu/bible-graph/id/pilate-stone> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/biblical-archaeology> .
   <https://github.com/john1hsu/bible-graph/id/pontius-pilate> <https://github.com/john1hsu/bible-graph/ontology#featuredIn> <https://github.com/john1hsu/bible-graph/id/crucifixion-of-jesus> .
+  <https://github.com/john1hsu/bible-graph/id/prayer/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
+  <https://github.com/john1hsu/bible-graph/id/prayer/check/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
+  <https://github.com/john1hsu/bible-graph/id/prayer/check/3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
+  <https://github.com/john1hsu/bible-graph/id/prayer/check/4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
+  <https://github.com/john1hsu/bible-graph/id/prayer/check/5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
+  <https://github.com/john1hsu/bible-graph/id/prayer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Concept> .
+  <https://github.com/john1hsu/bible-graph/id/prayer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
+  <https://github.com/john1hsu/bible-graph/id/prayer> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/bible-graph/id/worship> .
   <https://github.com/john1hsu/bible-graph/id/prayer> <http://www.w3.org/2004/02/skos/core#narrower> <https://github.com/john1hsu/bible-graph/id/lectio-divina> .
   <https://github.com/john1hsu/bible-graph/id/prayer> <http://www.w3.org/2004/02/skos/core#narrower> <https://github.com/john1hsu/bible-graph/id/praying-the-psalms> .
   <https://github.com/john1hsu/bible-graph/id/prayer> <http://www.w3.org/2004/02/skos/core#narrower> <https://github.com/john1hsu/bible-graph/id/suffering-and-lament> .
@@ -19679,10 +19833,6 @@
   <https://github.com/john1hsu/bible-graph/id/prayer> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/bible-graph/id/lectio-divina> .
   <https://github.com/john1hsu/bible-graph/id/prayer> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/bible-graph/id/praying-the-psalms> .
   <https://github.com/john1hsu/bible-graph/id/prayer> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/bible-graph/id/suffering-and-lament> .
-  <https://github.com/john1hsu/bible-graph/id/prayer> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/psalm-22> .
-  <https://github.com/john1hsu/bible-graph/id/prayer> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/shema> .
-  <https://github.com/john1hsu/bible-graph/id/prayer> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/solomons-dream-at-gibeon> .
-  <https://github.com/john1hsu/bible-graph/id/prayer> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/synagogue> .
   <https://github.com/john1hsu/bible-graph/id/prayer> <https://github.com/john1hsu/bible-graph/ontology#illustratedBy> <https://github.com/john1hsu/bible-graph/id/elijah> .
   <https://github.com/john1hsu/bible-graph/id/praying-the-psalms/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
   <https://github.com/john1hsu/bible-graph/id/praying-the-psalms/check/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
@@ -19694,6 +19844,8 @@
   <https://github.com/john1hsu/bible-graph/id/praying-the-psalms> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Concept> .
   <https://github.com/john1hsu/bible-graph/id/praying-the-psalms> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
   <https://github.com/john1hsu/bible-graph/id/praying-the-psalms> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/bible-graph/id/prayer> .
+  <https://github.com/john1hsu/bible-graph/id/praying-the-psalms> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/bible-graph/id/worship> .
+  <https://github.com/john1hsu/bible-graph/id/praying-the-psalms> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/prayer> .
   <https://github.com/john1hsu/bible-graph/id/presence-of-god> <https://github.com/john1hsu/bible-graph/ontology#illustratedBy> <https://github.com/john1hsu/bible-graph/id/the-temple> .
   <https://github.com/john1hsu/bible-graph/id/proof-texting> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/biblical-interpretation> .
   <https://github.com/john1hsu/bible-graph/id/proof-texting> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/reading-in-context> .
@@ -20099,11 +20251,13 @@
   <https://github.com/john1hsu/bible-graph/id/suffering-and-lament> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Concept> .
   <https://github.com/john1hsu/bible-graph/id/suffering-and-lament> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
   <https://github.com/john1hsu/bible-graph/id/suffering-and-lament> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/bible-graph/id/prayer> .
+  <https://github.com/john1hsu/bible-graph/id/suffering-and-lament> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/bible-graph/id/worship> .
   <https://github.com/john1hsu/bible-graph/id/suffering-and-lament> <http://www.w3.org/2004/02/skos/core#narrower> <https://github.com/john1hsu/bible-graph/id/grief> .
   <https://github.com/john1hsu/bible-graph/id/suffering-and-lament> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/bible-graph/id/grief> .
   <https://github.com/john1hsu/bible-graph/id/suffering-and-lament> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/praying-the-psalms> .
   <https://github.com/john1hsu/bible-graph/id/suffering-and-lament> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/psalm-22> .
   <https://github.com/john1hsu/bible-graph/id/suffering-and-lament> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/suffering-servant> .
+  <https://github.com/john1hsu/bible-graph/id/suffering-and-lament> <https://github.com/john1hsu/bible-graph/ontology#drawsOn> <https://github.com/john1hsu/bible-graph/id/prayer> .
   <https://github.com/john1hsu/bible-graph/id/suffering-and-lament> <https://github.com/john1hsu/bible-graph/ontology#drawsOn> <https://github.com/john1hsu/bible-graph/id/praying-the-psalms> .
   <https://github.com/john1hsu/bible-graph/id/suffering-and-lament> <https://github.com/john1hsu/bible-graph/ontology#drawsOn> <https://github.com/john1hsu/bible-graph/id/psalm-22> .
   <https://github.com/john1hsu/bible-graph/id/suffering-and-lament> <https://github.com/john1hsu/bible-graph/ontology#drawsOn> <https://github.com/john1hsu/bible-graph/id/ruths-vow-to-naomi> .
@@ -20325,6 +20479,7 @@
   <https://github.com/john1hsu/bible-graph/id/the-temple> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/sadducees-question-about-the-resurrection> .
   <https://github.com/john1hsu/bible-graph/id/the-temple> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/solomons-dream-at-gibeon> .
   <https://github.com/john1hsu/bible-graph/id/the-temple> <https://github.com/john1hsu/bible-graph/ontology#complements> <https://github.com/john1hsu/bible-graph/id/synagogue> .
+  <https://github.com/john1hsu/bible-graph/id/the-temple> <https://github.com/john1hsu/bible-graph/ontology#explains> <https://github.com/john1hsu/bible-graph/id/prayer> .
   <https://github.com/john1hsu/bible-graph/id/the-temple> <https://github.com/john1hsu/bible-graph/ontology#explains> <https://github.com/john1hsu/bible-graph/id/sadducees> .
   <https://github.com/john1hsu/bible-graph/id/the-temple> <https://github.com/john1hsu/bible-graph/ontology#featuredIn> <https://github.com/john1hsu/bible-graph/id/1-kings> .
   <https://github.com/john1hsu/bible-graph/id/the-temple> <https://github.com/john1hsu/bible-graph/ontology#featuredIn> <https://github.com/john1hsu/bible-graph/id/jeremiahs-temple-sermon> .
@@ -20362,6 +20517,12 @@
   <https://github.com/john1hsu/bible-graph/id/wisdom-literature> <https://github.com/john1hsu/bible-graph/ontology#readWith> <https://github.com/john1hsu/bible-graph/id/genre-in-the-bible> .
   <https://github.com/john1hsu/bible-graph/id/wisdom> <https://github.com/john1hsu/bible-graph/ontology#taughtIn> <https://github.com/john1hsu/bible-graph/id/solomons-dream-at-gibeon> .
   <https://github.com/john1hsu/bible-graph/id/word-study-fallacies> <https://github.com/john1hsu/bible-graph/ontology#addressedBy> <https://github.com/john1hsu/bible-graph/id/choosing-a-bible-translation> .
+  <https://github.com/john1hsu/bible-graph/id/worship> <http://www.w3.org/2004/02/skos/core#narrower> <https://github.com/john1hsu/bible-graph/id/prayer> .
+  <https://github.com/john1hsu/bible-graph/id/worship> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/bible-graph/id/grief> .
+  <https://github.com/john1hsu/bible-graph/id/worship> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/bible-graph/id/lectio-divina> .
+  <https://github.com/john1hsu/bible-graph/id/worship> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/bible-graph/id/prayer> .
+  <https://github.com/john1hsu/bible-graph/id/worship> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/bible-graph/id/praying-the-psalms> .
+  <https://github.com/john1hsu/bible-graph/id/worship> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/bible-graph/id/suffering-and-lament> .
   <https://github.com/john1hsu/bible-graph/id/worship> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/the-temple> .
   <https://github.com/john1hsu/bible-graph/id/worship> <https://github.com/john1hsu/bible-graph/ontology#illustratedBy> <https://github.com/john1hsu/bible-graph/id/synagogue> .
   <https://github.com/john1hsu/bible-graph/id/worship> <https://github.com/john1hsu/bible-graph/ontology#taughtIn> <https://github.com/john1hsu/bible-graph/id/jeremiahs-temple-sermon> .
