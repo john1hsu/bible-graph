@@ -7,12 +7,14 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 - **Genesis 1:1** — [Masoretic Text](../articles/manuscripts-translations-and-archaeology/masoretic-text.md) (Manuscript)
 - **Genesis 1:1** — [The Story of the Bible](../articles/bible-basics/the-story-of-the-bible.md) (Concept)
 - **Genesis 1:1-2** — [Ancient Near East](../articles/background-and-culture/ancient-near-east.md) (Place)
+- **Genesis 1:1–2:3** — [Creation](../articles/events-and-timeline/creation.md) (Event)
 - **Genesis 1:1–2:3** — [Genesis](../articles/old-testament-books/genesis.md) (Book)
 - **Genesis 1:14-18** — [Ancient Near East](../articles/background-and-culture/ancient-near-east.md) (Place)
 - **Genesis 1:27** — [Ancient Near East](../articles/background-and-culture/ancient-near-east.md) (Place)
 - **Genesis 1:27** — [The Story of the Bible](../articles/bible-basics/the-story-of-the-bible.md) (Concept)
 - **Genesis 1:31** — [The Story of the Bible](../articles/bible-basics/the-story-of-the-bible.md) (Concept)
 - **Genesis 2:4-7** — [Genesis](../articles/old-testament-books/genesis.md) (Book)
+- **Genesis 2:4-24** — [Creation](../articles/events-and-timeline/creation.md) (Event)
 - **Genesis 3** — [The Story of the Bible](../articles/bible-basics/the-story-of-the-bible.md) (Concept)
 - **Genesis 3:15** — [Genesis](../articles/old-testament-books/genesis.md) (Book)
 - **Genesis 4:26** — [Prayer](../articles/themes-and-theology/prayer.md) (Theme)
@@ -365,6 +367,7 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 - **Psalm 98:7-9** — [Genre in the Bible](../articles/interpretation/genre-in-the-bible.md) (Method)
 - **Psalm 100:3** — [Masoretic Text](../articles/manuscripts-translations-and-archaeology/masoretic-text.md) (Manuscript)
 - **Psalm 103:8-13** — [Forgiveness in the Bible](../articles/living-the-word/forgiveness-in-the-bible.md) (LifeSituation)
+- **Psalm 104:24-30** — [Creation](../articles/events-and-timeline/creation.md) (Event)
 - **Psalm 107:23-30** — [Inductive Bible Study](../articles/study-practices/inductive-bible-study.md) (Practice)
 - **Psalm 114** — [Jordan River](../articles/places-and-geography/jordan-river.md) (Place)
 - **Psalm 118:14** — [The Song of the Sea](../articles/key-passages/song-of-the-sea.md) (Passage)
@@ -540,6 +543,7 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 
 ## 2 Maccabees
 
+- **2 Maccabees 7:28** — [Creation](../articles/events-and-timeline/creation.md) (Event)
 - **2 Maccabees 12:38-45** — [Deuterocanonical Books](../articles/bible-basics/deuterocanonical-books.md) (Collection)
 
 ## Matthew
@@ -806,6 +810,7 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 ## John
 
 - **John 1:1-5** — [Jesus](../articles/life-and-teachings-of-jesus/jesus.md) (Person)
+- **John 1:1-14** — [Creation](../articles/events-and-timeline/creation.md) (Event)
 - **John 1:14-18** — [Jesus](../articles/life-and-teachings-of-jesus/jesus.md) (Person)
 - **John 1:17** — [Grace](../articles/themes-and-theology/grace.md) (Theme)
 - **John 1:17** — [Moses](../articles/old-testament-people/moses.md) (Person)
@@ -1050,6 +1055,7 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 
 ## Colossians
 
+- **Colossians 1:15-17** — [Creation](../articles/events-and-timeline/creation.md) (Event)
 - **Colossians 3:12-13** — [Forgiveness in the Bible](../articles/living-the-word/forgiveness-in-the-bible.md) (LifeSituation)
 - **Colossians 3:16** — [Praying the Psalms](../articles/study-practices/praying-the-psalms.md) (Practice)
 - **Colossians 3:16** — [Scripture Memorization](../articles/study-practices/scripture-memorization.md) (Practice)
@@ -1102,6 +1108,7 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 - **Hebrews 8:8-13** — [Book of Jeremiah](../articles/old-testament-books/book-of-jeremiah.md) (Book)
 - **Hebrews 10:5-7** — [Septuagint](../articles/manuscripts-translations-and-archaeology/septuagint.md) (Translation)
 - **Hebrews 11:1** — [Faith](../articles/themes-and-theology/faith.md) (Theme)
+- **Hebrews 11:3** — [Creation](../articles/events-and-timeline/creation.md) (Event)
 - **Hebrews 11:6** — [Faith](../articles/themes-and-theology/faith.md) (Theme)
 - **Hebrews 11:8** — [Faith](../articles/themes-and-theology/faith.md) (Theme)
 - **Hebrews 11:8-19** — [Abraham](../articles/old-testament-people/abraham.md) (Person)
@@ -1156,6 +1163,7 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 - **Revelation 8:3-4** — [Prayer](../articles/themes-and-theology/prayer.md) (Theme)
 - **Revelation 11:15** — [Kingdom of God](../articles/themes-and-theology/kingdom-of-god.md) (Theme)
 - **Revelation 15:2-3** — [The Song of the Sea](../articles/key-passages/song-of-the-sea.md) (Passage)
+- **Revelation 21:1-5** — [Creation](../articles/events-and-timeline/creation.md) (Event)
 - **Revelation 21:1-5** — [The Story of the Bible](../articles/bible-basics/the-story-of-the-bible.md) (Concept)
 - **Revelation 21:2** — [Jerusalem](../articles/places-and-geography/jerusalem.md) (Place)
 - **Revelation 21:3-5** — [Suffering and Lament](../articles/living-the-word/suffering-and-lament.md) (LifeSituation)

@@ -3283,6 +3283,142 @@
    ]
   },
   {
+   "@id": "bg:creation",
+   "@type": "bgo:Event",
+   "bgo:basis": "debated",
+   "bgo:domain": "events-and-timeline",
+   "bgo:explainedBy": {
+    "@id": "bg:ancient-near-east"
+   },
+   "bgo:features": {
+    "@id": "bg:adam-and-eve"
+   },
+   "bgo:file": "articles/events-and-timeline/creation.md",
+   "bgo:illustrates": [
+    {
+     "@id": "bg:image-of-god"
+    },
+    {
+     "@id": "bg:sabbath"
+    }
+   ],
+   "bgo:keyReference": [
+    "2 Maccabees 7:28",
+    "Colossians 1:15-17",
+    "Genesis 1:1–2:3",
+    "Genesis 2:4-24",
+    "Hebrews 11:3",
+    "John 1:1-14",
+    "Psalm 104:24-30",
+    "Revelation 21:1-5"
+   ],
+   "bgo:level": "introductory",
+   "bgo:precedes": {
+    "@id": "bg:the-fall"
+   },
+   "bgo:prefigures": {
+    "@id": "bg:new-creation"
+   },
+   "dcterms:created": {
+    "@type": "xsd:date",
+    "@value": "2026-12-06"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/creation/s1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/creation/s10"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/creation/s11"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/creation/s12"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/creation/s13"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/creation/s14"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/creation/s2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/creation/s3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/creation/s4"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/creation/s5"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/creation/s6"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/creation/s7"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/creation/s8"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/creation/s9"
+    }
+   ],
+   "rdfs:label": "Creation",
+   "skos:altLabel": [
+    "creation of the world",
+    "the creation of the world",
+    "the six days of creation",
+    "the work of the six days"
+   ],
+   "skos:broader": {
+    "@id": "bg:the-story-of-the-bible"
+   },
+   "skos:definition": "God's making of the heavens and the earth and all that is in them, told in Genesis 1:1-2:3 as a six-day work crowned by humanity in God's image and completed by God's seventh-day rest, and retold in Genesis 2:4-24 as the forming of the first man and woman in Eden; the opening event of the biblical story.",
+   "skos:inScheme": {
+    "@id": "https://github.com/john1hsu/bible-graph/id/scheme/events-and-timeline"
+   },
+   "skos:prefLabel": "Creation",
+   "skos:related": [
+    {
+     "@id": "bg:ancient-near-east"
+    },
+    {
+     "@id": "bg:catholic-church"
+    },
+    {
+     "@id": "bg:deuterocanonical-books"
+    },
+    {
+     "@id": "bg:eastern-orthodoxy"
+    },
+    {
+     "@id": "bg:genesis"
+    },
+    {
+     "@id": "bg:image-of-god"
+    },
+    {
+     "@id": "bg:jesus"
+    },
+    {
+     "@id": "bg:new-creation"
+    },
+    {
+     "@id": "bg:reformed-tradition"
+    },
+    {
+     "@id": "bg:sabbath"
+    },
+    {
+     "@id": "bg:the-fall"
+    }
+   ]
+  },
+  {
    "@id": "bg:crucifixion-of-jesus",
    "@type": "bgo:Event",
    "bgo:basis": "scriptural",
@@ -14096,6 +14232,54 @@
    "schema:text": "Where versions differ sharply, look the verse up in a good commentary to see why scholars render it differently, rather than picking the wording you like best."
   },
   {
+   "@id": "https://github.com/john1hsu/bible-graph/id/creation/check/1",
+   "@type": "bgo:StudyQuestion",
+   "bgo:questionFor": {
+    "@id": "bg:creation"
+   },
+   "rdfs:label": "Read Genesis 1 and note what God makes on each of the six days. What patterns do you notice between days 1-3 and days 4-6?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/creation/check/2",
+   "@type": "bgo:StudyQuestion",
+   "bgo:questionFor": {
+    "@id": "bg:creation"
+   },
+   "rdfs:label": "What three things does Genesis 1:26-28 say about human beings, and what does God say about everything he has made in 1:31?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/creation/check/3",
+   "@type": "bgo:StudyQuestion",
+   "bgo:questionFor": {
+    "@id": "bg:creation"
+   },
+   "rdfs:label": "How is the picture of God in Genesis 2:7-8 (forming, breathing, planting) different from the picture in Genesis 1:3? What does each portrait teach you about him?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/creation/check/4",
+   "@type": "bgo:StudyQuestion",
+   "bgo:questionFor": {
+    "@id": "bg:creation"
+   },
+   "rdfs:label": "John 1:1-3 and Colossians 1:16 both reach back to creation. What do they add to Genesis about who was at work \"in the beginning\"?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/creation/check/5",
+   "@type": "bgo:StudyQuestion",
+   "bgo:questionFor": {
+    "@id": "bg:creation"
+   },
+   "rdfs:label": "Genesis 2:2-3 says God blessed the seventh day and made it holy. What would it look like for you to receive rest as part of God's good design rather than as wasted time?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/creation/check/6",
+   "@type": "bgo:StudyQuestion",
+   "bgo:questionFor": {
+    "@id": "bg:creation"
+   },
+   "rdfs:label": "Revelation 21:5 says, \"I am making all things new.\" How does knowing the Bible ends with a new creation change the way you read its first page?"
+  },
+  {
    "@id": "https://github.com/john1hsu/bible-graph/id/crucifixion-of-jesus/check/1",
    "@type": "bgo:StudyQuestion",
    "bgo:questionFor": {
@@ -22362,6 +22546,202 @@
    "dcterms:title": "The Orthodox Faith, Volume I, Doctrine and Scripture, Sources of Christian Doctrine, \"Bible\"",
    "schema:url": {
     "@id": "https://www.oca.org/orthodoxy/the-orthodox-faith/doctrine/sources-of-christian-doctrine/bible1"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/creation/s1",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-06"
+   },
+   "dcterms:publisher": "Bible Hub",
+   "dcterms:title": "Genesis 1 (World English Bible)",
+   "schema:url": {
+    "@id": "https://biblehub.com/web/genesis/1.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/creation/s10",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "confessional",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-06"
+   },
+   "dcterms:publisher": "The Holy See",
+   "dcterms:title": "Catechism of the Catholic Church, Part One, Paragraph 4: The Creator (§§ 279-324)",
+   "schema:url": {
+    "@id": "https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_one/article_1/paragraph_4_the_creator.html"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/creation/s11",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "confessional",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-06"
+   },
+   "dcterms:publisher": "The Holy See",
+   "dcterms:title": "Catechism of the Catholic Church, Part One, Paragraph 5: Heaven and Earth (§§ 325-354)",
+   "schema:url": {
+    "@id": "https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_one/article_1/paragraph_5_heaven_and_earth.html"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/creation/s12",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "confessional",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-06"
+   },
+   "dcterms:publisher": "Christian Classics Ethereal Library",
+   "dcterms:title": "Westminster Confession of Faith, Chapter IV: Of Creation",
+   "schema:url": {
+    "@id": "https://www.ccel.org/ccel/anonymous/westminster3.i.iv.html"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/creation/s13",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "primary",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-06"
+   },
+   "dcterms:publisher": "New Advent",
+   "dcterms:title": "Basil of Caesarea, Hexaemeron, Homily 1, tr. Blomfield Jackson, Nicene and Post-Nicene Fathers, Second Series, vol. 8",
+   "schema:url": {
+    "@id": "https://www.newadvent.org/fathers/32011.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/creation/s14",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "primary",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-06"
+   },
+   "dcterms:publisher": "New Advent",
+   "dcterms:title": "Basil of Caesarea, Hexaemeron, Homily 2, tr. Blomfield Jackson, Nicene and Post-Nicene Fathers, Second Series, vol. 8",
+   "schema:url": {
+    "@id": "https://www.newadvent.org/fathers/32012.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/creation/s2",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-06"
+   },
+   "dcterms:publisher": "Bible Hub",
+   "dcterms:title": "Genesis 2 (World English Bible)",
+   "schema:url": {
+    "@id": "https://www.biblehub.com/web/genesis/2.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/creation/s3",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-06"
+   },
+   "dcterms:publisher": "Bible Hub",
+   "dcterms:title": "John 1 (World English Bible)",
+   "schema:url": {
+    "@id": "https://biblehub.com/web/john/1.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/creation/s4",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-06"
+   },
+   "dcterms:publisher": "Bible Hub",
+   "dcterms:title": "Colossians 1 (World English Bible)",
+   "schema:url": {
+    "@id": "https://biblehub.com/web/colossians/1.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/creation/s5",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-06"
+   },
+   "dcterms:publisher": "Bible Hub",
+   "dcterms:title": "Hebrews 11 (World English Bible)",
+   "schema:url": {
+    "@id": "https://biblehub.com/web/hebrews/11.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/creation/s6",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-06"
+   },
+   "dcterms:publisher": "eBible.org",
+   "dcterms:title": "Psalm 104 (World English Bible)",
+   "schema:url": {
+    "@id": "https://ebible.org/eng-web/PSA104.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/creation/s7",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-06"
+   },
+   "dcterms:publisher": "Bible Hub",
+   "dcterms:title": "Revelation 21 (World English Bible)",
+   "schema:url": {
+    "@id": "https://mail.biblehub.com/web/revelation/21.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/creation/s8",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-06"
+   },
+   "dcterms:publisher": "Bible Hub",
+   "dcterms:title": "2 Maccabees 7:28 (King James Version Apocrypha; Brenton)",
+   "schema:url": {
+    "@id": "https://biblehub.com/apocrypha/2_maccabees/7-28.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/creation/s9",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "reference-work",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-06"
+   },
+   "dcterms:publisher": "Encyclopedia.com (Gale)",
+   "dcterms:title": "Creation and Cosmogony in the Bible (Encyclopaedia Judaica, 2nd ed.; Shalom M. Paul et al.)",
+   "schema:url": {
+    "@id": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/creation-and-cosmogony-bible"
    }
   },
   {

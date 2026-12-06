@@ -143,6 +143,18 @@ Study questions:
 - Matthew 1:17 divides Jesus's family tree at the exile. What does that tell you about how the first Christians understood where Jesus fits in Israel's story?
 - 1 Peter 1:1 and 1:17 call Christians foreigners and exiles. Where do you feel "away from home" in your own life or church, and what would it look like to seek the peace of the place where God has put you?
 
+### [Creation](../articles/events-and-timeline/creation.md) — Event
+
+Read: Genesis 1:1–2:3; Genesis 2:4-24; Psalm 104:24-30; John 1:1-14; Colossians 1:15-17; Hebrews 11:3; 2 Maccabees 7:28; Revelation 21:1-5
+
+Study questions:
+- Read Genesis 1 and note what God makes on each of the six days. What patterns do you notice between days 1-3 and days 4-6?
+- What three things does Genesis 1:26-28 say about human beings, and what does God say about everything he has made in 1:31?
+- How is the picture of God in Genesis 2:7-8 (forming, breathing, planting) different from the picture in Genesis 1:3? What does each portrait teach you about him?
+- John 1:1-3 and Colossians 1:16 both reach back to creation. What do they add to Genesis about who was at work "in the beginning"?
+- Genesis 2:2-3 says God blessed the seventh day and made it holy. What would it look like for you to receive rest as part of God's good design rather than as wasted time?
+- Revelation 21:5 says, "I am making all things new." How does knowing the Bible ends with a new creation change the way you read its first page?
+
 ### [Pentecost](../articles/events-and-timeline/pentecost.md) — Event
 
 Read: Acts 2:1-47; Acts 1:3-15; Luke 24:49; Joel 2:28-32; Leviticus 23:15-21; Deuteronomy 16:9-16; Genesis 11:1-9; Acts 8:14-17; Acts 10:44-48; Acts 19:1-7; 1 Corinthians 12:13; Acts 20:16

@@ -1,13 +1,13 @@
 # Graph statistics
 
-- Articles (nodes written): **96**
-- Frontier nodes (referenced, unwritten): **246**
-- Asserted edges: **1466** (typed + evidenced: **537**)
-- Asserted triples: **15984**; inferred by OWL-RL: **2531**
-- Citations: **1472**
-- Scripture references: **983**; study questions: **487**; procedures: **8**; before/after examples: **8**
+- Articles (nodes written): **97**
+- Frontier nodes (referenced, unwritten): **250**
+- Asserted edges: **1484** (typed + evidenced: **543**)
+- Asserted triples: **16140**; inferred by OWL-RL: **2560**
+- Citations: **1486**
+- Scripture references: **991**; study questions: **493**; procedures: **8**; before/after examples: **8**
 - Weakly connected components: **1**
-- Communities (Louvain): **9**; max k-core: **8**
+- Communities (Louvain): **8**; max k-core: **8**
 
 ## Most central nodes
 
@@ -15,33 +15,32 @@ PageRank = authority; betweenness = bridges between areas.
 
 | Node | PageRank | Betweenness | Written |
 |---|---|---|---|
-| `bg:second-temple-judaism` | 0.0124 | 0.0803 | yes |
-| `bg:kingdom-of-god` | 0.0105 | 0.0367 | yes |
-| `bg:septuagint` | 0.0080 | 0.0275 | yes |
-| `bg:paul` | 0.0076 | 0.0245 | yes |
-| `bg:the-story-of-the-bible` | 0.0076 | 0.0315 | yes |
-| `bg:old-testament` | 0.0073 | 0.0333 | yes |
-| `bg:gospel-of-matthew` | 0.0072 | 0.0277 | yes |
-| `bg:gospel-of-luke` | 0.0069 | 0.0335 | yes |
-| `bg:sermon-on-the-mount` | 0.0068 | 0.0221 | yes |
-| `bg:pharisees` | 0.0067 | 0.0082 | yes |
-| `bg:acts-of-the-apostles` | 0.0066 | 0.0147 | yes |
-| `bg:catholic-church` | 0.0065 | 0.0488 | yes |
-| `bg:jesus` | 0.0063 | 0.0735 | yes |
-| `bg:biblical-canon` | 0.0063 | 0.0130 | yes |
-| `bg:rabbinic-judaism` | 0.0063 | 0.0417 | yes |
+| `bg:second-temple-judaism` | 0.0122 | 0.0784 | yes |
+| `bg:kingdom-of-god` | 0.0104 | 0.0359 | yes |
+| `bg:septuagint` | 0.0079 | 0.0267 | yes |
+| `bg:the-story-of-the-bible` | 0.0076 | 0.0332 | yes |
+| `bg:paul` | 0.0075 | 0.0235 | yes |
+| `bg:old-testament` | 0.0073 | 0.0330 | yes |
+| `bg:gospel-of-matthew` | 0.0071 | 0.0269 | yes |
+| `bg:gospel-of-luke` | 0.0068 | 0.0325 | yes |
+| `bg:sermon-on-the-mount` | 0.0067 | 0.0218 | yes |
+| `bg:pharisees` | 0.0067 | 0.0080 | yes |
+| `bg:catholic-church` | 0.0066 | 0.0508 | yes |
+| `bg:acts-of-the-apostles` | 0.0065 | 0.0143 | yes |
+| `bg:jesus` | 0.0064 | 0.0829 | yes |
+| `bg:biblical-canon` | 0.0063 | 0.0126 | yes |
+| `bg:rabbinic-judaism` | 0.0062 | 0.0407 | yes |
 
 ## Communities
 
-1. `bg:acts-of-the-apostles`, `bg:against-heresies`, `bg:ahaz`, `bg:andrew`, `bg:annals-of-tacitus`, `bg:apostles`, `bg:apostolic-age`, `bg:atonement`, `bg:baptism-of-jesus`, `bg:barnabas`, `bg:beatitudes`, `bg:book-of-daniel` …
-2. `bg:aaron`, `bg:abraham`, `bg:abrahamic-covenant`, `bg:ancient-near-eastern-treaties`, `bg:baptism`, `bg:binding-of-isaac`, `bg:book-of-concord`, `bg:confession-of-dositheus`, `bg:covenant`, `bg:deuteronomy`, `bg:doubt`, `bg:eastern-orthodoxy` …
-3. `bg:1-kings`, `bg:1-samuel`, `bg:2-chronicles`, `bg:2-kings`, `bg:2-samuel`, `bg:ahab`, `bg:amarna-letters`, `bg:baal`, `bg:bathsheba`, `bg:bethlehem`, `bg:bethlehem-bulla`, `bg:birth-of-jesus` …
-4. `bg:against-apion`, `bg:al-yahudu-tablets`, `bg:anxiety-and-worry`, `bg:babylonian-chronicle`, `bg:babylonian-exile`, `bg:baruch`, `bg:book-of-ezra`, `bg:book-of-haggai`, `bg:book-of-jeremiah`, `bg:book-of-nehemiah`, `bg:cleansing-of-the-temple`, `bg:cyrus-cylinder` …
-5. `bg:aaron-ben-asher`, `bg:aleppo-codex`, `bg:bible-translation`, `bg:biblical-canon`, `bg:biblical-criticism`, `bg:catechism-of-the-catholic-church`, `bg:catholic-church`, `bg:chapters-and-verses`, `bg:choosing-a-bible-translation`, `bg:christianity`, `bg:codex-sinaiticus`, `bg:dead-sea-scrolls` …
-6. `bg:anglicanism`, `bg:apocalyptic-literature`, `bg:biblical-interpretation`, `bg:biblical-narrative`, `bg:biblical-theology`, `bg:book-of-job`, `bg:book-of-lamentations`, `bg:book-of-psalms`, `bg:eisegesis`, `bg:genre-in-the-bible`, `bg:guigo-ii`, `bg:hebrew-poetry` …
-7. `bg:ancient-near-east`, `bg:athens`, `bg:babylon`, `bg:biblical-archaeology`, `bg:biblical-studies`, `bg:biblical-world`, `bg:dionysius-the-areopagite`, `bg:edward-robinson`, `bg:egypt-in-the-bible`, `bg:general-revelation`, `bg:greco-roman-world`, `bg:hezekiah` …
-8. `bg:allegory`, `bg:day-of-atonement`, `bg:didache`, `bg:forgiveness-in-the-bible`, `bg:great-commandment`, `bg:hebrew-bible-parables`, `bg:jericho`, `bg:kaddish`, `bg:levites`, `bg:lords-prayer`, `bg:love`, `bg:loving-your-neighbor` …
-9. `bg:1-thessalonians`, `bg:antiquities-of-the-jews`, `bg:church-history-of-eusebius`, `bg:davids-lament-for-saul-and-jonathan`, `bg:essenes`, `bg:grief`, `bg:jewish-war`, `bg:josephus`, `bg:levirate-marriage`, `bg:nicodemus`, `bg:pharisees`, `bg:raising-of-lazarus` …
+1. `bg:aaron-ben-asher`, `bg:adam-and-eve`, `bg:aleppo-codex`, `bg:bible-translation`, `bg:biblical-canon`, `bg:biblical-criticism`, `bg:biblical-interpretation`, `bg:biblical-theology`, `bg:book-of-concord`, `bg:catechism-of-the-catholic-church`, `bg:catholic-church`, `bg:chapters-and-verses` …
+2. `bg:acts-of-the-apostles`, `bg:against-apion`, `bg:against-heresies`, `bg:ahaz`, `bg:allegory`, `bg:andrew`, `bg:apostles`, `bg:apostolic-age`, `bg:atonement`, `bg:baptism-of-jesus`, `bg:barnabas`, `bg:book-of-daniel` …
+3. `bg:1-kings`, `bg:2-chronicles`, `bg:2-kings`, `bg:ahab`, `bg:al-yahudu-tablets`, `bg:baal`, `bg:babylonian-chronicle`, `bg:babylonian-exile`, `bg:baruch`, `bg:book-of-ezra`, `bg:book-of-haggai`, `bg:book-of-jeremiah` …
+4. `bg:annals-of-tacitus`, `bg:antiquities-of-the-jews`, `bg:athens`, `bg:beatitudes`, `bg:church-history-of-eusebius`, `bg:dionysius-the-areopagite`, `bg:general-revelation`, `bg:great-commandment`, `bg:jericho`, `bg:jewish-war`, `bg:josephus`, `bg:judaism` …
+5. `bg:1-samuel`, `bg:1-thessalonians`, `bg:2-samuel`, `bg:amarna-letters`, `bg:bathsheba`, `bg:bethlehem`, `bg:bethlehem-bulla`, `bg:biblical-archaeology`, `bg:biblical-studies`, `bg:birth-of-jesus`, `bg:david`, `bg:davidic-covenant` …
+6. `bg:aaron`, `bg:ancient-near-eastern-treaties`, `bg:baptism`, `bg:book-of-joshua`, `bg:deuteronomy`, `bg:exodus`, `bg:giving-of-the-law-at-sinai`, `bg:golden-calf`, `bg:israelites`, `bg:jacob`, `bg:jordan-river`, `bg:joshua-son-of-nun` …
+7. `bg:anglicanism`, `bg:anxiety-and-worry`, `bg:apocalyptic-literature`, `bg:biblical-narrative`, `bg:boaz`, `bg:book-of-job`, `bg:book-of-judges`, `bg:book-of-lamentations`, `bg:book-of-psalms`, `bg:book-of-ruth`, `bg:genre-in-the-bible`, `bg:hebrew-poetry` …
+8. `bg:abraham`, `bg:abrahamic-covenant`, `bg:ancient-near-east`, `bg:babylon`, `bg:biblical-world`, `bg:binding-of-isaac`, `bg:doubt`, `bg:egypt-in-the-bible`, `bg:faith`, `bg:genesis`, `bg:grace`, `bg:greco-roman-world` …
 
 ## By type
 
@@ -49,7 +48,7 @@ PageRank = authority; betweenness = bridges between areas.
 - Collection: 4
 - Concept: 3
 - Covenant: 2
-- Event: 7
+- Event: 8
 - Field: 3
 - Genre: 2
 - Group: 5
@@ -71,7 +70,7 @@ PageRank = authority; betweenness = bridges between areas.
 
 - background-and-culture: 6
 - bible-basics: 6
-- events-and-timeline: 5
+- events-and-timeline: 6
 - interpretation: 9
 - key-passages: 12
 - life-and-teachings-of-jesus: 9
@@ -88,11 +87,11 @@ PageRank = authority; betweenness = bridges between areas.
 ## By level
 
 - intermediate: 4
-- introductory: 92
+- introductory: 93
 
 ## By basis
 
-- debated: 48
+- debated: 49
 - devotional: 12
 - ecumenical: 3
 - historical: 3
@@ -101,7 +100,6 @@ PageRank = authority; betweenness = bridges between areas.
 
 ## Domain coverage (breadth runs pick the lowest)
 
-- events-and-timeline: 5
 - living-the-word: 5
 - new-testament-books: 5
 - new-testament-people: 5
@@ -110,6 +108,7 @@ PageRank = authority; betweenness = bridges between areas.
 - study-practices: 5
 - background-and-culture: 6
 - bible-basics: 6
+- events-and-timeline: 6
 - manuscripts-translations-and-archaeology: 6
 - themes-and-theology: 6
 - old-testament-books: 7

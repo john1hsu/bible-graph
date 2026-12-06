@@ -38,6 +38,7 @@ _For each theme, covenant and doctrine, which books and passages teach it and wh
 | `bg:hesed` | Ruth's Vow to Naomi |
 | `bg:holiness` | Book of Isaiah |
 | `bg:holy-spirit` | Baptism of Jesus, Pentecost, The Nazareth Sermon |
+| `bg:image-of-god` | Creation |
 | `bg:justification` | Abraham |
 | `bg:kingdom-of-god` | Acts of the Apostles, Calling of the First Disciples, Galilee, Gospel of Luke, Gospel of Mark, Gospel of Matthew, Jesus, Psalm 22, Sermon on the Mount, The Four Gospels, The Lord's Prayer, The Nazareth Sermon, The Shema, The Song of the Sea |
 | `bg:love` | Parable of the Good Samaritan, The Shema |
@@ -49,6 +50,7 @@ _For each theme, covenant and doctrine, which books and passages teach it and wh
 | `bg:redemption` | Book of Ruth, Jordan River, The Exodus, The Song of the Sea |
 | `bg:repentance` | Jeremiah's Temple Sermon, John the Baptist |
 | `bg:resurrection-of-the-dead` | Deuterocanonical Books, Paul at the Areopagus, The Sadducees' Question about the Resurrection |
+| `bg:sabbath` | Creation |
 | `bg:the-nations` | The Table of Nations |
 | `bg:trinity` | Baptism of Jesus |
 | `bg:wisdom` | Solomon's Dream at Gibeon |
@@ -91,7 +93,7 @@ _Which people, groups, places and events appear in each book, passage or event?_
 | `bg:book-of-jeremiah` | `bg:babylonian-exile` |
 | `bg:book-of-jeremiah` | `bg:baruch` |
 
-…and 71 more.
+…and 72 more.
 
 ## Popular misconceptions and what corrects them
 
@@ -103,7 +105,9 @@ _No results._
 
 _Which written people, groups, places and events are not yet linked to any book, passage or event they appear in?_ — `queries/07-unanchored.rq`
 
-_No results._
+| node | type |
+|---|---|
+| `bg:creation` | bgo:Event |
 
 ## Orphan articles (gap)
 
@@ -151,6 +155,7 @@ _Which people, events and passages does the New Testament present as fulfilling 
 | `bg:book-of-joel` | fulfils | `bg:pentecost` |
 | `bg:book-of-malachi` | fulfils | `bg:john-the-baptist` |
 | `bg:book-of-micah` | quotes | `bg:jeremiahs-temple-sermon` |
+| `bg:creation` | prefigures | `bg:new-creation` |
 | `bg:david` | prefigures | `bg:jesus` |
 | `bg:elijah` | prefigures | `bg:john-the-baptist` |
 | `bg:exodus` | quotes | `bg:sadducees-question-about-the-resurrection` |

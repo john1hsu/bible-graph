@@ -3209,6 +3209,145 @@
   ]
  },
  {
+  "id": "bg:creation",
+  "title": "Creation",
+  "aliases": [
+   "the creation of the world",
+   "creation of the world",
+   "the six days of creation",
+   "the work of the six days"
+  ],
+  "type": "Event",
+  "domain": "events-and-timeline",
+  "level": "introductory",
+  "basis": "debated",
+  "file": "articles/events-and-timeline/creation.md",
+  "created": "2026-12-06",
+  "summary": "God's making of the heavens and the earth and all that is in them, told in Genesis 1:1-2:3 as a six-day work crowned by humanity in God's image and completed by God's seventh-day rest, and retold in Genesis 2:4-24 as the forming of the first man and woman in Eden; the opening event of the biblical story.",
+  "edges": [
+   {
+    "predicate": "skos:broader",
+    "object": "bg:the-story-of-the-bible"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:genesis"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:jesus"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:image-of-god"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:sabbath"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:the-fall"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:new-creation"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:ancient-near-east"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:deuterocanonical-books"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:catholic-church"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:reformed-tradition"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:eastern-orthodoxy"
+   },
+   {
+    "predicate": "bgo:features",
+    "object": "bg:adam-and-eve",
+    "source": "s2",
+    "confidence": "high"
+   },
+   {
+    "predicate": "bgo:illustrates",
+    "object": "bg:image-of-god",
+    "source": "s1",
+    "confidence": "high"
+   },
+   {
+    "predicate": "bgo:illustrates",
+    "object": "bg:sabbath",
+    "source": "s11",
+    "confidence": "high"
+   },
+   {
+    "predicate": "bgo:explainedBy",
+    "object": "bg:ancient-near-east",
+    "source": "s9",
+    "confidence": "medium"
+   },
+   {
+    "predicate": "bgo:precedes",
+    "object": "bg:the-fall",
+    "source": "s12",
+    "confidence": "medium"
+   },
+   {
+    "predicate": "bgo:prefigures",
+    "object": "bg:new-creation",
+    "source": "s11",
+    "confidence": "medium"
+   }
+  ],
+  "references": [
+   "Genesis 1:1–2:3",
+   "Genesis 2:4-24",
+   "Psalm 104:24-30",
+   "John 1:1-14",
+   "Colossians 1:15-17",
+   "Hebrews 11:3",
+   "2 Maccabees 7:28",
+   "Revelation 21:1-5"
+  ],
+  "studyQuestions": [
+   "Read Genesis 1 and note what God makes on each of the six days. What patterns do you notice between days 1-3 and days 4-6?",
+   "What three things does Genesis 1:26-28 say about human beings, and what does God say about everything he has made in 1:31?",
+   "How is the picture of God in Genesis 2:7-8 (forming, breathing, planting) different from the picture in Genesis 1:3? What does each portrait teach you about him?",
+   "John 1:1-3 and Colossians 1:16 both reach back to creation. What do they add to Genesis about who was at work \"in the beginning\"?",
+   "Genesis 2:2-3 says God blessed the seventh day and made it holy. What would it look like for you to receive rest as part of God's good design rather than as wasted time?",
+   "Revelation 21:5 says, \"I am making all things new.\" How does knowing the Bible ends with a new creation change the way you read its first page?"
+  ],
+  "steps": [],
+  "example": null,
+  "source_urls": [
+   "https://biblehub.com/web/genesis/1.htm",
+   "https://www.biblehub.com/web/genesis/2.htm",
+   "https://biblehub.com/web/john/1.htm",
+   "https://biblehub.com/web/colossians/1.htm",
+   "https://biblehub.com/web/hebrews/11.htm",
+   "https://ebible.org/eng-web/PSA104.htm",
+   "https://mail.biblehub.com/web/revelation/21.htm",
+   "https://biblehub.com/apocrypha/2_maccabees/7-28.htm",
+   "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/creation-and-cosmogony-bible",
+   "https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_one/article_1/paragraph_4_the_creator.html",
+   "https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_one/article_1/paragraph_5_heaven_and_earth.html",
+   "https://www.ccel.org/ccel/anonymous/westminster3.i.iv.html",
+   "https://www.newadvent.org/fathers/32011.htm",
+   "https://www.newadvent.org/fathers/32012.htm"
+  ]
+ },
+ {
   "id": "bg:crucifixion-of-jesus",
   "title": "Crucifixion of Jesus",
   "aliases": [
