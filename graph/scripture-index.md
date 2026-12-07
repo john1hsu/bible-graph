@@ -9,6 +9,7 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 - **Genesis 1:1-2** — [Ancient Near East](../articles/background-and-culture/ancient-near-east.md) (Place)
 - **Genesis 1:1–2:3** — [Creation](../articles/events-and-timeline/creation.md) (Event)
 - **Genesis 1:1–2:3** — [Genesis](../articles/old-testament-books/genesis.md) (Book)
+- **Genesis 1:1-5** — [The Prologue of John](../articles/key-passages/prologue-of-john.md) (Passage)
 - **Genesis 1:14-18** — [Ancient Near East](../articles/background-and-culture/ancient-near-east.md) (Place)
 - **Genesis 1:27** — [Ancient Near East](../articles/background-and-culture/ancient-near-east.md) (Place)
 - **Genesis 1:27** — [The Story of the Bible](../articles/bible-basics/the-story-of-the-bible.md) (Concept)
@@ -101,6 +102,7 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 - **Exodus 32:1-32** — [Moses](../articles/old-testament-people/moses.md) (Person)
 - **Exodus 32:11-14** — [Prayer](../articles/themes-and-theology/prayer.md) (Theme)
 - **Exodus 33:11-23** — [Moses](../articles/old-testament-people/moses.md) (Person)
+- **Exodus 33:20** — [The Prologue of John](../articles/key-passages/prologue-of-john.md) (Passage)
 - **Exodus 34:1-10** — [The Giving of the Law at Sinai](../articles/events-and-timeline/giving-of-the-law-at-sinai.md) (Event)
 - **Exodus 34:6** — [Grace](../articles/themes-and-theology/grace.md) (Theme)
 - **Exodus 34:6-9** — [Forgiveness in the Bible](../articles/living-the-word/forgiveness-in-the-bible.md) (LifeSituation)
@@ -384,6 +386,7 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 ## Proverbs
 
 - **Proverbs 7:3** — [Scripture Memorization](../articles/study-practices/scripture-memorization.md) (Practice)
+- **Proverbs 8:22-31** — [The Prologue of John](../articles/key-passages/prologue-of-john.md) (Passage)
 - **Proverbs 11:1-3** — [Hebrew Poetry](../articles/interpretation/hebrew-poetry.md) (Genre)
 - **Proverbs 22:17-21** — [Ancient Near East](../articles/background-and-culture/ancient-near-east.md) (Place)
 - **Proverbs 26:4-5** — [Genre in the Bible](../articles/interpretation/genre-in-the-bible.md) (Method)
@@ -811,6 +814,7 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 
 - **John 1:1-5** — [Jesus](../articles/life-and-teachings-of-jesus/jesus.md) (Person)
 - **John 1:1-14** — [Creation](../articles/events-and-timeline/creation.md) (Event)
+- **John 1:1-18** — [The Prologue of John](../articles/key-passages/prologue-of-john.md) (Passage)
 - **John 1:14-18** — [Jesus](../articles/life-and-teachings-of-jesus/jesus.md) (Person)
 - **John 1:17** — [Grace](../articles/themes-and-theology/grace.md) (Theme)
 - **John 1:17** — [Moses](../articles/old-testament-people/moses.md) (Person)

@@ -575,6 +575,19 @@
 <https://github.com/john1hsu/bible-graph/id/paul-at-the-areopagus#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/paul-at-the-areopagus/s7> .
 <https://github.com/john1hsu/bible-graph/id/paul-at-the-areopagus#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/paul-at-the-areopagus/s8> .
 <https://github.com/john1hsu/bible-graph/id/paul-at-the-areopagus#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/paul-at-the-areopagus/s9> .
+<https://github.com/john1hsu/bible-graph/id/prologue-of-john#graph> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Entity> .
+<https://github.com/john1hsu/bible-graph/id/prologue-of-john#graph> <http://purl.org/dc/terms/subject> <https://github.com/john1hsu/bible-graph/id/prologue-of-john> .
+<https://github.com/john1hsu/bible-graph/id/prologue-of-john#graph> <http://purl.org/dc/terms/source> "https://github.com/john1hsu/bible-graph/blob/main/articles/key-passages/prologue-of-john.md" .
+<https://github.com/john1hsu/bible-graph/id/prologue-of-john#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s1> .
+<https://github.com/john1hsu/bible-graph/id/prologue-of-john#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s2> .
+<https://github.com/john1hsu/bible-graph/id/prologue-of-john#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s3> .
+<https://github.com/john1hsu/bible-graph/id/prologue-of-john#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s4> .
+<https://github.com/john1hsu/bible-graph/id/prologue-of-john#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s5> .
+<https://github.com/john1hsu/bible-graph/id/prologue-of-john#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s6> .
+<https://github.com/john1hsu/bible-graph/id/prologue-of-john#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s7> .
+<https://github.com/john1hsu/bible-graph/id/prologue-of-john#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s8> .
+<https://github.com/john1hsu/bible-graph/id/prologue-of-john#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s9> .
+<https://github.com/john1hsu/bible-graph/id/prologue-of-john#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s10> .
 <https://github.com/john1hsu/bible-graph/id/psalm-22#graph> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Entity> .
 <https://github.com/john1hsu/bible-graph/id/psalm-22#graph> <http://purl.org/dc/terms/subject> <https://github.com/john1hsu/bible-graph/id/psalm-22> .
 <https://github.com/john1hsu/bible-graph/id/psalm-22#graph> <http://purl.org/dc/terms/source> "https://github.com/john1hsu/bible-graph/blob/main/articles/key-passages/psalm-22.md" .
@@ -6987,6 +7000,137 @@
   <https://github.com/john1hsu/bible-graph/id/source/paul-at-the-areopagus/s9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
   <https://github.com/john1hsu/bible-graph/id/source/paul-at-the-areopagus/s9> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
   <https://github.com/john1hsu/bible-graph/id/source/paul-at-the-areopagus/s9> <https://schema.org/url> <https://biblia.com/bible/kjv1900/romans/1/19-20> .
+}
+
+<https://github.com/john1hsu/bible-graph/id/prologue-of-john#graph> {
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#StudyQuestion> .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john/check/1> <http://www.w3.org/2000/01/rdf-schema#label> "Compare John 1:1-5 with Genesis 1:1-5. Which words and images does John take from Genesis, and what does he add about who was there \"in the beginning\"?" .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john/check/1> <https://github.com/john1hsu/bible-graph/ontology#questionFor> <https://github.com/john1hsu/bible-graph/id/prologue-of-john> .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john/check/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#StudyQuestion> .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john/check/2> <http://www.w3.org/2000/01/rdf-schema#label> "What three things does John 1:1 say about the Word, and how does verse 14 surprise you after reading verse 1?" .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john/check/2> <https://github.com/john1hsu/bible-graph/ontology#questionFor> <https://github.com/john1hsu/bible-graph/id/prologue-of-john> .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john/check/3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#StudyQuestion> .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john/check/3> <http://www.w3.org/2000/01/rdf-schema#label> "According to John 1:6-8 and 1:15, who is John the Baptist, and what is he not? Why might the Gospel take care to say this?" .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john/check/3> <https://github.com/john1hsu/bible-graph/ontology#questionFor> <https://github.com/john1hsu/bible-graph/id/prologue-of-john> .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john/check/4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#StudyQuestion> .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john/check/4> <http://www.w3.org/2000/01/rdf-schema#label> "John 1:11-13 describes two responses to the Word. What does it say about those who \"received him\", and what kind of birth does it describe?" .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john/check/4> <https://github.com/john1hsu/bible-graph/ontology#questionFor> <https://github.com/john1hsu/bible-graph/id/prologue-of-john> .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john/check/5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#StudyQuestion> .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john/check/5> <http://www.w3.org/2000/01/rdf-schema#label> "Exodus 33:20 says no one can see God's face and live. How does John 1:18 answer that problem, and how might it change the way you read the rest of the Gospel?" .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john/check/5> <https://github.com/john1hsu/bible-graph/ontology#questionFor> <https://github.com/john1hsu/bible-graph/id/prologue-of-john> .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john/check/6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#StudyQuestion> .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john/check/6> <http://www.w3.org/2000/01/rdf-schema#label> "Verse 16 speaks of \"grace upon grace\". Where have you received grace you did not earn, and how could this passage shape your prayer this week?" .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john/check/6> <https://github.com/john1hsu/bible-graph/ontology#questionFor> <https://github.com/john1hsu/bible-graph/id/prologue-of-john> .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john> <http://purl.org/dc/terms/created> "2026-12-07"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Passage> .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john> <http://www.w3.org/2000/01/rdf-schema#label> "The Prologue of John" .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john> <http://www.w3.org/2004/02/skos/core#altLabel> "Hymn to the Word" .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john> <http://www.w3.org/2004/02/skos/core#altLabel> "In the beginning was the Word" .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john> <http://www.w3.org/2004/02/skos/core#altLabel> "Johannine Prologue" .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john> <http://www.w3.org/2004/02/skos/core#altLabel> "John 1:1-18" .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john> <http://www.w3.org/2004/02/skos/core#altLabel> "Prologue of John's Gospel" .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john> <http://www.w3.org/2004/02/skos/core#altLabel> "The Word became flesh" .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/bible-graph/id/gospel-of-john> .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john> <http://www.w3.org/2004/02/skos/core#definition> "The opening of John's Gospel (John 1:1-18), which goes back behind Genesis to \"the beginning\", names Jesus as the Word who was with God and was God, through whom all things were made, and who \"became flesh and lived among us\", making the unseen God known." .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john> <http://www.w3.org/2004/02/skos/core#inScheme> <https://github.com/john1hsu/bible-graph/id/scheme/key-passages> .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john> <http://www.w3.org/2004/02/skos/core#prefLabel> "The Prologue of John" .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/creation> .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/genesis> .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/gospels> .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/grace> .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/incarnation> .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/jesus> .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/john-the-baptist> .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/moses> .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/second-temple-judaism> .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/trinity> .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s10> .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s1> .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s2> .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s3> .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s4> .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s5> .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s6> .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s7> .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s8> .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s9> .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john> <https://github.com/john1hsu/bible-graph/ontology#alludesTo> <https://github.com/john1hsu/bible-graph/id/genesis> .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john> <https://github.com/john1hsu/bible-graph/ontology#basis> "debated" .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john> <https://github.com/john1hsu/bible-graph/ontology#domain> "key-passages" .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john> <https://github.com/john1hsu/bible-graph/ontology#explainedBy> <https://github.com/john1hsu/bible-graph/id/second-temple-judaism> .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john> <https://github.com/john1hsu/bible-graph/ontology#features> <https://github.com/john1hsu/bible-graph/id/creation> .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john> <https://github.com/john1hsu/bible-graph/ontology#features> <https://github.com/john1hsu/bible-graph/id/jesus> .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john> <https://github.com/john1hsu/bible-graph/ontology#features> <https://github.com/john1hsu/bible-graph/id/john-the-baptist> .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john> <https://github.com/john1hsu/bible-graph/ontology#features> <https://github.com/john1hsu/bible-graph/id/moses> .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john> <https://github.com/john1hsu/bible-graph/ontology#file> "articles/key-passages/prologue-of-john.md" .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Exodus 33:20" .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Genesis 1:1-5" .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "John 1:1-18" .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Proverbs 8:22-31" .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john> <https://github.com/john1hsu/bible-graph/ontology#level> "introductory" .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john> <https://github.com/john1hsu/bible-graph/ontology#partOf> <https://github.com/john1hsu/bible-graph/id/gospel-of-john> .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john> <https://github.com/john1hsu/bible-graph/ontology#teaches> <https://github.com/john1hsu/bible-graph/id/grace> .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john> <https://github.com/john1hsu/bible-graph/ontology#teaches> <https://github.com/john1hsu/bible-graph/id/incarnation> .
+  <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s10> <http://purl.org/dc/terms/date> "2026-12-07"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s10> <http://purl.org/dc/terms/publisher> "The Holy See" .
+  <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s10> <http://purl.org/dc/terms/title> "Catechism of the Catholic Church, Part One, Article 3, Paragraph 1: The Son of God Became Man (§§ 456-483)" .
+  <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s10> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s10> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "confessional" .
+  <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s10> <https://schema.org/url> <https://www.vatican.va/archive/ENG0015/__P1J.HTM> .
+  <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s1> <http://purl.org/dc/terms/date> "2026-12-07"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s1> <http://purl.org/dc/terms/publisher> "Bible Hub" .
+  <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s1> <http://purl.org/dc/terms/title> "John 1 (World English Bible)" .
+  <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s1> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+  <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s1> <https://schema.org/url> <https://biblehub.com/web/john/1.htm> .
+  <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s2> <http://purl.org/dc/terms/date> "2026-12-07"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s2> <http://purl.org/dc/terms/publisher> "Bible Hub" .
+  <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s2> <http://purl.org/dc/terms/title> "Genesis 1 (World English Bible)" .
+  <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s2> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+  <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s2> <https://schema.org/url> <https://biblehub.com/web/genesis/1.htm> .
+  <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s3> <http://purl.org/dc/terms/date> "2026-12-07"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s3> <http://purl.org/dc/terms/publisher> "Christianity.com" .
+  <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s3> <http://purl.org/dc/terms/title> "Proverbs 8:22-31 (World English Bible)" .
+  <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s3> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+  <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s3> <https://schema.org/url> <https://www.christianity.com/bible/web/proverbs/8-22-31> .
+  <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s4> <http://purl.org/dc/terms/date> "2026-12-07"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s4> <http://purl.org/dc/terms/publisher> "Bible Hub" .
+  <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s4> <http://purl.org/dc/terms/title> "Exodus 33:20 (parallel translations, including the World English Bible and KJV)" .
+  <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s4> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+  <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s4> <https://schema.org/url> <https://biblehub.com/parallel/exodus/33-20.htm> .
+  <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s5> <http://purl.org/dc/terms/date> "2026-12-07"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s5> <http://purl.org/dc/terms/publisher> "Biblia (Faithlife)" .
+  <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s5> <http://purl.org/dc/terms/title> "John 1:14-18 with translators' notes (NET Bible, First Edition)" .
+  <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s5> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+  <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s5> <https://schema.org/url> <https://biblia.com/bible/gs-netbible/john/1/14-18> .
+  <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s6> <http://purl.org/dc/terms/date> "2026-12-07"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s6> <http://purl.org/dc/terms/publisher> "Biblia (Faithlife)" .
+  <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s6> <http://purl.org/dc/terms/title> "John 1:18 with text-critical note (NET Bible, First Edition)" .
+  <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s6> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+  <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s6> <https://schema.org/url> <https://biblia.com/bible/gs-netbible/Jn%201.18> .
+  <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s7> <http://purl.org/dc/terms/date> "2026-12-07"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s7> <http://purl.org/dc/terms/publisher> "JewishEncyclopedia.com" .
+  <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s7> <http://purl.org/dc/terms/title> "Memra (Kaufmann Kohler), Jewish Encyclopedia (1906), vol. 8" .
+  <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s7> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "reference-work" .
+  <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s7> <https://schema.org/url> <https://jewishencyclopedia.com/articles/10618-memra> .
+  <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s8> <http://purl.org/dc/terms/date> "2026-12-07"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s8> <http://purl.org/dc/terms/publisher> "New Advent" .
+  <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s8> <http://purl.org/dc/terms/title> "The Logos (Jules Lebreton), The Catholic Encyclopedia (1910), vol. 9" .
+  <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s8> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "reference-work" .
+  <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s8> <https://schema.org/url> <https://www.newadvent.org/cathen/09328a.htm> .
+  <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s9> <http://purl.org/dc/terms/date> "2026-12-07"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s9> <http://purl.org/dc/terms/publisher> "Bible Gateway" .
+  <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s9> <http://purl.org/dc/terms/title> "Logos, Encyclopedia of The Bible" .
+  <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s9> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "reference-work" .
+  <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s9> <https://schema.org/url> <https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Logos> .
 }
 
 <https://github.com/john1hsu/bible-graph/id/psalm-22#graph> {
@@ -18745,6 +18889,8 @@
   <https://github.com/john1hsu/bible-graph/id/creation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
   <https://github.com/john1hsu/bible-graph/id/creation> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/bible-graph/id/the-bible> .
   <https://github.com/john1hsu/bible-graph/id/creation> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/bible-graph/id/the-story-of-the-bible> .
+  <https://github.com/john1hsu/bible-graph/id/creation> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/prologue-of-john> .
+  <https://github.com/john1hsu/bible-graph/id/creation> <https://github.com/john1hsu/bible-graph/ontology#featuredIn> <https://github.com/john1hsu/bible-graph/id/prologue-of-john> .
   <https://github.com/john1hsu/bible-graph/id/crucifixion-of-jesus/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
   <https://github.com/john1hsu/bible-graph/id/crucifixion-of-jesus/check/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
   <https://github.com/john1hsu/bible-graph/id/crucifixion-of-jesus/check/3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
@@ -18996,7 +19142,9 @@
   <https://github.com/john1hsu/bible-graph/id/genesis> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/ancient-near-east> .
   <https://github.com/john1hsu/bible-graph/id/genesis> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/creation> .
   <https://github.com/john1hsu/bible-graph/id/genesis> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/deuteronomy> .
+  <https://github.com/john1hsu/bible-graph/id/genesis> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/prologue-of-john> .
   <https://github.com/john1hsu/bible-graph/id/genesis> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/ruths-vow-to-naomi> .
+  <https://github.com/john1hsu/bible-graph/id/genesis> <https://github.com/john1hsu/bible-graph/ontology#alludedToIn> <https://github.com/john1hsu/bible-graph/id/prologue-of-john> .
   <https://github.com/john1hsu/bible-graph/id/genesis> <https://github.com/john1hsu/bible-graph/ontology#hasPart> <https://github.com/john1hsu/bible-graph/id/binding-of-isaac> .
   <https://github.com/john1hsu/bible-graph/id/genesis> <https://github.com/john1hsu/bible-graph/ontology#hasPart> <https://github.com/john1hsu/bible-graph/id/table-of-nations> .
   <https://github.com/john1hsu/bible-graph/id/genesis> <https://github.com/john1hsu/bible-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/bible-graph/id/table-of-nations> .
@@ -19032,10 +19180,13 @@
   <https://github.com/john1hsu/bible-graph/id/golden-calf> <https://github.com/john1hsu/bible-graph/ontology#follows> <https://github.com/john1hsu/bible-graph/id/giving-of-the-law-at-sinai> .
   <https://github.com/john1hsu/bible-graph/id/golden-calf> <https://github.com/john1hsu/bible-graph/ontology#follows> <https://github.com/john1hsu/bible-graph/id/the-exodus> .
   <https://github.com/john1hsu/bible-graph/id/goliath> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/david> .
+  <https://github.com/john1hsu/bible-graph/id/gospel-of-john> <http://www.w3.org/2004/02/skos/core#narrower> <https://github.com/john1hsu/bible-graph/id/prologue-of-john> .
+  <https://github.com/john1hsu/bible-graph/id/gospel-of-john> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/bible-graph/id/prologue-of-john> .
   <https://github.com/john1hsu/bible-graph/id/gospel-of-john> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/calling-of-the-first-disciples> .
   <https://github.com/john1hsu/bible-graph/id/gospel-of-john> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/gospels> .
   <https://github.com/john1hsu/bible-graph/id/gospel-of-john> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/psalm-22> .
   <https://github.com/john1hsu/bible-graph/id/gospel-of-john> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/public-ministry-of-jesus> .
+  <https://github.com/john1hsu/bible-graph/id/gospel-of-john> <https://github.com/john1hsu/bible-graph/ontology#hasPart> <https://github.com/john1hsu/bible-graph/id/prologue-of-john> .
   <https://github.com/john1hsu/bible-graph/id/gospel-of-luke/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
   <https://github.com/john1hsu/bible-graph/id/gospel-of-luke/check/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
   <https://github.com/john1hsu/bible-graph/id/gospel-of-luke/check/3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
@@ -19143,6 +19294,7 @@
   <https://github.com/john1hsu/bible-graph/id/gospels> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/crucifixion-of-jesus> .
   <https://github.com/john1hsu/bible-graph/id/gospels> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/jesus> .
   <https://github.com/john1hsu/bible-graph/id/gospels> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/new-testament> .
+  <https://github.com/john1hsu/bible-graph/id/gospels> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/prologue-of-john> .
   <https://github.com/john1hsu/bible-graph/id/gospels> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/public-ministry-of-jesus> .
   <https://github.com/john1hsu/bible-graph/id/gospels> <https://github.com/john1hsu/bible-graph/ontology#hasPart> <https://github.com/john1hsu/bible-graph/id/gospel-of-luke> .
   <https://github.com/john1hsu/bible-graph/id/gospels> <https://github.com/john1hsu/bible-graph/ontology#hasPart> <https://github.com/john1hsu/bible-graph/id/gospel-of-mark> .
@@ -19176,10 +19328,12 @@
   <https://github.com/john1hsu/bible-graph/id/grace> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/loving-your-neighbor> .
   <https://github.com/john1hsu/bible-graph/id/grace> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/lutheranism> .
   <https://github.com/john1hsu/bible-graph/id/grace> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/money-and-generosity> .
+  <https://github.com/john1hsu/bible-graph/id/grace> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/prologue-of-john> .
   <https://github.com/john1hsu/bible-graph/id/grace> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/reformed-tradition> .
   <https://github.com/john1hsu/bible-graph/id/grace> <https://github.com/john1hsu/bible-graph/ontology#illustratedBy> <https://github.com/john1hsu/bible-graph/id/barnabas> .
   <https://github.com/john1hsu/bible-graph/id/grace> <https://github.com/john1hsu/bible-graph/ontology#illustratedBy> <https://github.com/john1hsu/bible-graph/id/paul> .
   <https://github.com/john1hsu/bible-graph/id/grace> <https://github.com/john1hsu/bible-graph/ontology#illustratedBy> <https://github.com/john1hsu/bible-graph/id/peter> .
+  <https://github.com/john1hsu/bible-graph/id/grace> <https://github.com/john1hsu/bible-graph/ontology#taughtIn> <https://github.com/john1hsu/bible-graph/id/prologue-of-john> .
   <https://github.com/john1hsu/bible-graph/id/great-commandment> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/parable-of-the-good-samaritan> .
   <https://github.com/john1hsu/bible-graph/id/great-commandment> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/shema> .
   <https://github.com/john1hsu/bible-graph/id/great-commandment> <https://github.com/john1hsu/bible-graph/ontology#supports> <https://github.com/john1hsu/bible-graph/id/loving-your-neighbor> .
@@ -19250,6 +19404,8 @@
   <https://github.com/john1hsu/bible-graph/id/image-of-god> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/creation> .
   <https://github.com/john1hsu/bible-graph/id/image-of-god> <https://github.com/john1hsu/bible-graph/ontology#illustratedBy> <https://github.com/john1hsu/bible-graph/id/creation> .
   <https://github.com/john1hsu/bible-graph/id/incarnation> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/jesus> .
+  <https://github.com/john1hsu/bible-graph/id/incarnation> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/prologue-of-john> .
+  <https://github.com/john1hsu/bible-graph/id/incarnation> <https://github.com/john1hsu/bible-graph/ontology#taughtIn> <https://github.com/john1hsu/bible-graph/id/prologue-of-john> .
   <https://github.com/john1hsu/bible-graph/id/inductive-bible-study/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
   <https://github.com/john1hsu/bible-graph/id/inductive-bible-study/check/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
   <https://github.com/john1hsu/bible-graph/id/inductive-bible-study/check/3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
@@ -19386,6 +19542,7 @@
   <https://github.com/john1hsu/bible-graph/id/jesus> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/nazareth-sermon> .
   <https://github.com/john1hsu/bible-graph/id/jesus> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/pentecost> .
   <https://github.com/john1hsu/bible-graph/id/jesus> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/prayer> .
+  <https://github.com/john1hsu/bible-graph/id/jesus> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/prologue-of-john> .
   <https://github.com/john1hsu/bible-graph/id/jesus> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/psalm-22> .
   <https://github.com/john1hsu/bible-graph/id/jesus> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/suffering-servant> .
   <https://github.com/john1hsu/bible-graph/id/jesus> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/synagogue> .
@@ -19394,6 +19551,7 @@
   <https://github.com/john1hsu/bible-graph/id/jesus> <https://github.com/john1hsu/bible-graph/ontology#featuredIn> <https://github.com/john1hsu/bible-graph/id/crucifixion-of-jesus> .
   <https://github.com/john1hsu/bible-graph/id/jesus> <https://github.com/john1hsu/bible-graph/ontology#featuredIn> <https://github.com/john1hsu/bible-graph/id/gospels> .
   <https://github.com/john1hsu/bible-graph/id/jesus> <https://github.com/john1hsu/bible-graph/ontology#featuredIn> <https://github.com/john1hsu/bible-graph/id/nazareth-sermon> .
+  <https://github.com/john1hsu/bible-graph/id/jesus> <https://github.com/john1hsu/bible-graph/ontology#featuredIn> <https://github.com/john1hsu/bible-graph/id/prologue-of-john> .
   <https://github.com/john1hsu/bible-graph/id/jesus> <https://github.com/john1hsu/bible-graph/ontology#featuredIn> <https://github.com/john1hsu/bible-graph/id/sadducees-question-about-the-resurrection> .
   <https://github.com/john1hsu/bible-graph/id/jesus> <https://github.com/john1hsu/bible-graph/ontology#prefiguredBy> <https://github.com/john1hsu/bible-graph/id/david> .
   <https://github.com/john1hsu/bible-graph/id/jesus> <https://github.com/john1hsu/bible-graph/ontology#prefiguredBy> <https://github.com/john1hsu/bible-graph/id/moses> .
@@ -19423,8 +19581,10 @@
   <https://github.com/john1hsu/bible-graph/id/john-the-baptist> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/antiquities-of-the-jews> .
   <https://github.com/john1hsu/bible-graph/id/john-the-baptist> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/book-of-isaiah> .
   <https://github.com/john1hsu/bible-graph/id/john-the-baptist> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/jordan-river> .
+  <https://github.com/john1hsu/bible-graph/id/john-the-baptist> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/prologue-of-john> .
   <https://github.com/john1hsu/bible-graph/id/john-the-baptist> <https://github.com/john1hsu/bible-graph/ontology#featuredIn> <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> .
   <https://github.com/john1hsu/bible-graph/id/john-the-baptist> <https://github.com/john1hsu/bible-graph/ontology#featuredIn> <https://github.com/john1hsu/bible-graph/id/calling-of-the-first-disciples> .
+  <https://github.com/john1hsu/bible-graph/id/john-the-baptist> <https://github.com/john1hsu/bible-graph/ontology#featuredIn> <https://github.com/john1hsu/bible-graph/id/prologue-of-john> .
   <https://github.com/john1hsu/bible-graph/id/john-the-baptist> <https://github.com/john1hsu/bible-graph/ontology#prefiguredBy> <https://github.com/john1hsu/bible-graph/id/elijah> .
   <https://github.com/john1hsu/bible-graph/id/john-the-baptist> <https://github.com/john1hsu/bible-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> .
   <https://github.com/john1hsu/bible-graph/id/jonathan> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/david> .
@@ -19721,12 +19881,14 @@
   <https://github.com/john1hsu/bible-graph/id/moses> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/jesus> .
   <https://github.com/john1hsu/bible-graph/id/moses> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/mosaic-covenant> .
   <https://github.com/john1hsu/bible-graph/id/moses> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/prayer> .
+  <https://github.com/john1hsu/bible-graph/id/moses> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/prologue-of-john> .
   <https://github.com/john1hsu/bible-graph/id/moses> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/sadducees-question-about-the-resurrection> .
   <https://github.com/john1hsu/bible-graph/id/moses> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/song-of-the-sea> .
   <https://github.com/john1hsu/bible-graph/id/moses> <https://github.com/john1hsu/bible-graph/ontology#attributedAuthorOf> <https://github.com/john1hsu/bible-graph/id/deuteronomy> .
   <https://github.com/john1hsu/bible-graph/id/moses> <https://github.com/john1hsu/bible-graph/ontology#attributedAuthorOf> <https://github.com/john1hsu/bible-graph/id/genesis> .
   <https://github.com/john1hsu/bible-graph/id/moses> <https://github.com/john1hsu/bible-graph/ontology#featuredIn> <https://github.com/john1hsu/bible-graph/id/deuteronomy> .
   <https://github.com/john1hsu/bible-graph/id/moses> <https://github.com/john1hsu/bible-graph/ontology#featuredIn> <https://github.com/john1hsu/bible-graph/id/giving-of-the-law-at-sinai> .
+  <https://github.com/john1hsu/bible-graph/id/moses> <https://github.com/john1hsu/bible-graph/ontology#featuredIn> <https://github.com/john1hsu/bible-graph/id/prologue-of-john> .
   <https://github.com/john1hsu/bible-graph/id/moses> <https://github.com/john1hsu/bible-graph/ontology#featuredIn> <https://github.com/john1hsu/bible-graph/id/song-of-the-sea> .
   <https://github.com/john1hsu/bible-graph/id/moses> <https://github.com/john1hsu/bible-graph/ontology#featuredIn> <https://github.com/john1hsu/bible-graph/id/the-exodus> .
   <https://github.com/john1hsu/bible-graph/id/mount-carmel> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/elijah> .
@@ -20044,6 +20206,15 @@
   <https://github.com/john1hsu/bible-graph/id/praying-the-psalms> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/bible-graph/id/worship> .
   <https://github.com/john1hsu/bible-graph/id/praying-the-psalms> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/prayer> .
   <https://github.com/john1hsu/bible-graph/id/presence-of-god> <https://github.com/john1hsu/bible-graph/ontology#illustratedBy> <https://github.com/john1hsu/bible-graph/id/the-temple> .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john/check/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john/check/3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john/check/4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john/check/5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john/check/6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Text> .
+  <https://github.com/john1hsu/bible-graph/id/prologue-of-john> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/bible-graph/id/gospel-of-john> .
   <https://github.com/john1hsu/bible-graph/id/proof-texting> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/biblical-interpretation> .
   <https://github.com/john1hsu/bible-graph/id/proof-texting> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/reading-in-context> .
   <https://github.com/john1hsu/bible-graph/id/proof-texting> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/scripture-interprets-scripture> .
@@ -20297,6 +20468,7 @@
   <https://github.com/john1hsu/bible-graph/id/second-temple-judaism> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/masoretic-text> .
   <https://github.com/john1hsu/bible-graph/id/second-temple-judaism> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/nazareth-sermon> .
   <https://github.com/john1hsu/bible-graph/id/second-temple-judaism> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/paul-at-the-areopagus> .
+  <https://github.com/john1hsu/bible-graph/id/second-temple-judaism> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/prologue-of-john> .
   <https://github.com/john1hsu/bible-graph/id/second-temple-judaism> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/shema> .
   <https://github.com/john1hsu/bible-graph/id/second-temple-judaism> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/the-temple> .
   <https://github.com/john1hsu/bible-graph/id/second-temple-judaism> <https://github.com/john1hsu/bible-graph/ontology#explains> <https://github.com/john1hsu/bible-graph/id/apostles> .
@@ -20311,6 +20483,7 @@
   <https://github.com/john1hsu/bible-graph/id/second-temple-judaism> <https://github.com/john1hsu/bible-graph/ontology#explains> <https://github.com/john1hsu/bible-graph/id/parable-of-the-good-samaritan> .
   <https://github.com/john1hsu/bible-graph/id/second-temple-judaism> <https://github.com/john1hsu/bible-graph/ontology#explains> <https://github.com/john1hsu/bible-graph/id/paul> .
   <https://github.com/john1hsu/bible-graph/id/second-temple-judaism> <https://github.com/john1hsu/bible-graph/ontology#explains> <https://github.com/john1hsu/bible-graph/id/pharisees> .
+  <https://github.com/john1hsu/bible-graph/id/second-temple-judaism> <https://github.com/john1hsu/bible-graph/ontology#explains> <https://github.com/john1hsu/bible-graph/id/prologue-of-john> .
   <https://github.com/john1hsu/bible-graph/id/second-temple-judaism> <https://github.com/john1hsu/bible-graph/ontology#explains> <https://github.com/john1hsu/bible-graph/id/public-ministry-of-jesus> .
   <https://github.com/john1hsu/bible-graph/id/second-temple-judaism> <https://github.com/john1hsu/bible-graph/ontology#explains> <https://github.com/john1hsu/bible-graph/id/rabbinic-judaism> .
   <https://github.com/john1hsu/bible-graph/id/second-temple-judaism> <https://github.com/john1hsu/bible-graph/ontology#explains> <https://github.com/john1hsu/bible-graph/id/sadducees> .
@@ -20694,6 +20867,7 @@
   <https://github.com/john1hsu/bible-graph/id/tower-of-babel> <https://github.com/john1hsu/bible-graph/ontology#contrastsWith> <https://github.com/john1hsu/bible-graph/id/pentecost> .
   <https://github.com/john1hsu/bible-graph/id/transfiguration> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/elijah> .
   <https://github.com/john1hsu/bible-graph/id/transfiguration> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/moses> .
+  <https://github.com/john1hsu/bible-graph/id/trinity> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/prologue-of-john> .
   <https://github.com/john1hsu/bible-graph/id/trinity> <https://github.com/john1hsu/bible-graph/ontology#illustratedBy> <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> .
   <https://github.com/john1hsu/bible-graph/id/twelve-tribes-of-israel> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/israelites> .
   <https://github.com/john1hsu/bible-graph/id/typology> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/biblical-interpretation> .

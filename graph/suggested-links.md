@@ -4,28 +4,28 @@ Pairs of written nodes that share many neighbours but are not yet connected (Ada
 
 | Score | Node A | Node B | Shared neighbours |
 |---|---|---|---|
-| 4.78 | `bg:gospel-of-luke` | `bg:jesus` | `bg:apostles`, `bg:baptism-of-jesus`, `bg:bethlehem`, `bg:book-of-isaiah`, `bg:calling-of-the-first-disciples` |
-| 4.48 | `bg:gospel-of-matthew` | `bg:jesus` | `bg:apostles`, `bg:baptism-of-jesus`, `bg:bethlehem`, `bg:book-of-isaiah`, `bg:calling-of-the-first-disciples` |
-| 4.04 | `bg:gospel-of-mark` | `bg:jesus` | `bg:apostles`, `bg:baptism-of-jesus`, `bg:book-of-isaiah`, `bg:calling-of-the-first-disciples`, `bg:crucifixion-of-jesus` |
-| 3.81 | `bg:book-of-isaiah` | `bg:kingdom-of-god` | `bg:acts-of-the-apostles`, `bg:galilee`, `bg:gospel-of-luke`, `bg:gospel-of-mark`, `bg:gospel-of-matthew` |
+| 4.76 | `bg:gospel-of-luke` | `bg:jesus` | `bg:apostles`, `bg:baptism-of-jesus`, `bg:bethlehem`, `bg:book-of-isaiah`, `bg:calling-of-the-first-disciples` |
+| 4.47 | `bg:gospel-of-matthew` | `bg:jesus` | `bg:apostles`, `bg:baptism-of-jesus`, `bg:bethlehem`, `bg:book-of-isaiah`, `bg:calling-of-the-first-disciples` |
+| 4.03 | `bg:gospel-of-mark` | `bg:jesus` | `bg:apostles`, `bg:baptism-of-jesus`, `bg:book-of-isaiah`, `bg:calling-of-the-first-disciples`, `bg:crucifixion-of-jesus` |
+| 3.79 | `bg:book-of-isaiah` | `bg:kingdom-of-god` | `bg:acts-of-the-apostles`, `bg:galilee`, `bg:gospel-of-luke`, `bg:gospel-of-mark`, `bg:gospel-of-matthew` |
 | 3.67 | `bg:acts-of-the-apostles` | `bg:jesus` | `bg:apostles`, `bg:book-of-isaiah`, `bg:gospels`, `bg:jerusalem`, `bg:kingdom-of-god` |
 | 3.65 | `bg:gospel-of-luke` | `bg:sermon-on-the-mount` | `bg:calling-of-the-first-disciples`, `bg:forgiveness-in-the-bible`, `bg:gospel-of-matthew`, `bg:kingdom-of-god`, `bg:lords-prayer` |
-| 3.65 | `bg:book-of-isaiah` | `bg:second-temple-judaism` | `bg:babylonian-exile`, `bg:dead-sea-scrolls`, `bg:galilee`, `bg:jerusalem`, `bg:jesus` |
+| 3.64 | `bg:book-of-isaiah` | `bg:second-temple-judaism` | `bg:babylonian-exile`, `bg:dead-sea-scrolls`, `bg:galilee`, `bg:jerusalem`, `bg:jesus` |
 | 3.40 | `bg:1-kings` | `bg:book-of-ezra` | `bg:2-chronicles`, `bg:babylonian-exile`, `bg:book-of-jeremiah`, `bg:historical-books`, `bg:jerusalem` |
-| 3.26 | `bg:calling-of-the-first-disciples` | `bg:gospels` | `bg:gospel-of-john`, `bg:gospel-of-luke`, `bg:gospel-of-mark`, `bg:gospel-of-matthew`, `bg:jesus` |
 | 3.22 | `bg:acts-of-the-apostles` | `bg:second-temple-judaism` | `bg:apostles`, `bg:barnabas`, `bg:jerusalem`, `bg:kingdom-of-god`, `bg:nazareth-sermon` |
+| 3.15 | `bg:calling-of-the-first-disciples` | `bg:gospels` | `bg:gospel-of-john`, `bg:gospel-of-luke`, `bg:gospel-of-mark`, `bg:gospel-of-matthew`, `bg:jesus` |
 | 3.05 | `bg:second-temple-judaism` | `bg:sermon-on-the-mount` | `bg:calling-of-the-first-disciples`, `bg:galilee`, `bg:jesus`, `bg:kingdom-of-god`, `bg:loving-your-neighbor` |
-| 3.04 | `bg:gospel-of-luke` | `bg:second-temple-judaism` | `bg:apostles`, `bg:calling-of-the-first-disciples`, `bg:jerusalem`, `bg:john-the-baptist`, `bg:kingdom-of-god` |
+| 3.03 | `bg:gospel-of-luke` | `bg:second-temple-judaism` | `bg:apostles`, `bg:calling-of-the-first-disciples`, `bg:jerusalem`, `bg:john-the-baptist`, `bg:kingdom-of-god` |
 | 2.92 | `bg:book-of-isaiah` | `bg:calling-of-the-first-disciples` | `bg:baptism-of-jesus`, `bg:book-of-jeremiah`, `bg:galilee`, `bg:gospel-of-luke`, `bg:gospel-of-mark` |
 | 2.89 | `bg:galilee` | `bg:gospel-of-luke` | `bg:bethlehem`, `bg:book-of-isaiah`, `bg:calling-of-the-first-disciples`, `bg:gospel-of-mark`, `bg:gospel-of-matthew` |
 | 2.87 | `bg:abrahamic-covenant` | `bg:lutheranism` | `bg:catholic-church`, `bg:eastern-orthodoxy`, `bg:faith`, `bg:grace`, `bg:justification` |
 | 2.79 | `bg:john-the-baptist` | `bg:nazareth-sermon` | `bg:baptism-of-jesus`, `bg:book-of-isaiah`, `bg:calling-of-the-first-disciples`, `bg:elijah`, `bg:gospel-of-luke` |
 | 2.78 | `bg:biblical-archaeology` | `bg:book-of-isaiah` | `bg:dead-sea-scrolls`, `bg:galilee`, `bg:hezekiah`, `bg:jerusalem`, `bg:the-temple` |
-| 2.78 | `bg:jerusalem` | `bg:nazareth-sermon` | `bg:1-kings`, `bg:acts-of-the-apostles`, `bg:book-of-isaiah`, `bg:galilee`, `bg:gospel-of-luke` |
+| 2.77 | `bg:jerusalem` | `bg:nazareth-sermon` | `bg:1-kings`, `bg:acts-of-the-apostles`, `bg:book-of-isaiah`, `bg:galilee`, `bg:gospel-of-luke` |
 | 2.76 | `bg:book-of-isaiah` | `bg:psalm-22` | `bg:crucifixion-of-jesus`, `bg:dead-sea-scrolls`, `bg:gospel-of-mark`, `bg:gospel-of-matthew`, `bg:jesus` |
 | 2.71 | `bg:acts-of-the-apostles` | `bg:gospel-of-mark` | `bg:apostles`, `bg:book-of-isaiah`, `bg:gospel-of-luke`, `bg:gospels`, `bg:kingdom-of-god` |
 | 2.69 | `bg:catholic-church` | `bg:grace` | `bg:abrahamic-covenant`, `bg:eastern-orthodoxy`, `bg:faith`, `bg:lutheranism`, `bg:mosaic-covenant` |
-| 2.68 | `bg:crucifixion-of-jesus` | `bg:kingdom-of-god` | `bg:gospel-of-mark`, `bg:gospels`, `bg:jerusalem`, `bg:jesus`, `bg:psalm-22` |
-| 2.68 | `bg:gospel-of-luke` | `bg:public-ministry-of-jesus` | `bg:baptism-of-jesus`, `bg:calling-of-the-first-disciples`, `bg:gospels`, `bg:jerusalem`, `bg:john-the-baptist` |
+| 2.67 | `bg:crucifixion-of-jesus` | `bg:kingdom-of-god` | `bg:gospel-of-mark`, `bg:gospels`, `bg:jerusalem`, `bg:jesus`, `bg:psalm-22` |
+| 2.66 | `bg:gospel-of-luke` | `bg:public-ministry-of-jesus` | `bg:baptism-of-jesus`, `bg:calling-of-the-first-disciples`, `bg:gospels`, `bg:jerusalem`, `bg:john-the-baptist` |
 | 2.64 | `bg:book-of-ezra` | `bg:book-of-isaiah` | `bg:babylonian-exile`, `bg:book-of-jeremiah`, `bg:cyrus-the-great`, `bg:jerusalem`, `bg:old-testament` |
-| 2.63 | `bg:book-of-isaiah` | `bg:public-ministry-of-jesus` | `bg:baptism-of-jesus`, `bg:crucifixion-of-jesus`, `bg:galilee`, `bg:gospels`, `bg:jerusalem` |
+| 2.62 | `bg:book-of-isaiah` | `bg:public-ministry-of-jesus` | `bg:baptism-of-jesus`, `bg:crucifixion-of-jesus`, `bg:galilee`, `bg:gospels`, `bg:jerusalem` |

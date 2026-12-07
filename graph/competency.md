@@ -34,11 +34,12 @@ _For each theme, covenant and doctrine, which books and passages teach it and wh
 | `bg:exile-and-return` | Babylonian Exile, Jerusalem |
 | `bg:faith` | Abraham, Moses, Ruth's Vow to Naomi, The Binding of Isaac |
 | `bg:general-revelation` | Paul at the Areopagus |
-| `bg:grace` | Barnabas, Paul, Peter |
+| `bg:grace` | Barnabas, Paul, Peter, The Prologue of John |
 | `bg:hesed` | Ruth's Vow to Naomi |
 | `bg:holiness` | Book of Isaiah |
 | `bg:holy-spirit` | Baptism of Jesus, Pentecost, The Nazareth Sermon |
 | `bg:image-of-god` | Creation |
+| `bg:incarnation` | The Prologue of John |
 | `bg:justification` | Abraham |
 | `bg:kingdom-of-god` | Acts of the Apostles, Calling of the First Disciples, Galilee, Gospel of Luke, Gospel of Mark, Gospel of Matthew, Jesus, Psalm 22, Sermon on the Mount, The Four Gospels, The Lord's Prayer, The Nazareth Sermon, The Shema, The Song of the Sea |
 | `bg:love` | Parable of the Good Samaritan, The Shema |
@@ -93,7 +94,7 @@ _Which people, groups, places and events appear in each book, passage or event?_
 | `bg:book-of-jeremiah` | `bg:babylonian-exile` |
 | `bg:book-of-jeremiah` | `bg:baruch` |
 
-…and 72 more.
+…and 76 more.
 
 ## Popular misconceptions and what corrects them
 
@@ -105,9 +106,7 @@ _No results._
 
 _Which written people, groups, places and events are not yet linked to any book, passage or event they appear in?_ — `queries/07-unanchored.rq`
 
-| node | type |
-|---|---|
-| `bg:creation` | bgo:Event |
+_No results._
 
 ## Orphan articles (gap)
 

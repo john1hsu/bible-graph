@@ -9743,6 +9743,153 @@
   ]
  },
  {
+  "id": "bg:prologue-of-john",
+  "title": "The Prologue of John",
+  "aliases": [
+   "Prologue of John's Gospel",
+   "Johannine Prologue",
+   "In the beginning was the Word",
+   "The Word became flesh",
+   "Hymn to the Word",
+   "John 1:1-18"
+  ],
+  "type": "Passage",
+  "domain": "key-passages",
+  "level": "introductory",
+  "basis": "debated",
+  "file": "articles/key-passages/prologue-of-john.md",
+  "created": "2026-12-07",
+  "summary": "The opening of John's Gospel (John 1:1-18), which goes back behind Genesis to \"the beginning\", names Jesus as the Word who was with God and was God, through whom all things were made, and who \"became flesh and lived among us\", making the unseen God known.",
+  "edges": [
+   {
+    "predicate": "skos:broader",
+    "object": "bg:gospel-of-john"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:creation"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:genesis"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:jesus"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:john-the-baptist"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:moses"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:grace"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:incarnation"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:trinity"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:second-temple-judaism"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:gospels"
+   },
+   {
+    "predicate": "bgo:partOf",
+    "object": "bg:gospel-of-john",
+    "source": "s1",
+    "confidence": "high"
+   },
+   {
+    "predicate": "bgo:features",
+    "object": "bg:creation",
+    "source": "s1",
+    "confidence": "high"
+   },
+   {
+    "predicate": "bgo:features",
+    "object": "bg:john-the-baptist",
+    "source": "s1",
+    "confidence": "high"
+   },
+   {
+    "predicate": "bgo:features",
+    "object": "bg:jesus",
+    "source": "s1",
+    "confidence": "high"
+   },
+   {
+    "predicate": "bgo:features",
+    "object": "bg:moses",
+    "source": "s5",
+    "confidence": "high"
+   },
+   {
+    "predicate": "bgo:alludesTo",
+    "object": "bg:genesis",
+    "source": "s2",
+    "confidence": "high"
+   },
+   {
+    "predicate": "bgo:teaches",
+    "object": "bg:incarnation",
+    "source": "s10",
+    "confidence": "high"
+   },
+   {
+    "predicate": "bgo:teaches",
+    "object": "bg:grace",
+    "source": "s5",
+    "confidence": "high"
+   },
+   {
+    "predicate": "bgo:explainedBy",
+    "object": "bg:second-temple-judaism",
+    "source": "s7",
+    "confidence": "medium"
+   }
+  ],
+  "references": [
+   "John 1:1-18",
+   "Genesis 1:1-5",
+   "Proverbs 8:22-31",
+   "Exodus 33:20"
+  ],
+  "studyQuestions": [
+   "Compare John 1:1-5 with Genesis 1:1-5. Which words and images does John take from Genesis, and what does he add about who was there \"in the beginning\"?",
+   "What three things does John 1:1 say about the Word, and how does verse 14 surprise you after reading verse 1?",
+   "According to John 1:6-8 and 1:15, who is John the Baptist, and what is he not? Why might the Gospel take care to say this?",
+   "John 1:11-13 describes two responses to the Word. What does it say about those who \"received him\", and what kind of birth does it describe?",
+   "Exodus 33:20 says no one can see God's face and live. How does John 1:18 answer that problem, and how might it change the way you read the rest of the Gospel?",
+   "Verse 16 speaks of \"grace upon grace\". Where have you received grace you did not earn, and how could this passage shape your prayer this week?"
+  ],
+  "steps": [],
+  "example": null,
+  "source_urls": [
+   "https://biblehub.com/web/john/1.htm",
+   "https://biblehub.com/web/genesis/1.htm",
+   "https://www.christianity.com/bible/web/proverbs/8-22-31",
+   "https://biblehub.com/parallel/exodus/33-20.htm",
+   "https://biblia.com/bible/gs-netbible/john/1/14-18",
+   "https://biblia.com/bible/gs-netbible/Jn%201.18",
+   "https://jewishencyclopedia.com/articles/10618-memra",
+   "https://www.newadvent.org/cathen/09328a.htm",
+   "https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Logos",
+   "https://www.vatican.va/archive/ENG0015/__P1J.HTM"
+  ]
+ },
+ {
   "id": "bg:psalm-22",
   "title": "Psalm 22",
   "aliases": [

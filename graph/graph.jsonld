@@ -10063,6 +10063,136 @@
    ]
   },
   {
+   "@id": "bg:prologue-of-john",
+   "@type": "bgo:Passage",
+   "bgo:alludesTo": {
+    "@id": "bg:genesis"
+   },
+   "bgo:basis": "debated",
+   "bgo:domain": "key-passages",
+   "bgo:explainedBy": {
+    "@id": "bg:second-temple-judaism"
+   },
+   "bgo:features": [
+    {
+     "@id": "bg:creation"
+    },
+    {
+     "@id": "bg:jesus"
+    },
+    {
+     "@id": "bg:john-the-baptist"
+    },
+    {
+     "@id": "bg:moses"
+    }
+   ],
+   "bgo:file": "articles/key-passages/prologue-of-john.md",
+   "bgo:keyReference": [
+    "Exodus 33:20",
+    "Genesis 1:1-5",
+    "John 1:1-18",
+    "Proverbs 8:22-31"
+   ],
+   "bgo:level": "introductory",
+   "bgo:partOf": {
+    "@id": "bg:gospel-of-john"
+   },
+   "bgo:teaches": [
+    {
+     "@id": "bg:grace"
+    },
+    {
+     "@id": "bg:incarnation"
+    }
+   ],
+   "dcterms:created": {
+    "@type": "xsd:date",
+    "@value": "2026-12-07"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s10"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s4"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s5"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s6"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s7"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s8"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s9"
+    }
+   ],
+   "rdfs:label": "The Prologue of John",
+   "skos:altLabel": [
+    "Hymn to the Word",
+    "In the beginning was the Word",
+    "Johannine Prologue",
+    "John 1:1-18",
+    "Prologue of John's Gospel",
+    "The Word became flesh"
+   ],
+   "skos:broader": {
+    "@id": "bg:gospel-of-john"
+   },
+   "skos:definition": "The opening of John's Gospel (John 1:1-18), which goes back behind Genesis to \"the beginning\", names Jesus as the Word who was with God and was God, through whom all things were made, and who \"became flesh and lived among us\", making the unseen God known.",
+   "skos:inScheme": {
+    "@id": "https://github.com/john1hsu/bible-graph/id/scheme/key-passages"
+   },
+   "skos:prefLabel": "The Prologue of John",
+   "skos:related": [
+    {
+     "@id": "bg:creation"
+    },
+    {
+     "@id": "bg:genesis"
+    },
+    {
+     "@id": "bg:gospels"
+    },
+    {
+     "@id": "bg:grace"
+    },
+    {
+     "@id": "bg:incarnation"
+    },
+    {
+     "@id": "bg:jesus"
+    },
+    {
+     "@id": "bg:john-the-baptist"
+    },
+    {
+     "@id": "bg:moses"
+    },
+    {
+     "@id": "bg:second-temple-judaism"
+    },
+    {
+     "@id": "bg:trinity"
+    }
+   ]
+  },
+  {
    "@id": "bg:psalm-22",
    "@type": "bgo:Passage",
    "bgo:attributedTo": {
@@ -16595,6 +16725,54 @@
    "@type": "schema:HowToStep",
    "schema:position": 6,
    "schema:text": "End with praise, using the traditional \"Glory be to the Father\" or a sentence of your own, and come back to the same psalm on other days or pray it with others."
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/prologue-of-john/check/1",
+   "@type": "bgo:StudyQuestion",
+   "bgo:questionFor": {
+    "@id": "bg:prologue-of-john"
+   },
+   "rdfs:label": "Compare John 1:1-5 with Genesis 1:1-5. Which words and images does John take from Genesis, and what does he add about who was there \"in the beginning\"?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/prologue-of-john/check/2",
+   "@type": "bgo:StudyQuestion",
+   "bgo:questionFor": {
+    "@id": "bg:prologue-of-john"
+   },
+   "rdfs:label": "What three things does John 1:1 say about the Word, and how does verse 14 surprise you after reading verse 1?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/prologue-of-john/check/3",
+   "@type": "bgo:StudyQuestion",
+   "bgo:questionFor": {
+    "@id": "bg:prologue-of-john"
+   },
+   "rdfs:label": "According to John 1:6-8 and 1:15, who is John the Baptist, and what is he not? Why might the Gospel take care to say this?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/prologue-of-john/check/4",
+   "@type": "bgo:StudyQuestion",
+   "bgo:questionFor": {
+    "@id": "bg:prologue-of-john"
+   },
+   "rdfs:label": "John 1:11-13 describes two responses to the Word. What does it say about those who \"received him\", and what kind of birth does it describe?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/prologue-of-john/check/5",
+   "@type": "bgo:StudyQuestion",
+   "bgo:questionFor": {
+    "@id": "bg:prologue-of-john"
+   },
+   "rdfs:label": "Exodus 33:20 says no one can see God's face and live. How does John 1:18 answer that problem, and how might it change the way you read the rest of the Gospel?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/prologue-of-john/check/6",
+   "@type": "bgo:StudyQuestion",
+   "bgo:questionFor": {
+    "@id": "bg:prologue-of-john"
+   },
+   "rdfs:label": "Verse 16 speaks of \"grace upon grace\". Where have you received grace you did not earn, and how could this passage shape your prayer this week?"
   },
   {
    "@id": "https://github.com/john1hsu/bible-graph/id/psalm-22/check/1",
@@ -33326,6 +33504,146 @@
    "dcterms:title": "James 5:13 (World English Bible)",
    "schema:url": {
     "@id": "https://www.biblestudytools.com/web/james/5-13.html"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s1",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-07"
+   },
+   "dcterms:publisher": "Bible Hub",
+   "dcterms:title": "John 1 (World English Bible)",
+   "schema:url": {
+    "@id": "https://biblehub.com/web/john/1.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s10",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "confessional",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-07"
+   },
+   "dcterms:publisher": "The Holy See",
+   "dcterms:title": "Catechism of the Catholic Church, Part One, Article 3, Paragraph 1: The Son of God Became Man (§§ 456-483)",
+   "schema:url": {
+    "@id": "https://www.vatican.va/archive/ENG0015/__P1J.HTM"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s2",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-07"
+   },
+   "dcterms:publisher": "Bible Hub",
+   "dcterms:title": "Genesis 1 (World English Bible)",
+   "schema:url": {
+    "@id": "https://biblehub.com/web/genesis/1.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s3",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-07"
+   },
+   "dcterms:publisher": "Christianity.com",
+   "dcterms:title": "Proverbs 8:22-31 (World English Bible)",
+   "schema:url": {
+    "@id": "https://www.christianity.com/bible/web/proverbs/8-22-31"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s4",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-07"
+   },
+   "dcterms:publisher": "Bible Hub",
+   "dcterms:title": "Exodus 33:20 (parallel translations, including the World English Bible and KJV)",
+   "schema:url": {
+    "@id": "https://biblehub.com/parallel/exodus/33-20.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s5",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-07"
+   },
+   "dcterms:publisher": "Biblia (Faithlife)",
+   "dcterms:title": "John 1:14-18 with translators' notes (NET Bible, First Edition)",
+   "schema:url": {
+    "@id": "https://biblia.com/bible/gs-netbible/john/1/14-18"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s6",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-07"
+   },
+   "dcterms:publisher": "Biblia (Faithlife)",
+   "dcterms:title": "John 1:18 with text-critical note (NET Bible, First Edition)",
+   "schema:url": {
+    "@id": "https://biblia.com/bible/gs-netbible/Jn%201.18"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s7",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "reference-work",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-07"
+   },
+   "dcterms:publisher": "JewishEncyclopedia.com",
+   "dcterms:title": "Memra (Kaufmann Kohler), Jewish Encyclopedia (1906), vol. 8",
+   "schema:url": {
+    "@id": "https://jewishencyclopedia.com/articles/10618-memra"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s8",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "reference-work",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-07"
+   },
+   "dcterms:publisher": "New Advent",
+   "dcterms:title": "The Logos (Jules Lebreton), The Catholic Encyclopedia (1910), vol. 9",
+   "schema:url": {
+    "@id": "https://www.newadvent.org/cathen/09328a.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s9",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "reference-work",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-07"
+   },
+   "dcterms:publisher": "Bible Gateway",
+   "dcterms:title": "Logos, Encyclopedia of The Bible",
+   "schema:url": {
+    "@id": "https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Logos"
    }
   },
   {

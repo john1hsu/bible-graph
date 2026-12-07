@@ -444,6 +444,18 @@ Study questions:
 - Romans 8:32 says God "didn't spare his own Son". Reading Genesis 22 alongside it, what do you learn about the cost of God's love?
 - Where in your own life is it hardest to trust that "Yahweh will provide", and what helps you keep walking up the mountain?
 
+### [The Prologue of John](../articles/key-passages/prologue-of-john.md) — Passage
+
+Read: John 1:1-18; Genesis 1:1-5; Proverbs 8:22-31; Exodus 33:20
+
+Study questions:
+- Compare John 1:1-5 with Genesis 1:1-5. Which words and images does John take from Genesis, and what does he add about who was there "in the beginning"?
+- What three things does John 1:1 say about the Word, and how does verse 14 surprise you after reading verse 1?
+- According to John 1:6-8 and 1:15, who is John the Baptist, and what is he not? Why might the Gospel take care to say this?
+- John 1:11-13 describes two responses to the Word. What does it say about those who "received him", and what kind of birth does it describe?
+- Exodus 33:20 says no one can see God's face and live. How does John 1:18 answer that problem, and how might it change the way you read the rest of the Gospel?
+- Verse 16 speaks of "grace upon grace". Where have you received grace you did not earn, and how could this passage shape your prayer this week?
+
 ### [The Shema](../articles/key-passages/shema.md) — Passage
 
 Read: Deuteronomy 6:4-9; Deuteronomy 6:1-3; Deuteronomy 6:10-12; Deuteronomy 6:20-25; Deuteronomy 11:13-21; Numbers 15:37-40; Mark 12:28-32; 1 Corinthians 8:4-6; James 2:19
