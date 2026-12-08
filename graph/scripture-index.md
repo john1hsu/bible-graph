@@ -335,6 +335,7 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 ## Job
 
 - **Job 2:11-13** — [Suffering and Lament](../articles/living-the-word/suffering-and-lament.md) (LifeSituation)
+- **Job 42:7** — [Proof-Texting](../articles/interpretation/proof-texting.md) (Pitfall)
 - **Job 42:7-10** — [Suffering and Lament](../articles/living-the-word/suffering-and-lament.md) (LifeSituation)
 
 ## Psalms
@@ -365,6 +366,7 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 - **Psalm 78:60** — [Jeremiah's Temple Sermon](../articles/key-passages/jeremiahs-temple-sermon.md) (Passage)
 - **Psalm 88** — [Praying the Psalms](../articles/study-practices/praying-the-psalms.md) (Practice)
 - **Psalm 88** — [Suffering and Lament](../articles/living-the-word/suffering-and-lament.md) (LifeSituation)
+- **Psalm 91:11-12** — [Proof-Texting](../articles/interpretation/proof-texting.md) (Pitfall)
 - **Psalm 91:11-12** — [Scripture Interprets Scripture](../articles/interpretation/scripture-interprets-scripture.md) (Method)
 - **Psalm 98:7-9** — [Genre in the Bible](../articles/interpretation/genre-in-the-bible.md) (Method)
 - **Psalm 100:3** — [Masoretic Text](../articles/manuscripts-translations-and-archaeology/masoretic-text.md) (Manuscript)
@@ -568,6 +570,7 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 - **Matthew 3:7** — [Sadducees](../articles/background-and-culture/sadducees.md) (Group)
 - **Matthew 3:13-17** — [Baptism of Jesus](../articles/life-and-teachings-of-jesus/baptism-of-jesus.md) (Event)
 - **Matthew 4:1-11** — [Deuteronomy](../articles/old-testament-books/deuteronomy.md) (Book)
+- **Matthew 4:1-11** — [Proof-Texting](../articles/interpretation/proof-texting.md) (Pitfall)
 - **Matthew 4:1-11** — [Scripture Interprets Scripture](../articles/interpretation/scripture-interprets-scripture.md) (Method)
 - **Matthew 4:1-11** — [Scripture Memorization](../articles/study-practices/scripture-memorization.md) (Practice)
 - **Matthew 4:12-17** — [The Public Ministry of Jesus](../articles/events-and-timeline/public-ministry-of-jesus.md) (Period)
@@ -610,6 +613,7 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 - **Matthew 16:16-18** — [Gospel of Matthew](../articles/new-testament-books/gospel-of-matthew.md) (Book)
 - **Matthew 17:1-8** — [Moses](../articles/old-testament-people/moses.md) (Person)
 - **Matthew 17:1-13** — [Elijah](../articles/old-testament-people/elijah.md) (Person)
+- **Matthew 18:15-20** — [Proof-Texting](../articles/interpretation/proof-texting.md) (Pitfall)
 - **Matthew 18:15-35** — [Forgiveness in the Bible](../articles/living-the-word/forgiveness-in-the-bible.md) (LifeSituation)
 - **Matthew 18:17-20** — [Gospel of Matthew](../articles/new-testament-books/gospel-of-matthew.md) (Book)
 - **Matthew 18:21-35** — [The Lord's Prayer](../articles/life-and-teachings-of-jesus/lords-prayer.md) (Passage)
@@ -1151,6 +1155,7 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 - **2 Peter 1:20-21** — [Eastern Orthodoxy](../articles/interpretation/eastern-orthodoxy.md) (Tradition)
 - **2 Peter 3:15-16** — [Biblical Canon](../articles/bible-basics/biblical-canon.md) (Concept)
 - **2 Peter 3:15-16** — [New Testament](../articles/bible-basics/new-testament.md) (Collection)
+- **2 Peter 3:15-16** — [Proof-Texting](../articles/interpretation/proof-texting.md) (Pitfall)
 - **2 Peter 3:16** — [Biblical Interpretation](../articles/interpretation/biblical-interpretation.md) (Field)
 
 ## 1 John

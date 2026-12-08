@@ -5506,6 +5506,68 @@
 <https://github.com/john1hsu/bible-graph/id/prologue-of-john> <https://github.com/john1hsu/bible-graph/ontology#partOf> <https://github.com/john1hsu/bible-graph/id/gospel-of-john> .
 <https://github.com/john1hsu/bible-graph/id/prologue-of-john> <https://github.com/john1hsu/bible-graph/ontology#teaches> <https://github.com/john1hsu/bible-graph/id/grace> .
 <https://github.com/john1hsu/bible-graph/id/prologue-of-john> <https://github.com/john1hsu/bible-graph/ontology#teaches> <https://github.com/john1hsu/bible-graph/id/incarnation> .
+<https://github.com/john1hsu/bible-graph/id/proof-texting/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#StudyQuestion> .
+<https://github.com/john1hsu/bible-graph/id/proof-texting/check/1> <http://www.w3.org/2000/01/rdf-schema#label> "In Matthew 4:5-7, the devil quotes Psalm 91 accurately. What is he trying to get Jesus to do with the promise, and how does Jesus' reply, \"Again, it is written\", answer him?" .
+<https://github.com/john1hsu/bible-graph/id/proof-texting/check/1> <https://github.com/john1hsu/bible-graph/ontology#questionFor> <https://github.com/john1hsu/bible-graph/id/proof-texting> .
+<https://github.com/john1hsu/bible-graph/id/proof-texting/check/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#StudyQuestion> .
+<https://github.com/john1hsu/bible-graph/id/proof-texting/check/2> <http://www.w3.org/2000/01/rdf-schema#label> "Read Matthew 18:15-20 as a whole. Who are the \"two or three\" in verse 16, and how does that change the way you hear verse 20?" .
+<https://github.com/john1hsu/bible-graph/id/proof-texting/check/2> <https://github.com/john1hsu/bible-graph/ontology#questionFor> <https://github.com/john1hsu/bible-graph/id/proof-texting> .
+<https://github.com/john1hsu/bible-graph/id/proof-texting/check/3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#StudyQuestion> .
+<https://github.com/john1hsu/bible-graph/id/proof-texting/check/3> <http://www.w3.org/2000/01/rdf-schema#label> "According to Job 42:7, what does God say about the speeches of Eliphaz and his friends? What should that mean when we quote a line from their speeches as if it were God's verdict?" .
+<https://github.com/john1hsu/bible-graph/id/proof-texting/check/3> <https://github.com/john1hsu/bible-graph/ontology#questionFor> <https://github.com/john1hsu/bible-graph/id/proof-texting> .
+<https://github.com/john1hsu/bible-graph/id/proof-texting/check/4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#StudyQuestion> .
+<https://github.com/john1hsu/bible-graph/id/proof-texting/check/4> <http://www.w3.org/2000/01/rdf-schema#label> "2 Peter 3:15-16 admits that some things in Paul's letters are hard to understand. What does the passage say happens when people twist them?" .
+<https://github.com/john1hsu/bible-graph/id/proof-texting/check/4> <https://github.com/john1hsu/bible-graph/ontology#questionFor> <https://github.com/john1hsu/bible-graph/id/proof-texting> .
+<https://github.com/john1hsu/bible-graph/id/proof-texting/check/5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#StudyQuestion> .
+<https://github.com/john1hsu/bible-graph/id/proof-texting/check/5> <http://www.w3.org/2000/01/rdf-schema#label> "Is there a verse you have used to win an argument or settle a worry? What happens to it when you read the whole chapter around it this week?" .
+<https://github.com/john1hsu/bible-graph/id/proof-texting/check/5> <https://github.com/john1hsu/bible-graph/ontology#questionFor> <https://github.com/john1hsu/bible-graph/id/proof-texting> .
+<https://github.com/john1hsu/bible-graph/id/proof-texting/example> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Rewrite> .
+<https://github.com/john1hsu/bible-graph/id/proof-texting/example> <https://github.com/john1hsu/bible-graph/ontology#after> "Matthew 18:15-20 is about restoring a brother or sister who has sinned, with one or two witnesses and then the church; Jesus promises to stand behind that hard, humble work. Other passages speak of his presence when we pray, and we can rest on those." .
+<https://github.com/john1hsu/bible-graph/id/proof-texting/example> <https://github.com/john1hsu/bible-graph/ontology#before> "Matthew 18:20 is Jesus' promise about prayer meetings: when two or three of us meet, he shows up, so small numbers are fine." .
+<https://github.com/john1hsu/bible-graph/id/proof-texting/example> <https://github.com/john1hsu/bible-graph/ontology#situation> "A small group's weekly prayer meeting has only three people, and someone apologises for the low turnout before quoting Matthew 18:20 as proof that Jesus is especially present when at least two or three gather to pray." .
+<https://github.com/john1hsu/bible-graph/id/proof-texting/example> <https://github.com/john1hsu/bible-graph/ontology#why> "Reading verses 15-19 shows the \"two or three\" are first the witnesses of church discipline (Matthew 18:16), so the verse is not mainly about meeting size; the comfort the group wants is true, but it should come from a text that teaches it." .
+<https://github.com/john1hsu/bible-graph/id/proof-texting> <http://purl.org/dc/terms/created> "2026-12-08"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/proof-texting> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Pitfall> .
+<https://github.com/john1hsu/bible-graph/id/proof-texting> <http://www.w3.org/2000/01/rdf-schema#label> "Proof-Texting" .
+<https://github.com/john1hsu/bible-graph/id/proof-texting> <http://www.w3.org/2004/02/skos/core#altLabel> "cherry-picking verses" .
+<https://github.com/john1hsu/bible-graph/id/proof-texting> <http://www.w3.org/2004/02/skos/core#altLabel> "proof texting" .
+<https://github.com/john1hsu/bible-graph/id/proof-texting> <http://www.w3.org/2004/02/skos/core#altLabel> "prooftexting" .
+<https://github.com/john1hsu/bible-graph/id/proof-texting> <http://www.w3.org/2004/02/skos/core#altLabel> "quoting Scripture out of context" .
+<https://github.com/john1hsu/bible-graph/id/proof-texting> <http://www.w3.org/2004/02/skos/core#altLabel> "verse-plucking" .
+<https://github.com/john1hsu/bible-graph/id/proof-texting> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/bible-graph/id/biblical-interpretation> .
+<https://github.com/john1hsu/bible-graph/id/proof-texting> <http://www.w3.org/2004/02/skos/core#definition> "The habit of lifting a verse out of its passage, book and purpose to settle an argument or back up a conclusion already reached, so that the words of Scripture are made to say something their context does not; distinct from the honest practice of citing \"proof texts\" that have first been read carefully." .
+<https://github.com/john1hsu/bible-graph/id/proof-texting> <http://www.w3.org/2004/02/skos/core#inScheme> <https://github.com/john1hsu/bible-graph/id/scheme/interpretation> .
+<https://github.com/john1hsu/bible-graph/id/proof-texting> <http://www.w3.org/2004/02/skos/core#prefLabel> "Proof-Texting" .
+<https://github.com/john1hsu/bible-graph/id/proof-texting> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/book-of-job> .
+<https://github.com/john1hsu/bible-graph/id/proof-texting> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/eisegesis> .
+<https://github.com/john1hsu/bible-graph/id/proof-texting> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/inductive-bible-study> .
+<https://github.com/john1hsu/bible-graph/id/proof-texting> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/reading-in-context> .
+<https://github.com/john1hsu/bible-graph/id/proof-texting> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/scripture-interprets-scripture> .
+<https://github.com/john1hsu/bible-graph/id/proof-texting> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/scripture-memorization> .
+<https://github.com/john1hsu/bible-graph/id/proof-texting> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/temptation-of-jesus> .
+<https://github.com/john1hsu/bible-graph/id/proof-texting> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/proof-texting/s1> .
+<https://github.com/john1hsu/bible-graph/id/proof-texting> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/proof-texting/s2> .
+<https://github.com/john1hsu/bible-graph/id/proof-texting> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/proof-texting/s3> .
+<https://github.com/john1hsu/bible-graph/id/proof-texting> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/proof-texting/s4> .
+<https://github.com/john1hsu/bible-graph/id/proof-texting> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/proof-texting/s5> .
+<https://github.com/john1hsu/bible-graph/id/proof-texting> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/proof-texting/s6> .
+<https://github.com/john1hsu/bible-graph/id/proof-texting> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/proof-texting/s7> .
+<https://github.com/john1hsu/bible-graph/id/proof-texting> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/proof-texting/s8> .
+<https://github.com/john1hsu/bible-graph/id/proof-texting> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/proof-texting/s9> .
+<https://github.com/john1hsu/bible-graph/id/proof-texting> <https://github.com/john1hsu/bible-graph/ontology#basis> "devotional" .
+<https://github.com/john1hsu/bible-graph/id/proof-texting> <https://github.com/john1hsu/bible-graph/ontology#challengedBy> <https://github.com/john1hsu/bible-graph/id/temptation-of-jesus> .
+<https://github.com/john1hsu/bible-graph/id/proof-texting> <https://github.com/john1hsu/bible-graph/ontology#contrastsWith> <https://github.com/john1hsu/bible-graph/id/reading-in-context> .
+<https://github.com/john1hsu/bible-graph/id/proof-texting> <https://github.com/john1hsu/bible-graph/ontology#domain> "interpretation" .
+<https://github.com/john1hsu/bible-graph/id/proof-texting> <https://github.com/john1hsu/bible-graph/ontology#example> <https://github.com/john1hsu/bible-graph/id/proof-texting/example> .
+<https://github.com/john1hsu/bible-graph/id/proof-texting> <https://github.com/john1hsu/bible-graph/ontology#file> "articles/interpretation/proof-texting.md" .
+<https://github.com/john1hsu/bible-graph/id/proof-texting> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "2 Peter 3:15-16" .
+<https://github.com/john1hsu/bible-graph/id/proof-texting> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Job 42:7" .
+<https://github.com/john1hsu/bible-graph/id/proof-texting> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Matthew 18:15-20" .
+<https://github.com/john1hsu/bible-graph/id/proof-texting> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Matthew 4:1-11" .
+<https://github.com/john1hsu/bible-graph/id/proof-texting> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Psalm 91:11-12" .
+<https://github.com/john1hsu/bible-graph/id/proof-texting> <https://github.com/john1hsu/bible-graph/ontology#level> "introductory" .
+<https://github.com/john1hsu/bible-graph/id/proof-texting> <https://github.com/john1hsu/bible-graph/ontology#requires> <https://github.com/john1hsu/bible-graph/id/reading-in-context> .
+<https://github.com/john1hsu/bible-graph/id/proof-texting> <https://github.com/john1hsu/bible-graph/ontology#studiedIn> <https://github.com/john1hsu/bible-graph/id/biblical-interpretation> .
 <https://github.com/john1hsu/bible-graph/id/psalm-22/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#StudyQuestion> .
 <https://github.com/john1hsu/bible-graph/id/psalm-22/check/1> <http://www.w3.org/2000/01/rdf-schema#label> "In Psalm 22:1-2 the psalmist says God does not answer. Whom is he still speaking to, and what does it mean that he calls God \"my God\"?" .
 <https://github.com/john1hsu/bible-graph/id/psalm-22/check/1> <https://github.com/john1hsu/bible-graph/ontology#questionFor> <https://github.com/john1hsu/bible-graph/id/psalm-22> .
@@ -13536,6 +13598,60 @@
 <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
 <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s9> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "reference-work" .
 <https://github.com/john1hsu/bible-graph/id/source/prologue-of-john/s9> <https://schema.org/url> <https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Logos> .
+<https://github.com/john1hsu/bible-graph/id/source/proof-texting/s1> <http://purl.org/dc/terms/date> "2026-12-08"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/source/proof-texting/s1> <http://purl.org/dc/terms/publisher> "Bible Hub" .
+<https://github.com/john1hsu/bible-graph/id/source/proof-texting/s1> <http://purl.org/dc/terms/title> "Matthew 4 (World English Bible)" .
+<https://github.com/john1hsu/bible-graph/id/source/proof-texting/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+<https://github.com/john1hsu/bible-graph/id/source/proof-texting/s1> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+<https://github.com/john1hsu/bible-graph/id/source/proof-texting/s1> <https://schema.org/url> <https://biblehub.com/web/matthew/4.htm> .
+<https://github.com/john1hsu/bible-graph/id/source/proof-texting/s2> <http://purl.org/dc/terms/date> "2026-12-08"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/source/proof-texting/s2> <http://purl.org/dc/terms/publisher> "Bible Hub" .
+<https://github.com/john1hsu/bible-graph/id/source/proof-texting/s2> <http://purl.org/dc/terms/title> "Psalm 91 (World English Bible)" .
+<https://github.com/john1hsu/bible-graph/id/source/proof-texting/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+<https://github.com/john1hsu/bible-graph/id/source/proof-texting/s2> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+<https://github.com/john1hsu/bible-graph/id/source/proof-texting/s2> <https://schema.org/url> <https://biblehub.com/web/psalms/91.htm> .
+<https://github.com/john1hsu/bible-graph/id/source/proof-texting/s3> <http://purl.org/dc/terms/date> "2026-12-08"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/source/proof-texting/s3> <http://purl.org/dc/terms/publisher> "Christian Classics Ethereal Library" .
+<https://github.com/john1hsu/bible-graph/id/source/proof-texting/s3> <http://purl.org/dc/terms/title> "Matthew 18 (World English Bible)" .
+<https://github.com/john1hsu/bible-graph/id/source/proof-texting/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+<https://github.com/john1hsu/bible-graph/id/source/proof-texting/s3> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+<https://github.com/john1hsu/bible-graph/id/source/proof-texting/s3> <https://schema.org/url> <https://ccel.org/ccel/bible/web/web.Matt.18.html> .
+<https://github.com/john1hsu/bible-graph/id/source/proof-texting/s4> <http://purl.org/dc/terms/date> "2026-12-08"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/source/proof-texting/s4> <http://purl.org/dc/terms/publisher> "Bible Study Tools" .
+<https://github.com/john1hsu/bible-graph/id/source/proof-texting/s4> <http://purl.org/dc/terms/title> "Job 42:7 (World English Bible)" .
+<https://github.com/john1hsu/bible-graph/id/source/proof-texting/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+<https://github.com/john1hsu/bible-graph/id/source/proof-texting/s4> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+<https://github.com/john1hsu/bible-graph/id/source/proof-texting/s4> <https://schema.org/url> <https://www.biblestudytools.com/web/job/42-7.html> .
+<https://github.com/john1hsu/bible-graph/id/source/proof-texting/s5> <http://purl.org/dc/terms/date> "2026-12-08"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/source/proof-texting/s5> <http://purl.org/dc/terms/publisher> "Bible Hub" .
+<https://github.com/john1hsu/bible-graph/id/source/proof-texting/s5> <http://purl.org/dc/terms/title> "2 Peter 3 (World English Bible)" .
+<https://github.com/john1hsu/bible-graph/id/source/proof-texting/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+<https://github.com/john1hsu/bible-graph/id/source/proof-texting/s5> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+<https://github.com/john1hsu/bible-graph/id/source/proof-texting/s5> <https://schema.org/url> <https://biblehub.com/web/2_peter/3.htm> .
+<https://github.com/john1hsu/bible-graph/id/source/proof-texting/s6> <http://purl.org/dc/terms/date> "2026-12-08"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/source/proof-texting/s6> <http://purl.org/dc/terms/publisher> "Evangelical Theological Society" .
+<https://github.com/john1hsu/bible-graph/id/source/proof-texting/s6> <http://purl.org/dc/terms/title> "R. Michael Allen and Scott R. Swain, \"In Defense of Proof-Texting\", Journal of the Evangelical Theological Society 54.3 (2011): 589-606" .
+<https://github.com/john1hsu/bible-graph/id/source/proof-texting/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+<https://github.com/john1hsu/bible-graph/id/source/proof-texting/s6> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/bible-graph/id/source/proof-texting/s6> <https://schema.org/url> <https://ets.galaxie.com/wp-content/uploads/2012/01/files_JETS-PDFs_54_54-3_JETS_54-3_589-606_Allen-Swain.pdf> .
+<https://github.com/john1hsu/bible-graph/id/source/proof-texting/s7> <http://purl.org/dc/terms/date> "2026-12-08"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/source/proof-texting/s7> <http://purl.org/dc/terms/publisher> "Tyndale House, Cambridge" .
+<https://github.com/john1hsu/bible-graph/id/source/proof-texting/s7> <http://purl.org/dc/terms/title> "David B. Sloan, \"Interpreting Scripture with Satan? The Devil's Use of Scripture in Luke's Temptation Narrative\", Tyndale Bulletin 66.2 (2015): 231-250" .
+<https://github.com/john1hsu/bible-graph/id/source/proof-texting/s7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+<https://github.com/john1hsu/bible-graph/id/source/proof-texting/s7> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/bible-graph/id/source/proof-texting/s7> <https://schema.org/url> <https://tyndalebulletin.org/article/29398.pdf> .
+<https://github.com/john1hsu/bible-graph/id/source/proof-texting/s8> <http://purl.org/dc/terms/date> "2026-12-08"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/source/proof-texting/s8> <http://purl.org/dc/terms/publisher> "The Good Book Blog, Talbot School of Theology, Biola University" .
+<https://github.com/john1hsu/bible-graph/id/source/proof-texting/s8> <http://purl.org/dc/terms/title> "Joe Hellerman, \"You're Taking That Out of Context!\"" .
+<https://github.com/john1hsu/bible-graph/id/source/proof-texting/s8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+<https://github.com/john1hsu/bible-graph/id/source/proof-texting/s8> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "academic" .
+<https://github.com/john1hsu/bible-graph/id/source/proof-texting/s8> <https://schema.org/url> <https://www.biola.edu/blogs/good-book-blog/2011/you-re-taking-that-out-of-context> .
+<https://github.com/john1hsu/bible-graph/id/source/proof-texting/s9> <http://purl.org/dc/terms/date> "2026-12-08"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/source/proof-texting/s9> <http://purl.org/dc/terms/publisher> "Christian Counseling & Educational Foundation (CCEF)" .
+<https://github.com/john1hsu/bible-graph/id/source/proof-texting/s9> <http://purl.org/dc/terms/title> "David Powlison, \"Are You Using That Proof Text Well... or Are You Proof-Texting?\"" .
+<https://github.com/john1hsu/bible-graph/id/source/proof-texting/s9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+<https://github.com/john1hsu/bible-graph/id/source/proof-texting/s9> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "institutional" .
+<https://github.com/john1hsu/bible-graph/id/source/proof-texting/s9> <https://schema.org/url> <https://www.ccef.org/are-you-using-proof-text-well-or-are-you-proof-texting> .
 <https://github.com/john1hsu/bible-graph/id/source/psalm-22/s10> <http://purl.org/dc/terms/date> "2026-11-18"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://github.com/john1hsu/bible-graph/id/source/psalm-22/s10> <http://purl.org/dc/terms/publisher> "Torat Har Etzion, Yeshivat Har Etzion" .
 <https://github.com/john1hsu/bible-graph/id/source/psalm-22/s10> <http://purl.org/dc/terms/title> "Psalm 22: Complaint, Supplication, and Thanksgiving (Part I) (Rav Elchanan Samet, trans. David Strauss)" .

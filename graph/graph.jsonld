@@ -10193,6 +10193,108 @@
    ]
   },
   {
+   "@id": "bg:proof-texting",
+   "@type": "bgo:Pitfall",
+   "bgo:basis": "devotional",
+   "bgo:challengedBy": {
+    "@id": "bg:temptation-of-jesus"
+   },
+   "bgo:contrastsWith": {
+    "@id": "bg:reading-in-context"
+   },
+   "bgo:domain": "interpretation",
+   "bgo:example": {
+    "@id": "https://github.com/john1hsu/bible-graph/id/proof-texting/example"
+   },
+   "bgo:file": "articles/interpretation/proof-texting.md",
+   "bgo:keyReference": [
+    "2 Peter 3:15-16",
+    "Job 42:7",
+    "Matthew 18:15-20",
+    "Matthew 4:1-11",
+    "Psalm 91:11-12"
+   ],
+   "bgo:level": "introductory",
+   "bgo:requires": {
+    "@id": "bg:reading-in-context"
+   },
+   "bgo:studiedIn": {
+    "@id": "bg:biblical-interpretation"
+   },
+   "dcterms:created": {
+    "@type": "xsd:date",
+    "@value": "2026-12-08"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/proof-texting/s1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/proof-texting/s2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/proof-texting/s3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/proof-texting/s4"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/proof-texting/s5"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/proof-texting/s6"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/proof-texting/s7"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/proof-texting/s8"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/proof-texting/s9"
+    }
+   ],
+   "rdfs:label": "Proof-Texting",
+   "skos:altLabel": [
+    "cherry-picking verses",
+    "proof texting",
+    "prooftexting",
+    "quoting Scripture out of context",
+    "verse-plucking"
+   ],
+   "skos:broader": {
+    "@id": "bg:biblical-interpretation"
+   },
+   "skos:definition": "The habit of lifting a verse out of its passage, book and purpose to settle an argument or back up a conclusion already reached, so that the words of Scripture are made to say something their context does not; distinct from the honest practice of citing \"proof texts\" that have first been read carefully.",
+   "skos:inScheme": {
+    "@id": "https://github.com/john1hsu/bible-graph/id/scheme/interpretation"
+   },
+   "skos:prefLabel": "Proof-Texting",
+   "skos:related": [
+    {
+     "@id": "bg:book-of-job"
+    },
+    {
+     "@id": "bg:eisegesis"
+    },
+    {
+     "@id": "bg:inductive-bible-study"
+    },
+    {
+     "@id": "bg:reading-in-context"
+    },
+    {
+     "@id": "bg:scripture-interprets-scripture"
+    },
+    {
+     "@id": "bg:scripture-memorization"
+    },
+    {
+     "@id": "bg:temptation-of-jesus"
+    }
+   ]
+  },
+  {
    "@id": "bg:psalm-22",
    "@type": "bgo:Passage",
    "bgo:attributedTo": {
@@ -16773,6 +16875,54 @@
     "@id": "bg:prologue-of-john"
    },
    "rdfs:label": "Verse 16 speaks of \"grace upon grace\". Where have you received grace you did not earn, and how could this passage shape your prayer this week?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/proof-texting/check/1",
+   "@type": "bgo:StudyQuestion",
+   "bgo:questionFor": {
+    "@id": "bg:proof-texting"
+   },
+   "rdfs:label": "In Matthew 4:5-7, the devil quotes Psalm 91 accurately. What is he trying to get Jesus to do with the promise, and how does Jesus' reply, \"Again, it is written\", answer him?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/proof-texting/check/2",
+   "@type": "bgo:StudyQuestion",
+   "bgo:questionFor": {
+    "@id": "bg:proof-texting"
+   },
+   "rdfs:label": "Read Matthew 18:15-20 as a whole. Who are the \"two or three\" in verse 16, and how does that change the way you hear verse 20?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/proof-texting/check/3",
+   "@type": "bgo:StudyQuestion",
+   "bgo:questionFor": {
+    "@id": "bg:proof-texting"
+   },
+   "rdfs:label": "According to Job 42:7, what does God say about the speeches of Eliphaz and his friends? What should that mean when we quote a line from their speeches as if it were God's verdict?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/proof-texting/check/4",
+   "@type": "bgo:StudyQuestion",
+   "bgo:questionFor": {
+    "@id": "bg:proof-texting"
+   },
+   "rdfs:label": "2 Peter 3:15-16 admits that some things in Paul's letters are hard to understand. What does the passage say happens when people twist them?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/proof-texting/check/5",
+   "@type": "bgo:StudyQuestion",
+   "bgo:questionFor": {
+    "@id": "bg:proof-texting"
+   },
+   "rdfs:label": "Is there a verse you have used to win an argument or settle a worry? What happens to it when you read the whole chapter around it this week?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/proof-texting/example",
+   "@type": "bgo:Rewrite",
+   "bgo:after": "Matthew 18:15-20 is about restoring a brother or sister who has sinned, with one or two witnesses and then the church; Jesus promises to stand behind that hard, humble work. Other passages speak of his presence when we pray, and we can rest on those.",
+   "bgo:before": "Matthew 18:20 is Jesus' promise about prayer meetings: when two or three of us meet, he shows up, so small numbers are fine.",
+   "bgo:situation": "A small group's weekly prayer meeting has only three people, and someone apologises for the low turnout before quoting Matthew 18:20 as proof that Jesus is especially present when at least two or three gather to pray.",
+   "bgo:why": "Reading verses 15-19 shows the \"two or three\" are first the witnesses of church discipline (Matthew 18:16), so the verse is not mainly about meeting size; the comfort the group wants is true, but it should come from a text that teaches it."
   },
   {
    "@id": "https://github.com/john1hsu/bible-graph/id/psalm-22/check/1",
@@ -33644,6 +33794,132 @@
    "dcterms:title": "Logos, Encyclopedia of The Bible",
    "schema:url": {
     "@id": "https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Logos"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/proof-texting/s1",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-08"
+   },
+   "dcterms:publisher": "Bible Hub",
+   "dcterms:title": "Matthew 4 (World English Bible)",
+   "schema:url": {
+    "@id": "https://biblehub.com/web/matthew/4.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/proof-texting/s2",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-08"
+   },
+   "dcterms:publisher": "Bible Hub",
+   "dcterms:title": "Psalm 91 (World English Bible)",
+   "schema:url": {
+    "@id": "https://biblehub.com/web/psalms/91.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/proof-texting/s3",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-08"
+   },
+   "dcterms:publisher": "Christian Classics Ethereal Library",
+   "dcterms:title": "Matthew 18 (World English Bible)",
+   "schema:url": {
+    "@id": "https://ccel.org/ccel/bible/web/web.Matt.18.html"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/proof-texting/s4",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-08"
+   },
+   "dcterms:publisher": "Bible Study Tools",
+   "dcterms:title": "Job 42:7 (World English Bible)",
+   "schema:url": {
+    "@id": "https://www.biblestudytools.com/web/job/42-7.html"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/proof-texting/s5",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-08"
+   },
+   "dcterms:publisher": "Bible Hub",
+   "dcterms:title": "2 Peter 3 (World English Bible)",
+   "schema:url": {
+    "@id": "https://biblehub.com/web/2_peter/3.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/proof-texting/s6",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "peer-reviewed",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-08"
+   },
+   "dcterms:publisher": "Evangelical Theological Society",
+   "dcterms:title": "R. Michael Allen and Scott R. Swain, \"In Defense of Proof-Texting\", Journal of the Evangelical Theological Society 54.3 (2011): 589-606",
+   "schema:url": {
+    "@id": "https://ets.galaxie.com/wp-content/uploads/2012/01/files_JETS-PDFs_54_54-3_JETS_54-3_589-606_Allen-Swain.pdf"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/proof-texting/s7",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "peer-reviewed",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-08"
+   },
+   "dcterms:publisher": "Tyndale House, Cambridge",
+   "dcterms:title": "David B. Sloan, \"Interpreting Scripture with Satan? The Devil's Use of Scripture in Luke's Temptation Narrative\", Tyndale Bulletin 66.2 (2015): 231-250",
+   "schema:url": {
+    "@id": "https://tyndalebulletin.org/article/29398.pdf"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/proof-texting/s8",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "academic",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-08"
+   },
+   "dcterms:publisher": "The Good Book Blog, Talbot School of Theology, Biola University",
+   "dcterms:title": "Joe Hellerman, \"You're Taking That Out of Context!\"",
+   "schema:url": {
+    "@id": "https://www.biola.edu/blogs/good-book-blog/2011/you-re-taking-that-out-of-context"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/proof-texting/s9",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "institutional",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-08"
+   },
+   "dcterms:publisher": "Christian Counseling & Educational Foundation (CCEF)",
+   "dcterms:title": "David Powlison, \"Are You Using That Proof Text Well... or Are You Proof-Texting?\"",
+   "schema:url": {
+    "@id": "https://www.ccef.org/are-you-using-proof-text-well-or-are-you-proof-texting"
    }
   },
   {

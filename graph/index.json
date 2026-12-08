@@ -9890,6 +9890,112 @@
   ]
  },
  {
+  "id": "bg:proof-texting",
+  "title": "Proof-Texting",
+  "aliases": [
+   "prooftexting",
+   "proof texting",
+   "verse-plucking",
+   "quoting Scripture out of context",
+   "cherry-picking verses"
+  ],
+  "type": "Pitfall",
+  "domain": "interpretation",
+  "level": "introductory",
+  "basis": "devotional",
+  "file": "articles/interpretation/proof-texting.md",
+  "created": "2026-12-08",
+  "summary": "The habit of lifting a verse out of its passage, book and purpose to settle an argument or back up a conclusion already reached, so that the words of Scripture are made to say something their context does not; distinct from the honest practice of citing \"proof texts\" that have first been read carefully.",
+  "edges": [
+   {
+    "predicate": "skos:broader",
+    "object": "bg:biblical-interpretation"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:reading-in-context"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:eisegesis"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:scripture-interprets-scripture"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:inductive-bible-study"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:scripture-memorization"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:temptation-of-jesus"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:book-of-job"
+   },
+   {
+    "predicate": "bgo:requires",
+    "object": "bg:reading-in-context"
+   },
+   {
+    "predicate": "bgo:studiedIn",
+    "object": "bg:biblical-interpretation",
+    "source": "s6",
+    "confidence": "high"
+   },
+   {
+    "predicate": "bgo:contrastsWith",
+    "object": "bg:reading-in-context",
+    "source": "s9",
+    "confidence": "high"
+   },
+   {
+    "predicate": "bgo:challengedBy",
+    "object": "bg:temptation-of-jesus",
+    "source": "s7",
+    "confidence": "medium"
+   }
+  ],
+  "references": [
+   "Matthew 4:1-11",
+   "Psalm 91:11-12",
+   "Matthew 18:15-20",
+   "Job 42:7",
+   "2 Peter 3:15-16"
+  ],
+  "studyQuestions": [
+   "In Matthew 4:5-7, the devil quotes Psalm 91 accurately. What is he trying to get Jesus to do with the promise, and how does Jesus' reply, \"Again, it is written\", answer him?",
+   "Read Matthew 18:15-20 as a whole. Who are the \"two or three\" in verse 16, and how does that change the way you hear verse 20?",
+   "According to Job 42:7, what does God say about the speeches of Eliphaz and his friends? What should that mean when we quote a line from their speeches as if it were God's verdict?",
+   "2 Peter 3:15-16 admits that some things in Paul's letters are hard to understand. What does the passage say happens when people twist them?",
+   "Is there a verse you have used to win an argument or settle a worry? What happens to it when you read the whole chapter around it this week?"
+  ],
+  "steps": [],
+  "example": {
+   "situation": "A small group's weekly prayer meeting has only three people, and someone apologises for the low turnout before quoting Matthew 18:20 as proof that Jesus is especially present when at least two or three gather to pray.",
+   "before": "Matthew 18:20 is Jesus' promise about prayer meetings: when two or three of us meet, he shows up, so small numbers are fine.",
+   "after": "Matthew 18:15-20 is about restoring a brother or sister who has sinned, with one or two witnesses and then the church; Jesus promises to stand behind that hard, humble work. Other passages speak of his presence when we pray, and we can rest on those.",
+   "why": "Reading verses 15-19 shows the \"two or three\" are first the witnesses of church discipline (Matthew 18:16), so the verse is not mainly about meeting size; the comfort the group wants is true, but it should come from a text that teaches it."
+  },
+  "source_urls": [
+   "https://biblehub.com/web/matthew/4.htm",
+   "https://biblehub.com/web/psalms/91.htm",
+   "https://ccel.org/ccel/bible/web/web.Matt.18.html",
+   "https://www.biblestudytools.com/web/job/42-7.html",
+   "https://biblehub.com/web/2_peter/3.htm",
+   "https://ets.galaxie.com/wp-content/uploads/2012/01/files_JETS-PDFs_54_54-3_JETS_54-3_589-606_Allen-Swain.pdf",
+   "https://tyndalebulletin.org/article/29398.pdf",
+   "https://www.biola.edu/blogs/good-book-blog/2011/you-re-taking-that-out-of-context",
+   "https://www.ccef.org/are-you-using-proof-text-well-or-are-you-proof-texting"
+  ]
+ },
+ {
   "id": "bg:psalm-22",
   "title": "Psalm 22",
   "aliases": [

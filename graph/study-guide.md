@@ -283,6 +283,25 @@ Study questions:
 - Lutherans speak of "rightly dividing" Law and Gospel (2 Timothy 2:15). Pick a passage you know well. Where does it show you your need, and where does it give you God's promise?
 - At the Lord's Supper, Lutherans take "this is my body" (Matthew 26:26) at its plain word, while Reformed Christians read it as a sacramental sign. What concern for honouring Scripture drives each reading?
 
+### [Proof-Texting](../articles/interpretation/proof-texting.md) — Pitfall
+
+Read: Matthew 4:1-11; Psalm 91:11-12; Matthew 18:15-20; Job 42:7; 2 Peter 3:15-16
+
+*A small group's weekly prayer meeting has only three people, and someone apologises for the low turnout before quoting Matthew 18:20 as proof that Jesus is especially present when at least two or three gather to pray.*
+
+| Before | After |
+|---|---|
+| Matthew 18:20 is Jesus' promise about prayer meetings: when two or three of us meet, he shows up, so small numbers are fine. | Matthew 18:15-20 is about restoring a brother or sister who has sinned, with one or two witnesses and then the church; Jesus promises to stand behind that hard, humble work. Other passages speak of his presence when we pray, and we can rest on those. |
+
+**Why:** Reading verses 15-19 shows the "two or three" are first the witnesses of church discipline (Matthew 18:16), so the verse is not mainly about meeting size; the comfort the group wants is true, but it should come from a text that teaches it.
+
+Study questions:
+- In Matthew 4:5-7, the devil quotes Psalm 91 accurately. What is he trying to get Jesus to do with the promise, and how does Jesus' reply, "Again, it is written", answer him?
+- Read Matthew 18:15-20 as a whole. Who are the "two or three" in verse 16, and how does that change the way you hear verse 20?
+- According to Job 42:7, what does God say about the speeches of Eliphaz and his friends? What should that mean when we quote a line from their speeches as if it were God's verdict?
+- 2 Peter 3:15-16 admits that some things in Paul's letters are hard to understand. What does the passage say happens when people twist them?
+- Is there a verse you have used to win an argument or settle a worry? What happens to it when you read the whole chapter around it this week?
+
 ### [Reading in Context](../articles/interpretation/reading-in-context.md) — Method
 
 Read: Jeremiah 29:1-14; Philippians 4:10-14; Revelation 3:14-22; Nehemiah 8:8
