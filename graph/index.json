@@ -13079,5 +13079,125 @@
    "https://www.vatican.va/archive/ENG0015/__P1N.HTM",
    "https://www.britannica.com/summary/Temple-of-Jerusalem"
   ]
+ },
+ {
+  "id": "bg:work-and-vocation",
+  "title": "Work and Vocation",
+  "aliases": [
+   "work in the Bible",
+   "theology of work",
+   "vocation",
+   "calling and work",
+   "Christian vocation",
+   "daily work",
+   "labor in the Bible",
+   "Beruf"
+  ],
+  "type": "LifeSituation",
+  "domain": "living-the-word",
+  "level": "introductory",
+  "basis": "devotional",
+  "file": "articles/living-the-word/work-and-vocation.md",
+  "created": "2026-12-09",
+  "summary": "What Scripture says to Christians about everyday work: given to humanity before the fall to tend God's garden, made toilsome by sin, bounded by the Sabbath, shared by Jesus the carpenter and Paul the tentmaker, and offered to the Lord \"heartily\", with the Christian idea of vocation as God's call lived out in ordinary stations of life.",
+  "edges": [
+   {
+    "predicate": "skos:broader",
+    "object": "bg:loving-your-neighbor"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:money-and-generosity"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:creation"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:genesis"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:paul"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:jesus"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:lutheranism"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:catholic-church"
+   },
+   {
+    "predicate": "bgo:supportedBy",
+    "object": "bg:genesis",
+    "source": "s1",
+    "confidence": "high"
+   },
+   {
+    "predicate": "bgo:supportedBy",
+    "object": "bg:sabbath",
+    "source": "s3",
+    "confidence": "high"
+   },
+   {
+    "predicate": "bgo:supportedBy",
+    "object": "bg:jesus",
+    "source": "s5",
+    "confidence": "high"
+   },
+   {
+    "predicate": "bgo:supportedBy",
+    "object": "bg:paul",
+    "source": "s6",
+    "confidence": "high"
+   }
+  ],
+  "references": [
+   "Genesis 2:2-3",
+   "Genesis 2:15",
+   "Genesis 3:17-19",
+   "Exodus 20:8-11",
+   "Exodus 31:3",
+   "Mark 6:3",
+   "Acts 18:1-3",
+   "1 Corinthians 7:17-24",
+   "Colossians 3:17",
+   "Colossians 3:22-24",
+   "1 Thessalonians 4:11-12",
+   "2 Thessalonians 3:6-13"
+  ],
+  "studyQuestions": [
+   "In Genesis 2:15, what task does God give the man, and does it come before or after the fall in Genesis 3? What changes in Genesis 3:17-19?",
+   "According to Exodus 20:8-11, why are Israelites to stop work on the seventh day, and whose example are they following?",
+   "What does Mark 6:3 tell us about how Jesus spent most of his adult life, and what trade did Paul share with Aquila and Priscilla (Acts 18:3)?",
+   "In 2 Thessalonians 3:6-13, who exactly is Paul correcting, and why did he and his companions work \"night and day\"?",
+   "Read 1 Corinthians 7:17-24. Is Paul's \"calling\" here mainly a job, or God's call to faith that finds us wherever we are?",
+   "Colossians 3:23 says to do whatever we do \"heartily, as to the Lord\". What would that look like in the most ordinary task I will do this week?"
+  ],
+  "steps": [],
+  "example": null,
+  "source_urls": [
+   "https://ebible.org/engwebp/GEN02.htm",
+   "https://ebible.org/engwebp/GEN03.htm",
+   "https://ebible.org/eng-web/EXO20.htm",
+   "https://www.christianity.com/bible/web/exodus/31-3",
+   "https://ebible.org/engwebp/MRK06.htm",
+   "https://ebible.org/eng-web/ACT18.htm",
+   "https://ebible.org/kjv/1CO07.htm",
+   "https://ebible.org/eng-kjv2006/COL03.htm",
+   "https://ebible.org/eng-web/1TH04.htm",
+   "https://ebible.org/eng-web/2TH03.htm",
+   "https://www.biblestudytools.com/dictionaries/bakers-evangelical-dictionary/call-calling.html",
+   "https://bibleportal.com/encyclopedia/international-standard-bible-encyclopedia/calling",
+   "https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_14091981_laborem-exercens.html",
+   "https://learn.elca.org/jle/luther-on-vocation/",
+   "https://wp.cune.edu/twokingdoms2/files/2017/05/Called-to-Milk-Cows-and-Govern-Kingdoms-Martin-Luthers-Teaching-on-the-Christians-Vocations.pdf"
+  ]
  }
 ]

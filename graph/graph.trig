@@ -971,6 +971,24 @@
 <https://github.com/john1hsu/bible-graph/id/suffering-and-lament#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/suffering-and-lament/s15> .
 <https://github.com/john1hsu/bible-graph/id/suffering-and-lament#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/suffering-and-lament/s16> .
 <https://github.com/john1hsu/bible-graph/id/suffering-and-lament#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/suffering-and-lament/s17> .
+<https://github.com/john1hsu/bible-graph/id/work-and-vocation#graph> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Entity> .
+<https://github.com/john1hsu/bible-graph/id/work-and-vocation#graph> <http://purl.org/dc/terms/subject> <https://github.com/john1hsu/bible-graph/id/work-and-vocation> .
+<https://github.com/john1hsu/bible-graph/id/work-and-vocation#graph> <http://purl.org/dc/terms/source> "https://github.com/john1hsu/bible-graph/blob/main/articles/living-the-word/work-and-vocation.md" .
+<https://github.com/john1hsu/bible-graph/id/work-and-vocation#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s1> .
+<https://github.com/john1hsu/bible-graph/id/work-and-vocation#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s2> .
+<https://github.com/john1hsu/bible-graph/id/work-and-vocation#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s3> .
+<https://github.com/john1hsu/bible-graph/id/work-and-vocation#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s4> .
+<https://github.com/john1hsu/bible-graph/id/work-and-vocation#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s5> .
+<https://github.com/john1hsu/bible-graph/id/work-and-vocation#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s6> .
+<https://github.com/john1hsu/bible-graph/id/work-and-vocation#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s7> .
+<https://github.com/john1hsu/bible-graph/id/work-and-vocation#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s8> .
+<https://github.com/john1hsu/bible-graph/id/work-and-vocation#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s9> .
+<https://github.com/john1hsu/bible-graph/id/work-and-vocation#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s10> .
+<https://github.com/john1hsu/bible-graph/id/work-and-vocation#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s11> .
+<https://github.com/john1hsu/bible-graph/id/work-and-vocation#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s12> .
+<https://github.com/john1hsu/bible-graph/id/work-and-vocation#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s13> .
+<https://github.com/john1hsu/bible-graph/id/work-and-vocation#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s14> .
+<https://github.com/john1hsu/bible-graph/id/work-and-vocation#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s15> .
 <https://github.com/john1hsu/bible-graph/id/antiquities-of-the-jews#graph> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Entity> .
 <https://github.com/john1hsu/bible-graph/id/antiquities-of-the-jews#graph> <http://purl.org/dc/terms/subject> <https://github.com/john1hsu/bible-graph/id/antiquities-of-the-jews> .
 <https://github.com/john1hsu/bible-graph/id/antiquities-of-the-jews#graph> <http://purl.org/dc/terms/source> "https://github.com/john1hsu/bible-graph/blob/main/articles/manuscripts-translations-and-archaeology/antiquities-of-the-jews.md" .
@@ -10714,6 +10732,174 @@
   <https://github.com/john1hsu/bible-graph/id/suffering-and-lament> <https://github.com/john1hsu/bible-graph/ontology#supportedBy> <https://github.com/john1hsu/bible-graph/id/psalm-22> .
 }
 
+<https://github.com/john1hsu/bible-graph/id/work-and-vocation#graph> {
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s10> <http://purl.org/dc/terms/date> "2026-12-09"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s10> <http://purl.org/dc/terms/publisher> "eBible.org" .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s10> <http://purl.org/dc/terms/title> "2 Thessalonians 3 (World English Bible Classic)" .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s10> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s10> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s10> <https://schema.org/url> <https://ebible.org/eng-web/2TH03.htm> .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s11> <http://purl.org/dc/terms/date> "2026-12-09"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s11> <http://purl.org/dc/terms/publisher> "Baker Books, via Bible Study Tools" .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s11> <http://purl.org/dc/terms/title> "Call, Calling (Stephen Motyer), Baker's Evangelical Dictionary of Biblical Theology" .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s11> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s11> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "reference-work" .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s11> <https://schema.org/url> <https://www.biblestudytools.com/dictionaries/bakers-evangelical-dictionary/call-calling.html> .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s12> <http://purl.org/dc/terms/date> "2026-12-09"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s12> <http://purl.org/dc/terms/publisher> "Bible Portal" .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s12> <http://purl.org/dc/terms/title> "Calling, International Standard Bible Encyclopedia" .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s12> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s12> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "reference-work" .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s12> <https://schema.org/url> <https://bibleportal.com/encyclopedia/international-standard-bible-encyclopedia/calling> .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s13> <http://purl.org/dc/terms/date> "2026-12-09"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s13> <http://purl.org/dc/terms/publisher> "The Holy See" .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s13> <http://purl.org/dc/terms/title> "John Paul II, Laborem Exercens (On Human Work), 1981" .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s13> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s13> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "confessional" .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s13> <https://schema.org/url> <https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_14091981_laborem-exercens.html> .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s14> <http://purl.org/dc/terms/date> "2026-12-09"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s14> <http://purl.org/dc/terms/publisher> "Evangelical Lutheran Church in America" .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s14> <http://purl.org/dc/terms/title> "Marc Kolden, Luther on Vocation (Word & World 3.4, 1983; Journal of Lutheran Ethics)" .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s14> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s14> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "academic" .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s14> <https://schema.org/url> <https://learn.elca.org/jle/luther-on-vocation/> .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s15> <http://purl.org/dc/terms/date> "2026-12-09"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s15> <http://purl.org/dc/terms/publisher> "Concordia University Nebraska" .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s15> <http://purl.org/dc/terms/title> "Robert Kolb, Called to Milk Cows and Govern Kingdoms: Martin Luther's Teaching on the Christian's Vocations (Concordia Journal, 2013)" .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s15> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s15> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "academic" .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s15> <https://schema.org/url> <https://wp.cune.edu/twokingdoms2/files/2017/05/Called-to-Milk-Cows-and-Govern-Kingdoms-Martin-Luthers-Teaching-on-the-Christians-Vocations.pdf> .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s1> <http://purl.org/dc/terms/date> "2026-12-09"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s1> <http://purl.org/dc/terms/publisher> "eBible.org" .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s1> <http://purl.org/dc/terms/title> "Genesis 2 (World English Bible)" .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s1> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s1> <https://schema.org/url> <https://ebible.org/engwebp/GEN02.htm> .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s2> <http://purl.org/dc/terms/date> "2026-12-09"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s2> <http://purl.org/dc/terms/publisher> "eBible.org" .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s2> <http://purl.org/dc/terms/title> "Genesis 3 (World English Bible)" .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s2> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s2> <https://schema.org/url> <https://ebible.org/engwebp/GEN03.htm> .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s3> <http://purl.org/dc/terms/date> "2026-12-09"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s3> <http://purl.org/dc/terms/publisher> "eBible.org" .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s3> <http://purl.org/dc/terms/title> "Exodus 20 (World English Bible Classic)" .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s3> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s3> <https://schema.org/url> <https://ebible.org/eng-web/EXO20.htm> .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s4> <http://purl.org/dc/terms/date> "2026-12-09"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s4> <http://purl.org/dc/terms/publisher> "Christianity.com" .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s4> <http://purl.org/dc/terms/title> "Exodus 31:3 (World English Bible)" .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s4> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s4> <https://schema.org/url> <https://www.christianity.com/bible/web/exodus/31-3> .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s5> <http://purl.org/dc/terms/date> "2026-12-09"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s5> <http://purl.org/dc/terms/publisher> "eBible.org" .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s5> <http://purl.org/dc/terms/title> "Mark 6 (World English Bible)" .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s5> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s5> <https://schema.org/url> <https://ebible.org/engwebp/MRK06.htm> .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s6> <http://purl.org/dc/terms/date> "2026-12-09"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s6> <http://purl.org/dc/terms/publisher> "eBible.org" .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s6> <http://purl.org/dc/terms/title> "Acts 18 (World English Bible Classic)" .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s6> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s6> <https://schema.org/url> <https://ebible.org/eng-web/ACT18.htm> .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s7> <http://purl.org/dc/terms/date> "2026-12-09"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s7> <http://purl.org/dc/terms/publisher> "eBible.org" .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s7> <http://purl.org/dc/terms/title> "1 Corinthians 7 (King James Version)" .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s7> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s7> <https://schema.org/url> <https://ebible.org/kjv/1CO07.htm> .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s8> <http://purl.org/dc/terms/date> "2026-12-09"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s8> <http://purl.org/dc/terms/publisher> "eBible.org" .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s8> <http://purl.org/dc/terms/title> "Colossians 3 (King James Version)" .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s8> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s8> <https://schema.org/url> <https://ebible.org/eng-kjv2006/COL03.htm> .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s9> <http://purl.org/dc/terms/date> "2026-12-09"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s9> <http://purl.org/dc/terms/publisher> "eBible.org" .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s9> <http://purl.org/dc/terms/title> "1 Thessalonians 4 (World English Bible Classic)" .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s9> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+  <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s9> <https://schema.org/url> <https://ebible.org/eng-web/1TH04.htm> .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#StudyQuestion> .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation/check/1> <http://www.w3.org/2000/01/rdf-schema#label> "In Genesis 2:15, what task does God give the man, and does it come before or after the fall in Genesis 3? What changes in Genesis 3:17-19?" .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation/check/1> <https://github.com/john1hsu/bible-graph/ontology#questionFor> <https://github.com/john1hsu/bible-graph/id/work-and-vocation> .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation/check/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#StudyQuestion> .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation/check/2> <http://www.w3.org/2000/01/rdf-schema#label> "According to Exodus 20:8-11, why are Israelites to stop work on the seventh day, and whose example are they following?" .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation/check/2> <https://github.com/john1hsu/bible-graph/ontology#questionFor> <https://github.com/john1hsu/bible-graph/id/work-and-vocation> .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation/check/3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#StudyQuestion> .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation/check/3> <http://www.w3.org/2000/01/rdf-schema#label> "What does Mark 6:3 tell us about how Jesus spent most of his adult life, and what trade did Paul share with Aquila and Priscilla (Acts 18:3)?" .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation/check/3> <https://github.com/john1hsu/bible-graph/ontology#questionFor> <https://github.com/john1hsu/bible-graph/id/work-and-vocation> .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation/check/4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#StudyQuestion> .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation/check/4> <http://www.w3.org/2000/01/rdf-schema#label> "In 2 Thessalonians 3:6-13, who exactly is Paul correcting, and why did he and his companions work \"night and day\"?" .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation/check/4> <https://github.com/john1hsu/bible-graph/ontology#questionFor> <https://github.com/john1hsu/bible-graph/id/work-and-vocation> .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation/check/5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#StudyQuestion> .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation/check/5> <http://www.w3.org/2000/01/rdf-schema#label> "Read 1 Corinthians 7:17-24. Is Paul's \"calling\" here mainly a job, or God's call to faith that finds us wherever we are?" .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation/check/5> <https://github.com/john1hsu/bible-graph/ontology#questionFor> <https://github.com/john1hsu/bible-graph/id/work-and-vocation> .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation/check/6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#StudyQuestion> .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation/check/6> <http://www.w3.org/2000/01/rdf-schema#label> "Colossians 3:23 says to do whatever we do \"heartily, as to the Lord\". What would that look like in the most ordinary task I will do this week?" .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation/check/6> <https://github.com/john1hsu/bible-graph/ontology#questionFor> <https://github.com/john1hsu/bible-graph/id/work-and-vocation> .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation> <http://purl.org/dc/terms/created> "2026-12-09"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#LifeSituation> .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation> <http://www.w3.org/2000/01/rdf-schema#label> "Work and Vocation" .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation> <http://www.w3.org/2004/02/skos/core#altLabel> "Beruf" .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation> <http://www.w3.org/2004/02/skos/core#altLabel> "Christian vocation" .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation> <http://www.w3.org/2004/02/skos/core#altLabel> "calling and work" .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation> <http://www.w3.org/2004/02/skos/core#altLabel> "daily work" .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation> <http://www.w3.org/2004/02/skos/core#altLabel> "labor in the Bible" .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation> <http://www.w3.org/2004/02/skos/core#altLabel> "theology of work" .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation> <http://www.w3.org/2004/02/skos/core#altLabel> "vocation" .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation> <http://www.w3.org/2004/02/skos/core#altLabel> "work in the Bible" .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/bible-graph/id/loving-your-neighbor> .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation> <http://www.w3.org/2004/02/skos/core#definition> "What Scripture says to Christians about everyday work: given to humanity before the fall to tend God's garden, made toilsome by sin, bounded by the Sabbath, shared by Jesus the carpenter and Paul the tentmaker, and offered to the Lord \"heartily\", with the Christian idea of vocation as God's call lived out in ordinary stations of life." .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation> <http://www.w3.org/2004/02/skos/core#inScheme> <https://github.com/john1hsu/bible-graph/id/scheme/living-the-word> .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation> <http://www.w3.org/2004/02/skos/core#prefLabel> "Work and Vocation" .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/catholic-church> .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/creation> .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/genesis> .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/jesus> .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/lutheranism> .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/money-and-generosity> .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/paul> .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s10> .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s11> .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s12> .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s13> .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s14> .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s15> .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s1> .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s2> .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s3> .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s4> .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s5> .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s6> .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s7> .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s8> .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s9> .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation> <https://github.com/john1hsu/bible-graph/ontology#basis> "devotional" .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation> <https://github.com/john1hsu/bible-graph/ontology#domain> "living-the-word" .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation> <https://github.com/john1hsu/bible-graph/ontology#file> "articles/living-the-word/work-and-vocation.md" .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "1 Corinthians 7:17-24" .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "1 Thessalonians 4:11-12" .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "2 Thessalonians 3:6-13" .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Acts 18:1-3" .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Colossians 3:17" .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Colossians 3:22-24" .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Exodus 20:8-11" .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Exodus 31:3" .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Genesis 2:15" .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Genesis 2:2-3" .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Genesis 3:17-19" .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Mark 6:3" .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation> <https://github.com/john1hsu/bible-graph/ontology#level> "introductory" .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation> <https://github.com/john1hsu/bible-graph/ontology#supportedBy> <https://github.com/john1hsu/bible-graph/id/genesis> .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation> <https://github.com/john1hsu/bible-graph/ontology#supportedBy> <https://github.com/john1hsu/bible-graph/id/jesus> .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation> <https://github.com/john1hsu/bible-graph/ontology#supportedBy> <https://github.com/john1hsu/bible-graph/id/paul> .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation> <https://github.com/john1hsu/bible-graph/ontology#supportedBy> <https://github.com/john1hsu/bible-graph/id/sabbath> .
+}
+
 <https://github.com/john1hsu/bible-graph/id/antiquities-of-the-jews#graph> {
   <https://github.com/john1hsu/bible-graph/id/antiquities-of-the-jews/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#StudyQuestion> .
   <https://github.com/john1hsu/bible-graph/id/antiquities-of-the-jews/check/1> <http://www.w3.org/2000/01/rdf-schema#label> "Compare Mark 6:17-29 with Josephus's account of John the Baptist. What do they agree on, and what does each writer stress about why Herod Antipas killed John?" .
@@ -18965,6 +19151,7 @@
   <https://github.com/john1hsu/bible-graph/id/catholic-church> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/mosaic-covenant> .
   <https://github.com/john1hsu/bible-graph/id/catholic-church> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/pentecost> .
   <https://github.com/john1hsu/bible-graph/id/catholic-church> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/peter> .
+  <https://github.com/john1hsu/bible-graph/id/catholic-church> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/work-and-vocation> .
   <https://github.com/john1hsu/bible-graph/id/catholic-church> <https://github.com/john1hsu/bible-graph/ontology#holds> <https://github.com/john1hsu/bible-graph/id/choosing-a-bible-translation> .
   <https://github.com/john1hsu/bible-graph/id/catholic-church> <https://github.com/john1hsu/bible-graph/ontology#holds> <https://github.com/john1hsu/bible-graph/id/deuterocanonical-books> .
   <https://github.com/john1hsu/bible-graph/id/catholic-church> <https://github.com/john1hsu/bible-graph/ontology#holds> <https://github.com/john1hsu/bible-graph/id/lectio-divina> .
@@ -19024,6 +19211,7 @@
   <https://github.com/john1hsu/bible-graph/id/creation> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/bible-graph/id/the-bible> .
   <https://github.com/john1hsu/bible-graph/id/creation> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/bible-graph/id/the-story-of-the-bible> .
   <https://github.com/john1hsu/bible-graph/id/creation> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/prologue-of-john> .
+  <https://github.com/john1hsu/bible-graph/id/creation> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/work-and-vocation> .
   <https://github.com/john1hsu/bible-graph/id/creation> <https://github.com/john1hsu/bible-graph/ontology#featuredIn> <https://github.com/john1hsu/bible-graph/id/prologue-of-john> .
   <https://github.com/john1hsu/bible-graph/id/crucifixion-of-jesus/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
   <https://github.com/john1hsu/bible-graph/id/crucifixion-of-jesus/check/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
@@ -19279,10 +19467,12 @@
   <https://github.com/john1hsu/bible-graph/id/genesis> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/deuteronomy> .
   <https://github.com/john1hsu/bible-graph/id/genesis> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/prologue-of-john> .
   <https://github.com/john1hsu/bible-graph/id/genesis> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/ruths-vow-to-naomi> .
+  <https://github.com/john1hsu/bible-graph/id/genesis> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/work-and-vocation> .
   <https://github.com/john1hsu/bible-graph/id/genesis> <https://github.com/john1hsu/bible-graph/ontology#alludedToIn> <https://github.com/john1hsu/bible-graph/id/prologue-of-john> .
   <https://github.com/john1hsu/bible-graph/id/genesis> <https://github.com/john1hsu/bible-graph/ontology#hasPart> <https://github.com/john1hsu/bible-graph/id/binding-of-isaac> .
   <https://github.com/john1hsu/bible-graph/id/genesis> <https://github.com/john1hsu/bible-graph/ontology#hasPart> <https://github.com/john1hsu/bible-graph/id/table-of-nations> .
   <https://github.com/john1hsu/bible-graph/id/genesis> <https://github.com/john1hsu/bible-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/bible-graph/id/table-of-nations> .
+  <https://github.com/john1hsu/bible-graph/id/genesis> <https://github.com/john1hsu/bible-graph/ontology#supports> <https://github.com/john1hsu/bible-graph/id/work-and-vocation> .
   <https://github.com/john1hsu/bible-graph/id/geneva-bible> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/chapters-and-verses> .
   <https://github.com/john1hsu/bible-graph/id/genre-in-the-bible/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
   <https://github.com/john1hsu/bible-graph/id/genre-in-the-bible/check/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
@@ -19682,6 +19872,7 @@
   <https://github.com/john1hsu/bible-graph/id/jesus> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/psalm-22> .
   <https://github.com/john1hsu/bible-graph/id/jesus> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/suffering-servant> .
   <https://github.com/john1hsu/bible-graph/id/jesus> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/synagogue> .
+  <https://github.com/john1hsu/bible-graph/id/jesus> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/work-and-vocation> .
   <https://github.com/john1hsu/bible-graph/id/jesus> <https://github.com/john1hsu/bible-graph/ontology#featuredIn> <https://github.com/john1hsu/bible-graph/id/baptism-of-jesus> .
   <https://github.com/john1hsu/bible-graph/id/jesus> <https://github.com/john1hsu/bible-graph/ontology#featuredIn> <https://github.com/john1hsu/bible-graph/id/calling-of-the-first-disciples> .
   <https://github.com/john1hsu/bible-graph/id/jesus> <https://github.com/john1hsu/bible-graph/ontology#featuredIn> <https://github.com/john1hsu/bible-graph/id/crucifixion-of-jesus> .
@@ -19693,6 +19884,7 @@
   <https://github.com/john1hsu/bible-graph/id/jesus> <https://github.com/john1hsu/bible-graph/ontology#prefiguredBy> <https://github.com/john1hsu/bible-graph/id/moses> .
   <https://github.com/john1hsu/bible-graph/id/jesus> <https://github.com/john1hsu/bible-graph/ontology#prefiguredBy> <https://github.com/john1hsu/bible-graph/id/the-temple> .
   <https://github.com/john1hsu/bible-graph/id/jesus> <https://github.com/john1hsu/bible-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/bible-graph/id/apostles> .
+  <https://github.com/john1hsu/bible-graph/id/jesus> <https://github.com/john1hsu/bible-graph/ontology#supports> <https://github.com/john1hsu/bible-graph/id/work-and-vocation> .
   <https://github.com/john1hsu/bible-graph/id/jewish-war> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/antiquities-of-the-jews> .
   <https://github.com/john1hsu/bible-graph/id/jewish-war> <https://github.com/john1hsu/bible-graph/ontology#complements> <https://github.com/john1hsu/bible-graph/id/antiquities-of-the-jews> .
   <https://github.com/john1hsu/bible-graph/id/jezebel> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/1-kings> .
@@ -19876,6 +20068,7 @@
   <https://github.com/john1hsu/bible-graph/id/love> <http://www.w3.org/2004/02/skos/core#narrower> <https://github.com/john1hsu/bible-graph/id/loving-your-neighbor> .
   <https://github.com/john1hsu/bible-graph/id/love> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/bible-graph/id/loving-your-neighbor> .
   <https://github.com/john1hsu/bible-graph/id/love> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/bible-graph/id/money-and-generosity> .
+  <https://github.com/john1hsu/bible-graph/id/love> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/bible-graph/id/work-and-vocation> .
   <https://github.com/john1hsu/bible-graph/id/love> <https://github.com/john1hsu/bible-graph/ontology#complements> <https://github.com/john1hsu/bible-graph/id/faith> .
   <https://github.com/john1hsu/bible-graph/id/love> <https://github.com/john1hsu/bible-graph/ontology#taughtIn> <https://github.com/john1hsu/bible-graph/id/parable-of-the-good-samaritan> .
   <https://github.com/john1hsu/bible-graph/id/love> <https://github.com/john1hsu/bible-graph/ontology#taughtIn> <https://github.com/john1hsu/bible-graph/id/shema> .
@@ -19888,7 +20081,9 @@
   <https://github.com/john1hsu/bible-graph/id/loving-your-neighbor> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
   <https://github.com/john1hsu/bible-graph/id/loving-your-neighbor> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/bible-graph/id/love> .
   <https://github.com/john1hsu/bible-graph/id/loving-your-neighbor> <http://www.w3.org/2004/02/skos/core#narrower> <https://github.com/john1hsu/bible-graph/id/money-and-generosity> .
+  <https://github.com/john1hsu/bible-graph/id/loving-your-neighbor> <http://www.w3.org/2004/02/skos/core#narrower> <https://github.com/john1hsu/bible-graph/id/work-and-vocation> .
   <https://github.com/john1hsu/bible-graph/id/loving-your-neighbor> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/bible-graph/id/money-and-generosity> .
+  <https://github.com/john1hsu/bible-graph/id/loving-your-neighbor> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/bible-graph/id/work-and-vocation> .
   <https://github.com/john1hsu/bible-graph/id/loving-your-neighbor> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/book-of-ruth> .
   <https://github.com/john1hsu/bible-graph/id/loving-your-neighbor> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/deuteronomy> .
   <https://github.com/john1hsu/bible-graph/id/loving-your-neighbor> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/grief> .
@@ -19913,6 +20108,7 @@
   <https://github.com/john1hsu/bible-graph/id/lutheranism> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/faith> .
   <https://github.com/john1hsu/bible-graph/id/lutheranism> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/pentecost> .
   <https://github.com/john1hsu/bible-graph/id/lutheranism> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/peter> .
+  <https://github.com/john1hsu/bible-graph/id/lutheranism> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/work-and-vocation> .
   <https://github.com/john1hsu/bible-graph/id/lutheranism> <https://github.com/john1hsu/bible-graph/ontology#contrastsWith> <https://github.com/john1hsu/bible-graph/id/catholic-church> .
   <https://github.com/john1hsu/bible-graph/id/lutheranism> <https://github.com/john1hsu/bible-graph/ontology#contrastsWith> <https://github.com/john1hsu/bible-graph/id/eastern-orthodoxy> .
   <https://github.com/john1hsu/bible-graph/id/lutheranism> <https://github.com/john1hsu/bible-graph/ontology#holds> <https://github.com/john1hsu/bible-graph/id/scripture-interprets-scripture> .
@@ -19977,6 +20173,7 @@
   <https://github.com/john1hsu/bible-graph/id/money-and-generosity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
   <https://github.com/john1hsu/bible-graph/id/money-and-generosity> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/bible-graph/id/love> .
   <https://github.com/john1hsu/bible-graph/id/money-and-generosity> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/bible-graph/id/loving-your-neighbor> .
+  <https://github.com/john1hsu/bible-graph/id/money-and-generosity> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/work-and-vocation> .
   <https://github.com/john1hsu/bible-graph/id/money-and-generosity> <https://github.com/john1hsu/bible-graph/ontology#drawsOn> <https://github.com/john1hsu/bible-graph/id/sermon-on-the-mount> .
   <https://github.com/john1hsu/bible-graph/id/monotheism> <https://github.com/john1hsu/bible-graph/ontology#illustratedBy> <https://github.com/john1hsu/bible-graph/id/elijah> .
   <https://github.com/john1hsu/bible-graph/id/monotheism> <https://github.com/john1hsu/bible-graph/ontology#taughtIn> <https://github.com/john1hsu/bible-graph/id/1-kings> .
@@ -20247,8 +20444,10 @@
   <https://github.com/john1hsu/bible-graph/id/paul> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/paul-at-the-areopagus> .
   <https://github.com/john1hsu/bible-graph/id/paul> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/reformed-tradition> .
   <https://github.com/john1hsu/bible-graph/id/paul> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/synagogue> .
+  <https://github.com/john1hsu/bible-graph/id/paul> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/work-and-vocation> .
   <https://github.com/john1hsu/bible-graph/id/paul> <https://github.com/john1hsu/bible-graph/ontology#featuredIn> <https://github.com/john1hsu/bible-graph/id/acts-of-the-apostles> .
   <https://github.com/john1hsu/bible-graph/id/paul> <https://github.com/john1hsu/bible-graph/ontology#featuredIn> <https://github.com/john1hsu/bible-graph/id/paul-at-the-areopagus> .
+  <https://github.com/john1hsu/bible-graph/id/paul> <https://github.com/john1hsu/bible-graph/ontology#supports> <https://github.com/john1hsu/bible-graph/id/work-and-vocation> .
   <https://github.com/john1hsu/bible-graph/id/pentateuch> <http://www.w3.org/2004/02/skos/core#narrower> <https://github.com/john1hsu/bible-graph/id/deuteronomy> .
   <https://github.com/john1hsu/bible-graph/id/pentateuch> <http://www.w3.org/2004/02/skos/core#narrower> <https://github.com/john1hsu/bible-graph/id/genesis> .
   <https://github.com/john1hsu/bible-graph/id/pentateuch> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/bible-graph/id/binding-of-isaac> .
@@ -20523,6 +20722,7 @@
   <https://github.com/john1hsu/bible-graph/id/sabbath> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/nazareth-sermon> .
   <https://github.com/john1hsu/bible-graph/id/sabbath> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/synagogue> .
   <https://github.com/john1hsu/bible-graph/id/sabbath> <https://github.com/john1hsu/bible-graph/ontology#illustratedBy> <https://github.com/john1hsu/bible-graph/id/creation> .
+  <https://github.com/john1hsu/bible-graph/id/sabbath> <https://github.com/john1hsu/bible-graph/ontology#supports> <https://github.com/john1hsu/bible-graph/id/work-and-vocation> .
   <https://github.com/john1hsu/bible-graph/id/sadducees-question-about-the-resurrection/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
   <https://github.com/john1hsu/bible-graph/id/sadducees-question-about-the-resurrection/check/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
   <https://github.com/john1hsu/bible-graph/id/sadducees-question-about-the-resurrection/check/3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
@@ -21046,6 +21246,16 @@
   <https://github.com/john1hsu/bible-graph/id/wisdom-literature> <https://github.com/john1hsu/bible-graph/ontology#readWith> <https://github.com/john1hsu/bible-graph/id/genre-in-the-bible> .
   <https://github.com/john1hsu/bible-graph/id/wisdom> <https://github.com/john1hsu/bible-graph/ontology#taughtIn> <https://github.com/john1hsu/bible-graph/id/solomons-dream-at-gibeon> .
   <https://github.com/john1hsu/bible-graph/id/word-study-fallacies> <https://github.com/john1hsu/bible-graph/ontology#addressedBy> <https://github.com/john1hsu/bible-graph/id/choosing-a-bible-translation> .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation/check/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation/check/3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation/check/4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation/check/5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation/check/6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Concept> .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Entity> .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/bible-graph/id/love> .
+  <https://github.com/john1hsu/bible-graph/id/work-and-vocation> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/bible-graph/id/loving-your-neighbor> .
   <https://github.com/john1hsu/bible-graph/id/worship> <http://www.w3.org/2004/02/skos/core#narrower> <https://github.com/john1hsu/bible-graph/id/prayer> .
   <https://github.com/john1hsu/bible-graph/id/worship> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/bible-graph/id/grief> .
   <https://github.com/john1hsu/bible-graph/id/worship> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/bible-graph/id/lectio-divina> .

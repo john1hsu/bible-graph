@@ -684,6 +684,18 @@ Study questions:
 - Jesus prays the opening words of Psalm 22 from the cross (Matthew 27:46). How does knowing the whole psalm shape the way you hear his cry?
 - What do I find hardest to say honestly to God? What would it look like to pray a lament psalm in my own words this week?
 
+### [Work and Vocation](../articles/living-the-word/work-and-vocation.md) — LifeSituation
+
+Read: Genesis 2:2-3; Genesis 2:15; Genesis 3:17-19; Exodus 20:8-11; Exodus 31:3; Mark 6:3; Acts 18:1-3; 1 Corinthians 7:17-24; Colossians 3:17; Colossians 3:22-24; 1 Thessalonians 4:11-12; 2 Thessalonians 3:6-13
+
+Study questions:
+- In Genesis 2:15, what task does God give the man, and does it come before or after the fall in Genesis 3? What changes in Genesis 3:17-19?
+- According to Exodus 20:8-11, why are Israelites to stop work on the seventh day, and whose example are they following?
+- What does Mark 6:3 tell us about how Jesus spent most of his adult life, and what trade did Paul share with Aquila and Priscilla (Acts 18:3)?
+- In 2 Thessalonians 3:6-13, who exactly is Paul correcting, and why did he and his companions work "night and day"?
+- Read 1 Corinthians 7:17-24. Is Paul's "calling" here mainly a job, or God's call to faith that finds us wherever we are?
+- Colossians 3:23 says to do whatever we do "heartily, as to the Lord". What would that look like in the most ordinary task I will do this week?
+
 ## manuscripts-translations-and-archaeology
 
 ### [Antiquities of the Jews](../articles/manuscripts-translations-and-archaeology/antiquities-of-the-jews.md) — Work

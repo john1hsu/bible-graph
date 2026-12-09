@@ -13475,6 +13475,135 @@
    ]
   },
   {
+   "@id": "bg:work-and-vocation",
+   "@type": "bgo:LifeSituation",
+   "bgo:basis": "devotional",
+   "bgo:domain": "living-the-word",
+   "bgo:file": "articles/living-the-word/work-and-vocation.md",
+   "bgo:keyReference": [
+    "1 Corinthians 7:17-24",
+    "1 Thessalonians 4:11-12",
+    "2 Thessalonians 3:6-13",
+    "Acts 18:1-3",
+    "Colossians 3:17",
+    "Colossians 3:22-24",
+    "Exodus 20:8-11",
+    "Exodus 31:3",
+    "Genesis 2:15",
+    "Genesis 2:2-3",
+    "Genesis 3:17-19",
+    "Mark 6:3"
+   ],
+   "bgo:level": "introductory",
+   "bgo:supportedBy": [
+    {
+     "@id": "bg:genesis"
+    },
+    {
+     "@id": "bg:jesus"
+    },
+    {
+     "@id": "bg:paul"
+    },
+    {
+     "@id": "bg:sabbath"
+    }
+   ],
+   "dcterms:created": {
+    "@type": "xsd:date",
+    "@value": "2026-12-09"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s10"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s11"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s12"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s13"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s14"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s15"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s4"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s5"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s6"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s7"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s8"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s9"
+    }
+   ],
+   "rdfs:label": "Work and Vocation",
+   "skos:altLabel": [
+    "Beruf",
+    "Christian vocation",
+    "calling and work",
+    "daily work",
+    "labor in the Bible",
+    "theology of work",
+    "vocation",
+    "work in the Bible"
+   ],
+   "skos:broader": {
+    "@id": "bg:loving-your-neighbor"
+   },
+   "skos:definition": "What Scripture says to Christians about everyday work: given to humanity before the fall to tend God's garden, made toilsome by sin, bounded by the Sabbath, shared by Jesus the carpenter and Paul the tentmaker, and offered to the Lord \"heartily\", with the Christian idea of vocation as God's call lived out in ordinary stations of life.",
+   "skos:inScheme": {
+    "@id": "https://github.com/john1hsu/bible-graph/id/scheme/living-the-word"
+   },
+   "skos:prefLabel": "Work and Vocation",
+   "skos:related": [
+    {
+     "@id": "bg:catholic-church"
+    },
+    {
+     "@id": "bg:creation"
+    },
+    {
+     "@id": "bg:genesis"
+    },
+    {
+     "@id": "bg:jesus"
+    },
+    {
+     "@id": "bg:lutheranism"
+    },
+    {
+     "@id": "bg:money-and-generosity"
+    },
+    {
+     "@id": "bg:paul"
+    }
+   ]
+  },
+  {
    "@id": "https://github.com/john1hsu/bible-graph/id/1-kings/check/1",
    "@type": "bgo:StudyQuestion",
    "bgo:questionFor": {
@@ -38935,6 +39064,216 @@
    }
   },
   {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s1",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-09"
+   },
+   "dcterms:publisher": "eBible.org",
+   "dcterms:title": "Genesis 2 (World English Bible)",
+   "schema:url": {
+    "@id": "https://ebible.org/engwebp/GEN02.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s10",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-09"
+   },
+   "dcterms:publisher": "eBible.org",
+   "dcterms:title": "2 Thessalonians 3 (World English Bible Classic)",
+   "schema:url": {
+    "@id": "https://ebible.org/eng-web/2TH03.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s11",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "reference-work",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-09"
+   },
+   "dcterms:publisher": "Baker Books, via Bible Study Tools",
+   "dcterms:title": "Call, Calling (Stephen Motyer), Baker's Evangelical Dictionary of Biblical Theology",
+   "schema:url": {
+    "@id": "https://www.biblestudytools.com/dictionaries/bakers-evangelical-dictionary/call-calling.html"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s12",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "reference-work",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-09"
+   },
+   "dcterms:publisher": "Bible Portal",
+   "dcterms:title": "Calling, International Standard Bible Encyclopedia",
+   "schema:url": {
+    "@id": "https://bibleportal.com/encyclopedia/international-standard-bible-encyclopedia/calling"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s13",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "confessional",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-09"
+   },
+   "dcterms:publisher": "The Holy See",
+   "dcterms:title": "John Paul II, Laborem Exercens (On Human Work), 1981",
+   "schema:url": {
+    "@id": "https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_14091981_laborem-exercens.html"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s14",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "academic",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-09"
+   },
+   "dcterms:publisher": "Evangelical Lutheran Church in America",
+   "dcterms:title": "Marc Kolden, Luther on Vocation (Word & World 3.4, 1983; Journal of Lutheran Ethics)",
+   "schema:url": {
+    "@id": "https://learn.elca.org/jle/luther-on-vocation/"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s15",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "academic",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-09"
+   },
+   "dcterms:publisher": "Concordia University Nebraska",
+   "dcterms:title": "Robert Kolb, Called to Milk Cows and Govern Kingdoms: Martin Luther's Teaching on the Christian's Vocations (Concordia Journal, 2013)",
+   "schema:url": {
+    "@id": "https://wp.cune.edu/twokingdoms2/files/2017/05/Called-to-Milk-Cows-and-Govern-Kingdoms-Martin-Luthers-Teaching-on-the-Christians-Vocations.pdf"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s2",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-09"
+   },
+   "dcterms:publisher": "eBible.org",
+   "dcterms:title": "Genesis 3 (World English Bible)",
+   "schema:url": {
+    "@id": "https://ebible.org/engwebp/GEN03.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s3",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-09"
+   },
+   "dcterms:publisher": "eBible.org",
+   "dcterms:title": "Exodus 20 (World English Bible Classic)",
+   "schema:url": {
+    "@id": "https://ebible.org/eng-web/EXO20.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s4",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-09"
+   },
+   "dcterms:publisher": "Christianity.com",
+   "dcterms:title": "Exodus 31:3 (World English Bible)",
+   "schema:url": {
+    "@id": "https://www.christianity.com/bible/web/exodus/31-3"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s5",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-09"
+   },
+   "dcterms:publisher": "eBible.org",
+   "dcterms:title": "Mark 6 (World English Bible)",
+   "schema:url": {
+    "@id": "https://ebible.org/engwebp/MRK06.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s6",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-09"
+   },
+   "dcterms:publisher": "eBible.org",
+   "dcterms:title": "Acts 18 (World English Bible Classic)",
+   "schema:url": {
+    "@id": "https://ebible.org/eng-web/ACT18.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s7",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-09"
+   },
+   "dcterms:publisher": "eBible.org",
+   "dcterms:title": "1 Corinthians 7 (King James Version)",
+   "schema:url": {
+    "@id": "https://ebible.org/kjv/1CO07.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s8",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-09"
+   },
+   "dcterms:publisher": "eBible.org",
+   "dcterms:title": "Colossians 3 (King James Version)",
+   "schema:url": {
+    "@id": "https://ebible.org/eng-kjv2006/COL03.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/work-and-vocation/s9",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-09"
+   },
+   "dcterms:publisher": "eBible.org",
+   "dcterms:title": "1 Thessalonians 4 (World English Bible Classic)",
+   "schema:url": {
+    "@id": "https://ebible.org/eng-web/1TH04.htm"
+   }
+  },
+  {
    "@id": "https://github.com/john1hsu/bible-graph/id/suffering-and-lament/check/1",
    "@type": "bgo:StudyQuestion",
    "bgo:questionFor": {
@@ -39237,6 +39576,54 @@
     "@id": "bg:the-temple"
    },
    "rdfs:label": "Paul tells the Corinthian church, \"ye are the temple of God\" (1 Corinthians 3:16, KJV). How might seeing your congregation, and not only a building, as God's dwelling change the way you treat one another?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/work-and-vocation/check/1",
+   "@type": "bgo:StudyQuestion",
+   "bgo:questionFor": {
+    "@id": "bg:work-and-vocation"
+   },
+   "rdfs:label": "In Genesis 2:15, what task does God give the man, and does it come before or after the fall in Genesis 3? What changes in Genesis 3:17-19?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/work-and-vocation/check/2",
+   "@type": "bgo:StudyQuestion",
+   "bgo:questionFor": {
+    "@id": "bg:work-and-vocation"
+   },
+   "rdfs:label": "According to Exodus 20:8-11, why are Israelites to stop work on the seventh day, and whose example are they following?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/work-and-vocation/check/3",
+   "@type": "bgo:StudyQuestion",
+   "bgo:questionFor": {
+    "@id": "bg:work-and-vocation"
+   },
+   "rdfs:label": "What does Mark 6:3 tell us about how Jesus spent most of his adult life, and what trade did Paul share with Aquila and Priscilla (Acts 18:3)?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/work-and-vocation/check/4",
+   "@type": "bgo:StudyQuestion",
+   "bgo:questionFor": {
+    "@id": "bg:work-and-vocation"
+   },
+   "rdfs:label": "In 2 Thessalonians 3:6-13, who exactly is Paul correcting, and why did he and his companions work \"night and day\"?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/work-and-vocation/check/5",
+   "@type": "bgo:StudyQuestion",
+   "bgo:questionFor": {
+    "@id": "bg:work-and-vocation"
+   },
+   "rdfs:label": "Read 1 Corinthians 7:17-24. Is Paul's \"calling\" here mainly a job, or God's call to faith that finds us wherever we are?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/work-and-vocation/check/6",
+   "@type": "bgo:StudyQuestion",
+   "bgo:questionFor": {
+    "@id": "bg:work-and-vocation"
+   },
+   "rdfs:label": "Colossians 3:23 says to do whatever we do \"heartily, as to the Lord\". What would that look like in the most ordinary task I will do this week?"
   }
  ]
 }

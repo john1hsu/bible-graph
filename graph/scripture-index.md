@@ -14,10 +14,13 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 - **Genesis 1:27** — [Ancient Near East](../articles/background-and-culture/ancient-near-east.md) (Place)
 - **Genesis 1:27** — [The Story of the Bible](../articles/bible-basics/the-story-of-the-bible.md) (Concept)
 - **Genesis 1:31** — [The Story of the Bible](../articles/bible-basics/the-story-of-the-bible.md) (Concept)
+- **Genesis 2:2-3** — [Work and Vocation](../articles/living-the-word/work-and-vocation.md) (LifeSituation)
 - **Genesis 2:4-7** — [Genesis](../articles/old-testament-books/genesis.md) (Book)
 - **Genesis 2:4-24** — [Creation](../articles/events-and-timeline/creation.md) (Event)
+- **Genesis 2:15** — [Work and Vocation](../articles/living-the-word/work-and-vocation.md) (LifeSituation)
 - **Genesis 3** — [The Story of the Bible](../articles/bible-basics/the-story-of-the-bible.md) (Concept)
 - **Genesis 3:15** — [Genesis](../articles/old-testament-books/genesis.md) (Book)
+- **Genesis 3:17-19** — [Work and Vocation](../articles/living-the-word/work-and-vocation.md) (LifeSituation)
 - **Genesis 4:26** — [Prayer](../articles/themes-and-theology/prayer.md) (Theme)
 - **Genesis 6:8** — [Grace](../articles/themes-and-theology/grace.md) (Theme)
 - **Genesis 9:1, 9:18-27** — [The Table of Nations](../articles/key-passages/table-of-nations.md) (Passage)
@@ -93,10 +96,12 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 - **Exodus 19:3-8** — [Mosaic Covenant](../articles/themes-and-theology/mosaic-covenant.md) (Covenant)
 - **Exodus 20:1-21** — [The Giving of the Law at Sinai](../articles/events-and-timeline/giving-of-the-law-at-sinai.md) (Event)
 - **Exodus 20:2** — [The Exodus](../articles/events-and-timeline/the-exodus.md) (Event)
+- **Exodus 20:8-11** — [Work and Vocation](../articles/living-the-word/work-and-vocation.md) (LifeSituation)
 - **Exodus 20:13-14** — [Sermon on the Mount](../articles/life-and-teachings-of-jesus/sermon-on-the-mount.md) (Passage)
 - **Exodus 24:1-18** — [The Giving of the Law at Sinai](../articles/events-and-timeline/giving-of-the-law-at-sinai.md) (Event)
 - **Exodus 24:3-8** — [Mosaic Covenant](../articles/themes-and-theology/mosaic-covenant.md) (Covenant)
 - **Exodus 25:8-9** — [The Temple](../articles/places-and-geography/the-temple.md) (Place)
+- **Exodus 31:3** — [Work and Vocation](../articles/living-the-word/work-and-vocation.md) (LifeSituation)
 - **Exodus 31:12-18** — [Mosaic Covenant](../articles/themes-and-theology/mosaic-covenant.md) (Covenant)
 - **Exodus 32:1-20** — [The Giving of the Law at Sinai](../articles/events-and-timeline/giving-of-the-law-at-sinai.md) (Event)
 - **Exodus 32:1-32** — [Moses](../articles/old-testament-people/moses.md) (Person)
@@ -671,6 +676,7 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 - **Mark 6:1-6** — [The Nazareth Sermon](../articles/life-and-teachings-of-jesus/nazareth-sermon.md) (Passage)
 - **Mark 6:3** — [Antiquities of the Jews](../articles/manuscripts-translations-and-archaeology/antiquities-of-the-jews.md) (Work)
 - **Mark 6:3** — [Jesus](../articles/life-and-teachings-of-jesus/jesus.md) (Person)
+- **Mark 6:3** — [Work and Vocation](../articles/living-the-word/work-and-vocation.md) (LifeSituation)
 - **Mark 6:14-29** — [John the Baptist](../articles/new-testament-people/john-the-baptist.md) (Person)
 - **Mark 6:17-29** — [Antiquities of the Jews](../articles/manuscripts-translations-and-archaeology/antiquities-of-the-jews.md) (Work)
 - **Mark 7:1-13** — [Pharisees](../articles/background-and-culture/pharisees.md) (Group)
@@ -938,6 +944,7 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 - **Acts 17:26-27** — [The Table of Nations](../articles/key-passages/table-of-nations.md) (Passage)
 - **Acts 17:28** — [Paul at the Areopagus](../articles/key-passages/paul-at-the-areopagus.md) (Passage)
 - **Acts 17:30-31** — [Paul at the Areopagus](../articles/key-passages/paul-at-the-areopagus.md) (Passage)
+- **Acts 18:1-3** — [Work and Vocation](../articles/living-the-word/work-and-vocation.md) (LifeSituation)
 - **Acts 18:3** — [Paul](../articles/new-testament-people/paul.md) (Person)
 - **Acts 19:1-7** — [John the Baptist](../articles/new-testament-people/john-the-baptist.md) (Person)
 - **Acts 19:1-7** — [Pentecost](../articles/events-and-timeline/pentecost.md) (Event)
@@ -996,6 +1003,7 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 - **1 Corinthians 1:23-24** — [Crucifixion of Jesus](../articles/life-and-teachings-of-jesus/crucifixion-of-jesus.md) (Event)
 - **1 Corinthians 3:16-17** — [The Temple](../articles/places-and-geography/the-temple.md) (Place)
 - **1 Corinthians 5:7** — [The Exodus](../articles/events-and-timeline/the-exodus.md) (Event)
+- **1 Corinthians 7:17-24** — [Work and Vocation](../articles/living-the-word/work-and-vocation.md) (LifeSituation)
 - **1 Corinthians 8:4-6** — [The Shema](../articles/key-passages/shema.md) (Passage)
 - **1 Corinthians 9:6** — [Barnabas](../articles/new-testament-people/barnabas.md) (Person)
 - **1 Corinthians 10:1-11** — [Catholic Church](../articles/interpretation/catholic-church.md) (Tradition)
@@ -1067,6 +1075,8 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 - **Colossians 3:12-13** — [Forgiveness in the Bible](../articles/living-the-word/forgiveness-in-the-bible.md) (LifeSituation)
 - **Colossians 3:16** — [Praying the Psalms](../articles/study-practices/praying-the-psalms.md) (Practice)
 - **Colossians 3:16** — [Scripture Memorization](../articles/study-practices/scripture-memorization.md) (Practice)
+- **Colossians 3:17** — [Work and Vocation](../articles/living-the-word/work-and-vocation.md) (LifeSituation)
+- **Colossians 3:22-24** — [Work and Vocation](../articles/living-the-word/work-and-vocation.md) (LifeSituation)
 - **Colossians 4:10** — [Barnabas](../articles/new-testament-people/barnabas.md) (Person)
 - **Colossians 4:10** — [Gospel of Mark](../articles/new-testament-books/gospel-of-mark.md) (Book)
 - **Colossians 4:14** — [Acts of the Apostles](../articles/new-testament-books/acts-of-the-apostles.md) (Book)
@@ -1075,6 +1085,7 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 
 ## 1 Thessalonians
 
+- **1 Thessalonians 4:11-12** — [Work and Vocation](../articles/living-the-word/work-and-vocation.md) (LifeSituation)
 - **1 Thessalonians 4:13-18** — [Grief](../articles/living-the-word/grief.md) (LifeSituation)
 - **1 Thessalonians 5:16-18** — [Prayer](../articles/themes-and-theology/prayer.md) (Theme)
 
@@ -1082,6 +1093,7 @@ Every key Scripture reference in the graph, in canonical book order (Old Testame
 
 - **2 Thessalonians 2:15** — [Catholic Church](../articles/interpretation/catholic-church.md) (Tradition)
 - **2 Thessalonians 2:15** — [Eastern Orthodoxy](../articles/interpretation/eastern-orthodoxy.md) (Tradition)
+- **2 Thessalonians 3:6-13** — [Work and Vocation](../articles/living-the-word/work-and-vocation.md) (LifeSituation)
 
 ## 1 Timothy
 
