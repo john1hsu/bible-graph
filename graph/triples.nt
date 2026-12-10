@@ -6029,6 +6029,93 @@
 <https://github.com/john1hsu/bible-graph/id/ruths-vow-to-naomi> <https://github.com/john1hsu/bible-graph/ontology#speaksTo> <https://github.com/john1hsu/bible-graph/id/suffering-and-lament> .
 <https://github.com/john1hsu/bible-graph/id/ruths-vow-to-naomi> <https://github.com/john1hsu/bible-graph/ontology#teaches> <https://github.com/john1hsu/bible-graph/id/faith> .
 <https://github.com/john1hsu/bible-graph/id/ruths-vow-to-naomi> <https://github.com/john1hsu/bible-graph/ontology#teaches> <https://github.com/john1hsu/bible-graph/id/hesed> .
+<https://github.com/john1hsu/bible-graph/id/sabbath/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#StudyQuestion> .
+<https://github.com/john1hsu/bible-graph/id/sabbath/check/1> <http://www.w3.org/2000/01/rdf-schema#label> "According to Genesis 2:2-3, what does God do on the seventh day, and what does he do to the day itself?" .
+<https://github.com/john1hsu/bible-graph/id/sabbath/check/1> <https://github.com/john1hsu/bible-graph/ontology#questionFor> <https://github.com/john1hsu/bible-graph/id/sabbath> .
+<https://github.com/john1hsu/bible-graph/id/sabbath/check/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#StudyQuestion> .
+<https://github.com/john1hsu/bible-graph/id/sabbath/check/2> <http://www.w3.org/2000/01/rdf-schema#label> "Compare Exodus 20:8-11 with Deuteronomy 5:12-15. What reason does each give for keeping the Sabbath, and who is included in the rest?" .
+<https://github.com/john1hsu/bible-graph/id/sabbath/check/2> <https://github.com/john1hsu/bible-graph/ontology#questionFor> <https://github.com/john1hsu/bible-graph/id/sabbath> .
+<https://github.com/john1hsu/bible-graph/id/sabbath/check/3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#StudyQuestion> .
+<https://github.com/john1hsu/bible-graph/id/sabbath/check/3> <http://www.w3.org/2000/01/rdf-schema#label> "In Mark 2:23-28, what do the Pharisees object to, and what two things does Jesus then say about the Sabbath?" .
+<https://github.com/john1hsu/bible-graph/id/sabbath/check/3> <https://github.com/john1hsu/bible-graph/ontology#questionFor> <https://github.com/john1hsu/bible-graph/id/sabbath> .
+<https://github.com/john1hsu/bible-graph/id/sabbath/check/4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#StudyQuestion> .
+<https://github.com/john1hsu/bible-graph/id/sabbath/check/4> <http://www.w3.org/2000/01/rdf-schema#label> "In Luke 13:10-17, how does Jesus answer the synagogue ruler, and what does his answer show about what the day is for?" .
+<https://github.com/john1hsu/bible-graph/id/sabbath/check/4> <https://github.com/john1hsu/bible-graph/ontology#questionFor> <https://github.com/john1hsu/bible-graph/id/sabbath> .
+<https://github.com/john1hsu/bible-graph/id/sabbath/check/5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#StudyQuestion> .
+<https://github.com/john1hsu/bible-graph/id/sabbath/check/5> <http://www.w3.org/2000/01/rdf-schema#label> "What does Hebrews 4:8-11 mean when it says a Sabbath rest \"remains\" for the people of God?" .
+<https://github.com/john1hsu/bible-graph/id/sabbath/check/5> <https://github.com/john1hsu/bible-graph/ontology#questionFor> <https://github.com/john1hsu/bible-graph/id/sabbath> .
+<https://github.com/john1hsu/bible-graph/id/sabbath/check/6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#StudyQuestion> .
+<https://github.com/john1hsu/bible-graph/id/sabbath/check/6> <http://www.w3.org/2000/01/rdf-schema#label> "Whatever my church's practice, what would it look like this week to treat a day of rest as \"a delight\" (Isaiah 58:13) rather than a burden or simply a day off?" .
+<https://github.com/john1hsu/bible-graph/id/sabbath/check/6> <https://github.com/john1hsu/bible-graph/ontology#questionFor> <https://github.com/john1hsu/bible-graph/id/sabbath> .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <http://purl.org/dc/terms/created> "2026-12-10"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Theme> .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <http://www.w3.org/2000/01/rdf-schema#label> "Sabbath" .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <http://www.w3.org/2004/02/skos/core#altLabel> "Sabbath day" .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <http://www.w3.org/2004/02/skos/core#altLabel> "Sabbath rest" .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <http://www.w3.org/2004/02/skos/core#altLabel> "Shabbat" .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <http://www.w3.org/2004/02/skos/core#altLabel> "Shabbos" .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <http://www.w3.org/2004/02/skos/core#altLabel> "day of rest" .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <http://www.w3.org/2004/02/skos/core#altLabel> "shabbath" .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <http://www.w3.org/2004/02/skos/core#altLabel> "the fourth commandment" .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <http://www.w3.org/2004/02/skos/core#altLabel> "the seventh day" .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/bible-graph/id/worship> .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <http://www.w3.org/2004/02/skos/core#definition> "The seventh day of rest that God blesses at creation, commands Israel to keep holy as a sign of his covenant, and Jesus calls \"made for man\"; traced through Scripture it runs from God's own rest to the \"Sabbath rest\" that remains for God's people, and Christian traditions differ on how it applies to Sunday." .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <http://www.w3.org/2004/02/skos/core#inScheme> <https://github.com/john1hsu/bible-graph/id/scheme/themes-and-theology> .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <http://www.w3.org/2004/02/skos/core#prefLabel> "Sabbath" .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/catholic-church> .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/creation> .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/deuteronomy> .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/eastern-orthodoxy> .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/genesis> .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/jesus> .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/lutheranism> .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/mosaic-covenant> .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/nazareth-sermon> .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/pharisees> .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/rabbinic-judaism> .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/second-temple-judaism> .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/synagogue> .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/ten-commandments> .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/bible-graph/id/work-and-vocation> .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/sabbath/s10> .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/sabbath/s11> .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/sabbath/s12> .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/sabbath/s13> .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/sabbath/s14> .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/sabbath/s15> .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/sabbath/s16> .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/sabbath/s17> .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/sabbath/s18> .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/sabbath/s19> .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/sabbath/s1> .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/sabbath/s20> .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/sabbath/s21> .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/sabbath/s2> .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/sabbath/s3> .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/sabbath/s4> .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/sabbath/s5> .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/sabbath/s6> .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/sabbath/s7> .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/sabbath/s8> .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/bible-graph/id/source/sabbath/s9> .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <https://github.com/john1hsu/bible-graph/ontology#basis> "varies-by-tradition" .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <https://github.com/john1hsu/bible-graph/ontology#domain> "themes-and-theology" .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <https://github.com/john1hsu/bible-graph/ontology#file> "articles/themes-and-theology/sabbath.md" .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <https://github.com/john1hsu/bible-graph/ontology#heldBy> <https://github.com/john1hsu/bible-graph/id/reformed-tradition> .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <https://github.com/john1hsu/bible-graph/ontology#heldBy> <https://github.com/john1hsu/bible-graph/id/seventh-day-adventism> .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Acts 20:7" .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Colossians 2:16-17" .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Deuteronomy 5:12-15" .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Exodus 20:8-11" .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Exodus 31:13-17" .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Genesis 2:1-3" .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Hebrews 4:8-11" .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Isaiah 58:13-14" .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Luke 13:10-17" .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Mark 2:23-28" .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <https://github.com/john1hsu/bible-graph/ontology#keyReference> "Revelation 1:10" .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <https://github.com/john1hsu/bible-graph/ontology#level> "introductory" .
+<https://github.com/john1hsu/bible-graph/id/sabbath> <https://github.com/john1hsu/bible-graph/ontology#speaksTo> <https://github.com/john1hsu/bible-graph/id/work-and-vocation> .
 <https://github.com/john1hsu/bible-graph/id/sadducees-question-about-the-resurrection/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#StudyQuestion> .
 <https://github.com/john1hsu/bible-graph/id/sadducees-question-about-the-resurrection/check/1> <http://www.w3.org/2000/01/rdf-schema#label> "Which law of Moses do the Sadducees build their question on (compare Mark 12:19 with Deuteronomy 25:5-6), and what was that law meant to protect?" .
 <https://github.com/john1hsu/bible-graph/id/sadducees-question-about-the-resurrection/check/1> <https://github.com/john1hsu/bible-graph/ontology#questionFor> <https://github.com/john1hsu/bible-graph/id/sadducees-question-about-the-resurrection> .
@@ -14186,6 +14273,132 @@
 <https://github.com/john1hsu/bible-graph/id/source/ruths-vow-to-naomi/s9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
 <https://github.com/john1hsu/bible-graph/id/source/ruths-vow-to-naomi/s9> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "academic" .
 <https://github.com/john1hsu/bible-graph/id/source/ruths-vow-to-naomi/s9> <https://schema.org/url> <https://concordiatheology.org/?p=326> .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s10> <http://purl.org/dc/terms/date> "2026-12-10"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s10> <http://purl.org/dc/terms/publisher> "eBible.org" .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s10> <http://purl.org/dc/terms/title> "Hebrews 4 (World English Bible Classic)" .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s10> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s10> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s10> <https://schema.org/url> <https://www.ebible.org/eng-web/HEB04.htm> .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s11> <http://purl.org/dc/terms/date> "2026-12-10"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s11> <http://purl.org/dc/terms/publisher> "Bible Gateway" .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s11> <http://purl.org/dc/terms/title> "Revelation 1:10 (World English Bible and other versions)" .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s11> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s11> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s11> <https://schema.org/url> <https://www.biblegateway.com/verse/en/Revelation%201:10> .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s12> <http://purl.org/dc/terms/date> "2026-12-10"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s12> <http://purl.org/dc/terms/publisher> "Bible Study Tools" .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s12> <http://purl.org/dc/terms/title> "Sabbath, International Standard Bible Encyclopedia (1915)" .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s12> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s12> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "reference-work" .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s12> <https://schema.org/url> <https://www.biblestudytools.com/encyclopedias/isbe/sabbath.html> .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s13> <http://purl.org/dc/terms/date> "2026-12-10"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s13> <http://purl.org/dc/terms/publisher> "JewishEncyclopedia.com" .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s13> <http://purl.org/dc/terms/title> "Sabbath, Jewish Encyclopedia (1906)" .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s13> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s13> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "reference-work" .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s13> <https://schema.org/url> <https://www.jewishencyclopedia.com/articles/12962-sabbath.html> .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s14> <http://purl.org/dc/terms/date> "2026-12-10"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s14> <http://purl.org/dc/terms/publisher> "Bible Gateway" .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s14> <http://purl.org/dc/terms/title> "Sabbath, Encyclopedia of the Bible" .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s14> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s14> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "reference-work" .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s14> <https://schema.org/url> <https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Sabbath> .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s15> <http://purl.org/dc/terms/date> "2026-12-10"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s15> <http://purl.org/dc/terms/publisher> "The Holy See" .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s15> <http://purl.org/dc/terms/title> "Catechism of the Catholic Church, §§2168-2173: The Sabbath Day" .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s15> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s15> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "confessional" .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s15> <https://schema.org/url> <https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_one/article_3/i_the_sabbath_day.index.html> .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s16> <http://purl.org/dc/terms/date> "2026-12-10"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s16> <http://purl.org/dc/terms/publisher> "The Holy See" .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s16> <http://purl.org/dc/terms/title> "Catechism of the Catholic Church, §§2174-2188: The Lord's Day" .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s16> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s16> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "confessional" .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s16> <https://schema.org/url> <https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_one/article_3/ii_the_lords_day.index.html> .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s17> <http://purl.org/dc/terms/date> "2026-12-10"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s17> <http://purl.org/dc/terms/publisher> "Bible Presbyterian Church" .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s17> <http://purl.org/dc/terms/title> "Westminster Confession of Faith, chapter 21: Of Religious Worship and the Sabbath Day" .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s17> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s17> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "confessional" .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s17> <https://schema.org/url> <https://bpc.org/wcf-ch-21> .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s18> <http://purl.org/dc/terms/date> "2026-12-10"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s18> <http://purl.org/dc/terms/publisher> "The Book of Concord" .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s18> <http://purl.org/dc/terms/title> "Martin Luther, Large Catechism, Part I: The Third Commandment" .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s18> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s18> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "confessional" .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s18> <https://schema.org/url> <https://thebookofconcord.org/large-catechism/part-i/commandment-iii/> .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s19> <http://purl.org/dc/terms/date> "2026-12-10"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s19> <http://purl.org/dc/terms/publisher> "Seventh-day Adventist Church" .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s19> <http://purl.org/dc/terms/title> "Fundamental Beliefs of Seventh-day Adventists, no. 20: The Sabbath" .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s19> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s19> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "confessional" .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s19> <https://schema.org/url> <https://adventist.org/beliefs/> .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s1> <http://purl.org/dc/terms/date> "2026-12-10"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s1> <http://purl.org/dc/terms/publisher> "CourseBible" .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s1> <http://purl.org/dc/terms/title> "Genesis 2 (World English Bible)" .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s1> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s1> <https://schema.org/url> <https://coursebible.com/world-english-bible-web/genesis-2> .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s20> <http://purl.org/dc/terms/date> "2026-12-10"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s20> <http://purl.org/dc/terms/publisher> "Orthodox Church in America" .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s20> <http://purl.org/dc/terms/title> "Questions and Answers: Sabbath" .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s20> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s20> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "institutional" .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s20> <https://schema.org/url> <https://www.oca.org/questions/teaching/sabbath> .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s21> <http://purl.org/dc/terms/date> "2026-12-10"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s21> <http://purl.org/dc/terms/publisher> "New Advent" .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s21> <http://purl.org/dc/terms/title> "Ignatius of Antioch, Letter to the Magnesians, ch. 9 (Ante-Nicene Fathers, vol. 1)" .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s21> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s21> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "primary" .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s21> <https://schema.org/url> <https://www.newadvent.org/fathers/0105.htm> .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s2> <http://purl.org/dc/terms/date> "2026-12-10"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s2> <http://purl.org/dc/terms/publisher> "Christianity.com" .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s2> <http://purl.org/dc/terms/title> "Exodus 20:8-11 (World English Bible)" .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s2> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s2> <https://schema.org/url> <https://www.christianity.com/bible/web/exodus/20-8-11> .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s3> <http://purl.org/dc/terms/date> "2026-12-10"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s3> <http://purl.org/dc/terms/publisher> "eBible.org" .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s3> <http://purl.org/dc/terms/title> "Exodus 31 (World English Bible Classic)" .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s3> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s3> <https://schema.org/url> <https://ebible.org/eng-web/EXO31.htm> .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s4> <http://purl.org/dc/terms/date> "2026-12-10"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s4> <http://purl.org/dc/terms/publisher> "eBible.org" .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s4> <http://purl.org/dc/terms/title> "Deuteronomy 5 (World English Bible)" .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s4> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s4> <https://schema.org/url> <https://ebible.org/engwebp/DEU05.htm> .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s5> <http://purl.org/dc/terms/date> "2026-12-10"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s5> <http://purl.org/dc/terms/publisher> "eBible.org" .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s5> <http://purl.org/dc/terms/title> "Isaiah 58 (World English Bible Classic)" .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s5> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s5> <https://schema.org/url> <https://ebible.org/eng-web/ISA58.htm> .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s6> <http://purl.org/dc/terms/date> "2026-12-10"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s6> <http://purl.org/dc/terms/publisher> "Bible Hub" .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s6> <http://purl.org/dc/terms/title> "Mark 2 (World English Bible)" .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s6> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s6> <https://schema.org/url> <https://biblehub.com/web/mark/2.htm> .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s7> <http://purl.org/dc/terms/date> "2026-12-10"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s7> <http://purl.org/dc/terms/publisher> "Crossway, ESV.org" .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s7> <http://purl.org/dc/terms/title> "Luke 13:10-17 (English Standard Version)" .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s7> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s7> <https://schema.org/url> <https://www.esv.org/verses/Luke%2013:10-17/> .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s8> <http://purl.org/dc/terms/date> "2026-12-10"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s8> <http://purl.org/dc/terms/publisher> "Christianity.com" .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s8> <http://purl.org/dc/terms/title> "Acts 20:7 (World English Bible)" .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s8> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s8> <https://schema.org/url> <https://www.christianity.com/bible/web/acts/20-7> .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s9> <http://purl.org/dc/terms/date> "2026-12-10"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s9> <http://purl.org/dc/terms/publisher> "Bible Hub" .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s9> <http://purl.org/dc/terms/title> "Colossians 2 (World English Bible)" .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/bible-graph/ontology#Source> .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s9> <https://github.com/john1hsu/bible-graph/ontology#sourceType> "scripture" .
+<https://github.com/john1hsu/bible-graph/id/source/sabbath/s9> <https://schema.org/url> <https://biblehub.com/web/colossians/2.htm> .
 <https://github.com/john1hsu/bible-graph/id/source/sadducees-question-about-the-resurrection/s10> <http://purl.org/dc/terms/date> "2026-11-17"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://github.com/john1hsu/bible-graph/id/source/sadducees-question-about-the-resurrection/s10> <http://purl.org/dc/terms/publisher> "CourseBible" .
 <https://github.com/john1hsu/bible-graph/id/source/sadducees-question-about-the-resurrection/s10> <http://purl.org/dc/terms/title> "1 Corinthians 15 (World English Bible)" .

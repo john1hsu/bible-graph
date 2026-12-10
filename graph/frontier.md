@@ -6,20 +6,20 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 |---|---|---|---|
 | `bg:new-covenant` | 9.90 | - | `bg:abrahamic-covenant`, `bg:book-of-jeremiah`, `bg:giving-of-the-law-at-sinai`, `bg:jesus`, `bg:mosaic-covenant`, `bg:new-testament`, `bg:old-testament`, `bg:pentecost` |
 | `bg:baptism` | 9.30 | - | `bg:baptism-of-jesus`, `bg:john-the-baptist`, `bg:jordan-river`, `bg:lutheranism`, `bg:pentecost`, `bg:reformed-tradition`, `bg:song-of-the-sea`, `bg:the-exodus` |
-| `bg:ten-commandments` | 7.80 | - | `bg:deuteronomy`, `bg:giving-of-the-law-at-sinai`, `bg:mosaic-covenant`, `bg:moses`, `bg:sermon-on-the-mount`, `bg:shema`, `bg:the-exodus` |
+| `bg:ten-commandments` | 8.83 | - | `bg:deuteronomy`, `bg:giving-of-the-law-at-sinai`, `bg:mosaic-covenant`, `bg:moses`, `bg:sabbath`, `bg:sermon-on-the-mount`, `bg:shema`, `bg:the-exodus` |
 | `bg:book-of-psalms` | 7.21 | - | `bg:david`, `bg:hebrew-poetry`, `bg:prayer`, `bg:praying-the-psalms`, `bg:psalm-22` |
 | `bg:the-bible` | 6.83 | - | `bg:biblical-canon`, `bg:biblical-interpretation`, `bg:chapters-and-verses`, `bg:new-testament`, `bg:old-testament`, `bg:the-story-of-the-bible` |
 | `bg:messiah` | 6.79 | - | `bg:bethlehem`, `bg:book-of-isaiah`, `bg:david`, `bg:jesus`, `bg:kingdom-of-god`, `bg:suffering-servant` |
 | `bg:eisegesis` | 6.77 | - | `bg:biblical-interpretation`, `bg:inductive-bible-study`, `bg:lectio-divina`, `bg:proof-texting`, `bg:reading-in-context` |
 | `bg:justification` | 6.75 | - | `bg:abraham`, `bg:abrahamic-covenant`, `bg:binding-of-isaac`, `bg:faith`, `bg:grace`, `bg:lutheranism` |
 | `bg:vulgate` | 6.75 | - | `bg:catholic-church`, `bg:chapters-and-verses`, `bg:choosing-a-bible-translation`, `bg:septuagint`, `bg:textual-criticism` |
-| `bg:resurrection-of-jesus` | 6.74 | - | `bg:apostles`, `bg:crucifixion-of-jesus`, `bg:jesus`, `bg:pentecost`, `bg:public-ministry-of-jesus` |
-| `bg:isaac` | 6.73 | Person | `bg:abraham`, `bg:abrahamic-covenant`, `bg:binding-of-isaac`, `bg:genesis` |
+| `bg:resurrection-of-jesus` | 6.75 | - | `bg:apostles`, `bg:crucifixion-of-jesus`, `bg:jesus`, `bg:pentecost`, `bg:public-ministry-of-jesus` |
 | `bg:covenant` | 6.73 | - | `bg:abrahamic-covenant`, `bg:mosaic-covenant`, `bg:reformed-tradition`, `bg:ruths-vow-to-naomi` |
-| `bg:pentateuch` | 6.72 | - | `bg:deuteronomy`, `bg:genesis`, `bg:moses`, `bg:sadducees` |
+| `bg:isaac` | 6.73 | Person | `bg:abraham`, `bg:abrahamic-covenant`, `bg:binding-of-isaac`, `bg:genesis` |
+| `bg:pentateuch` | 6.73 | - | `bg:deuteronomy`, `bg:genesis`, `bg:moses`, `bg:sadducees` |
 | `bg:exodus` | 6.69 | - | `bg:giving-of-the-law-at-sinai`, `bg:moses`, `bg:sadducees-question-about-the-resurrection`, `bg:song-of-the-sea`, `bg:the-exodus` |
 | `bg:gospel-of-john` | 6.68 | - | `bg:calling-of-the-first-disciples`, `bg:gospels`, `bg:prologue-of-john`, `bg:psalm-22`, `bg:public-ministry-of-jesus` |
-| `bg:sabbath` | 6.67 | - | `bg:creation`, `bg:mosaic-covenant`, `bg:nazareth-sermon`, `bg:synagogue`, `bg:work-and-vocation` |
+| `bg:worship` | 6.20 | - | `bg:jeremiahs-temple-sermon`, `bg:laying-the-foundation-of-the-second-temple`, `bg:prayer`, `bg:sabbath`, `bg:synagogue`, `bg:the-temple` |
 | `bg:resurrection-of-the-dead` | 6.18 | - | `bg:deuterocanonical-books`, `bg:grief`, `bg:paul-at-the-areopagus`, `bg:sadducees`, `bg:sadducees-question-about-the-resurrection` |
 | `bg:atonement` | 5.69 | - | `bg:crucifixion-of-jesus`, `bg:forgiveness-in-the-bible`, `bg:grace`, `bg:suffering-servant` |
 | `bg:solomon` | 5.66 | Person | `bg:1-kings`, `bg:david`, `bg:solomons-dream-at-gibeon`, `bg:the-temple` |
@@ -27,12 +27,11 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `bg:redemption` | 5.63 | - | `bg:book-of-ruth`, `bg:jordan-river`, `bg:ruths-vow-to-naomi`, `bg:song-of-the-sea`, `bg:the-exodus` |
 | `bg:biblical-theology` | 5.30 | Field | `bg:biblical-interpretation`, `bg:faith`, `bg:grace`, `bg:kingdom-of-god`, `bg:scripture-interprets-scripture` |
 | `bg:passover` | 5.18 | - | `bg:crucifixion-of-jesus`, `bg:moses`, `bg:public-ministry-of-jesus`, `bg:song-of-the-sea`, `bg:the-exodus` |
-| `bg:worship` | 5.18 | - | `bg:jeremiahs-temple-sermon`, `bg:laying-the-foundation-of-the-second-temple`, `bg:prayer`, `bg:synagogue`, `bg:the-temple` |
 | `bg:ancient-near-eastern-treaties` | 5.17 | - | `bg:abrahamic-covenant`, `bg:ancient-near-east`, `bg:deuteronomy`, `bg:giving-of-the-law-at-sinai`, `bg:mosaic-covenant` |
 | `bg:2-kings` | 5.15 | - | `bg:1-kings`, `bg:book-of-isaiah`, `bg:book-of-jeremiah`, `bg:elijah`, `bg:nazareth-sermon` |
 | `bg:second-temple-period` | 4.74 | Period | `bg:babylonian-exile`, `bg:book-of-ezra`, `bg:public-ministry-of-jesus`, `bg:second-temple-judaism` |
 | `bg:council-of-jerusalem` | 4.70 | - | `bg:acts-of-the-apostles`, `bg:barnabas`, `bg:jerusalem`, `bg:peter` |
-| `bg:joshua-son-of-nun` | 4.64 | - | `bg:deuteronomy`, `bg:jordan-river`, `bg:mosaic-covenant`, `bg:moses` |
+| `bg:joshua-son-of-nun` | 4.65 | - | `bg:deuteronomy`, `bg:jordan-river`, `bg:mosaic-covenant`, `bg:moses` |
 | `bg:babylon` | 4.62 | Place | `bg:ancient-near-east`, `bg:babylonian-exile`, `bg:table-of-nations` |
 | `bg:capernaum` | 4.62 | - | `bg:calling-of-the-first-disciples`, `bg:nazareth-sermon`, `bg:public-ministry-of-jesus`, `bg:synagogue` |
 | `bg:egypt-in-the-bible` | 4.61 | Place | `bg:ancient-near-east`, `bg:table-of-nations`, `bg:the-exodus` |
@@ -47,14 +46,14 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `bg:deuteronomistic-history` | 4.11 | - | `bg:1-kings`, `bg:deuteronomy`, `bg:elijah`, `bg:solomons-dream-at-gibeon` |
 | `bg:2-chronicles` | 4.10 | - | `bg:1-kings`, `bg:book-of-ezra`, `bg:solomons-dream-at-gibeon` |
 | `bg:samaritans` | 3.69 | - | `bg:loving-your-neighbor`, `bg:parable-of-the-good-samaritan`, `bg:second-temple-judaism` |
-| `bg:typology` | 3.68 | - | `bg:biblical-interpretation`, `bg:catholic-church`, `bg:eastern-orthodoxy` |
+| `bg:typology` | 3.69 | - | `bg:biblical-interpretation`, `bg:catholic-church`, `bg:eastern-orthodoxy` |
 | `bg:parable-of-the-prodigal-son` | 3.66 | - | `bg:gospel-of-luke`, `bg:parable-of-the-good-samaritan`, `bg:parables-of-jesus` |
 | `bg:codex-sinaiticus` | 3.65 | - | `bg:gospel-of-mark`, `bg:new-testament`, `bg:textual-criticism` |
 | `bg:great-commission` | 3.64 | - | `bg:calling-of-the-first-disciples`, `bg:galilee`, `bg:gospel-of-matthew` |
 | `bg:sarah` | 3.64 | Person | `bg:abraham`, `bg:abrahamic-covenant` |
 | `bg:incarnation` | 3.60 | - | `bg:jesus`, `bg:prologue-of-john` |
 | `bg:greco-roman-world` | 3.57 | - | `bg:ancient-near-east`, `bg:paul-at-the-areopagus` |
-| `bg:annals-of-tacitus` | 3.15 | - | `bg:antiquities-of-the-jews`, `bg:crucifixion-of-jesus`, `bg:jesus` |
+| `bg:annals-of-tacitus` | 3.16 | - | `bg:antiquities-of-the-jews`, `bg:crucifixion-of-jesus`, `bg:jesus` |
 | `bg:aaron` | 3.13 | Person | `bg:giving-of-the-law-at-sinai`, `bg:moses` |
 | `bg:levites` | 3.12 | Group | `bg:barnabas`, `bg:moses`, `bg:parable-of-the-good-samaritan` |
 | `bg:temptation-of-jesus` | 3.11 | - | `bg:baptism-of-jesus`, `bg:proof-texting` |
@@ -62,7 +61,7 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `bg:book-of-job` | 3.10 | - | `bg:hebrew-poetry`, `bg:proof-texting`, `bg:suffering-and-lament` |
 | `bg:major-prophets` | 3.10 | - | `bg:book-of-isaiah`, `bg:book-of-jeremiah` |
 | `bg:wisdom-literature` | 3.10 | - | `bg:genre-in-the-bible`, `bg:hebrew-poetry`, `bg:solomons-dream-at-gibeon` |
-| `bg:discipleship` | 3.10 | - | `bg:apostles`, `bg:calling-of-the-first-disciples`, `bg:money-and-generosity` |
+| `bg:discipleship` | 3.09 | - | `bg:apostles`, `bg:calling-of-the-first-disciples`, `bg:money-and-generosity` |
 | `bg:monotheism` | 3.09 | - | `bg:1-kings`, `bg:elijah`, `bg:shema` |
 | `bg:holy-spirit` | 3.09 | - | `bg:baptism-of-jesus`, `bg:nazareth-sermon`, `bg:pentecost` |
 | `bg:shavuot` | 3.08 | - | `bg:book-of-ruth`, `bg:pentecost`, `bg:ruths-vow-to-naomi` |
@@ -78,15 +77,15 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `bg:mount-sinai` | 2.56 | Place | `bg:elijah`, `bg:giving-of-the-law-at-sinai` |
 | `bg:biblical-narrative` | 2.55 | Genre | `bg:book-of-ruth`, `bg:hebrew-poetry` |
 | `bg:trinity` | 2.55 | - | `bg:baptism-of-jesus`, `bg:prologue-of-john` |
-| `bg:image-of-god` | 2.54 | - | `bg:creation` |
-| `bg:the-fall` | 2.54 | - | `bg:creation` |
+| `bg:image-of-god` | 2.55 | - | `bg:creation` |
+| `bg:the-fall` | 2.55 | - | `bg:creation` |
 | `bg:ruth-the-moabite` | 2.54 | - | `bg:book-of-ruth`, `bg:ruths-vow-to-naomi` |
 | `bg:judaism` | 2.19 | - | `bg:rabbinic-judaism`, `bg:second-temple-judaism` |
 | `bg:road-to-emmaus` | 2.14 | - | `bg:gospel-of-luke`, `bg:the-story-of-the-bible` |
-| `bg:tanakh` | 2.13 | - | `bg:old-testament`, `bg:rabbinic-judaism` |
+| `bg:tanakh` | 2.14 | - | `bg:old-testament`, `bg:rabbinic-judaism` |
 | `bg:luke-the-evangelist` | 2.13 | Person | `bg:acts-of-the-apostles`, `bg:gospel-of-luke` |
-| `bg:first-clement` | 2.13 | - | `bg:paul`, `bg:peter` |
 | `bg:christianity` | 2.13 | - | `bg:catholic-church`, `bg:eastern-orthodoxy` |
+| `bg:first-clement` | 2.13 | - | `bg:paul`, `bg:peter` |
 | `bg:church-history-of-eusebius` | 2.12 | - | `bg:antiquities-of-the-jews`, `bg:old-testament` |
 | `bg:allegory` | 2.11 | - | `bg:biblical-interpretation`, `bg:parables-of-jesus` |
 | `bg:exile-and-return` | 2.10 | - | `bg:babylonian-exile`, `bg:jerusalem` |
@@ -97,30 +96,30 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `bg:origen` | 2.09 | Scholar | `bg:biblical-interpretation`, `bg:lectio-divina` |
 | `bg:day-of-atonement` | 2.09 | - | `bg:forgiveness-in-the-bible`, `bg:the-temple` |
 | `bg:patriarchs` | 2.09 | - | `bg:abraham`, `bg:genesis` |
+| `bg:protestantism` | 2.09 | - | `bg:lutheranism`, `bg:reformed-tradition` |
 | `bg:nebuchadnezzar-ii` | 2.09 | - | `bg:babylonian-exile`, `bg:book-of-jeremiah` |
 | `bg:andrew` | 2.08 | Person | `bg:calling-of-the-first-disciples`, `bg:peter` |
-| `bg:protestantism` | 2.08 | - | `bg:lutheranism`, `bg:reformed-tradition` |
 | `bg:hezekiah` | 2.08 | - | `bg:biblical-archaeology`, `bg:book-of-isaiah` |
-| `bg:parable-of-the-unforgiving-servant` | 2.08 | - | `bg:forgiveness-in-the-bible`, `bg:lords-prayer` |
-| `bg:book-of-wisdom` | 2.08 | - | `bg:deuterocanonical-books`, `bg:solomons-dream-at-gibeon` |
 | `bg:josiah` | 2.08 | - | `bg:deuteronomy`, `bg:mosaic-covenant` |
+| `bg:book-of-wisdom` | 2.08 | - | `bg:deuterocanonical-books`, `bg:solomons-dream-at-gibeon` |
+| `bg:parable-of-the-unforgiving-servant` | 2.08 | - | `bg:forgiveness-in-the-bible`, `bg:lords-prayer` |
 | `bg:cleansing-of-the-temple` | 2.08 | - | `bg:jeremiahs-temple-sermon`, `bg:the-temple` |
 | `bg:prophecy` | 2.07 | Genre | `bg:book-of-isaiah`, `bg:book-of-jeremiah` |
 | `bg:reading-proverbs-as-promises` | 2.07 | - | `bg:genre-in-the-bible`, `bg:hebrew-poetry` |
 | `bg:amarna-letters` | 2.07 | - | `bg:bethlehem`, `bg:jerusalem` |
-| `bg:miriam` | 2.07 | - | `bg:moses`, `bg:song-of-the-sea` |
 | `bg:book-of-nehemiah` | 2.07 | - | `bg:book-of-ezra`, `bg:synagogue` |
+| `bg:miriam` | 2.07 | - | `bg:moses`, `bg:song-of-the-sea` |
 | `bg:book-of-lamentations` | 2.06 | - | `bg:hebrew-poetry`, `bg:suffering-and-lament` |
 | `bg:book-of-malachi` | 2.06 | - | `bg:elijah`, `bg:john-the-baptist` |
 | `bg:ezra` | 2.06 | Person | `bg:book-of-ezra` |
 | `bg:zerubbabel` | 2.06 | - | `bg:book-of-ezra`, `bg:laying-the-foundation-of-the-second-temple` |
 | `bg:book-of-haggai` | 2.06 | - | `bg:laying-the-foundation-of-the-second-temple` |
-| `bg:tower-of-babel` | 2.06 | - | `bg:pentecost`, `bg:table-of-nations` |
+| `bg:tower-of-babel` | 2.05 | - | `bg:pentecost`, `bg:table-of-nations` |
 | `bg:repentance` | 2.05 | - | `bg:jeremiahs-temple-sermon`, `bg:john-the-baptist` |
 | `bg:ahab` | 2.05 | - | `bg:1-kings`, `bg:elijah` |
 | `bg:baal` | 2.05 | - | `bg:1-kings`, `bg:elijah` |
 | `bg:jezebel` | 2.05 | - | `bg:1-kings`, `bg:elijah` |
-| `bg:new-creation` | 2.04 | - | `bg:creation` |
+| `bg:new-creation` | 2.05 | - | `bg:creation` |
 | `bg:book-of-micah` | 2.04 | - | `bg:bethlehem`, `bg:jeremiahs-temple-sermon` |
 | `bg:boaz` | 2.04 | - | `bg:book-of-ruth`, `bg:ruths-vow-to-naomi` |
 | `bg:naomi` | 2.04 | - | `bg:book-of-ruth`, `bg:ruths-vow-to-naomi` |
@@ -140,9 +139,9 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `bg:1-samuel` | 1.53 | - | `bg:david` |
 | `bg:tel-dan-stele` | 1.53 | - | `bg:david` |
 | `bg:cyrus-cylinder` | 1.53 | - | `bg:book-of-ezra` |
-| `bg:samuel` | 1.52 | Person | `bg:book-of-ruth` |
 | `bg:adam-and-eve` | 1.52 | - | `bg:creation` |
 | `bg:nazareth` | 1.52 | - | `bg:nazareth-sermon` |
+| `bg:samuel` | 1.52 | Person | `bg:book-of-ruth` |
 | `bg:noah` | 1.52 | - | `bg:table-of-nations` |
 | `bg:william-tyndale` | 1.52 | - | `bg:choosing-a-bible-translation` |
 | `bg:word-study-fallacies` | 1.52 | - | `bg:choosing-a-bible-translation` |
@@ -153,12 +152,12 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `bg:dei-verbum` | 1.07 | Work | `bg:catholic-church` |
 | `bg:divino-afflante-spiritu` | 1.07 | Work | `bg:catholic-church` |
 | `bg:nicene-creed` | 1.07 | - | `bg:jesus` |
-| `bg:sermon-on-the-plain` | 1.07 | - | `bg:sermon-on-the-mount` |
 | `bg:nicodemus` | 1.07 | - | `bg:pharisees` |
-| `bg:marcion` | 1.06 | - | `bg:biblical-canon` |
+| `bg:sermon-on-the-plain` | 1.07 | - | `bg:sermon-on-the-mount` |
 | `bg:mishnah` | 1.06 | Work | `bg:rabbinic-judaism` |
 | `bg:talmud` | 1.06 | - | `bg:rabbinic-judaism` |
 | `bg:yohanan-ben-zakkai` | 1.06 | Scholar | `bg:rabbinic-judaism` |
+| `bg:marcion` | 1.06 | - | `bg:biblical-canon` |
 | `bg:confession-of-dositheus` | 1.06 | Work | `bg:eastern-orthodoxy` |
 | `bg:al-yahudu-tablets` | 1.06 | - | `bg:babylonian-exile` |
 | `bg:babylonian-chronicle` | 1.06 | - | `bg:babylonian-exile` |
@@ -188,17 +187,17 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `bg:martin-luther` | 1.04 | Scholar | `bg:lutheranism` |
 | `bg:twelve-tribes-of-israel` | 1.04 | - | `bg:israelites` |
 | `bg:epistle-of-barnabas` | 1.04 | - | `bg:barnabas` |
+| `bg:against-apion` | 1.04 | - | `bg:synagogue` |
+| `bg:theodotus-inscription` | 1.04 | - | `bg:synagogue` |
 | `bg:robert-a-traina` | 1.04 | Scholar | `bg:inductive-bible-study` |
 | `bg:wilbert-webster-white` | 1.04 | Scholar | `bg:inductive-bible-study` |
+| `bg:joseph-son-of-jacob` | 1.04 | - | `bg:genesis` |
 | `bg:biblical-studies` | 1.04 | - | `bg:biblical-archaeology` |
 | `bg:edward-robinson` | 1.04 | Scholar | `bg:biblical-archaeology` |
 | `bg:ketef-hinnom-amulets` | 1.04 | - | `bg:biblical-archaeology` |
 | `bg:siloam-inscription` | 1.04 | - | `bg:biblical-archaeology` |
 | `bg:william-f-albright` | 1.04 | Scholar | `bg:biblical-archaeology` |
 | `bg:book-of-joel` | 1.04 | - | `bg:pentecost` |
-| `bg:against-apion` | 1.04 | - | `bg:synagogue` |
-| `bg:theodotus-inscription` | 1.04 | - | `bg:synagogue` |
-| `bg:joseph-son-of-jacob` | 1.04 | - | `bg:genesis` |
 | `bg:shaliach` | 1.04 | - | `bg:apostles` |
 | `bg:guigo-ii` | 1.03 | Scholar | `bg:lectio-divina` |
 | `bg:ladder-of-monks` | 1.03 | Work | `bg:lectio-divina` |
@@ -225,6 +224,7 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `bg:baruch` | 1.03 | - | `bg:book-of-jeremiah` |
 | `bg:parable-of-the-rich-fool` | 1.03 | - | `bg:money-and-generosity` |
 | `bg:widows-offering` | 1.03 | - | `bg:money-and-generosity` |
+| `bg:seventh-day-adventism` | 1.03 | Tradition | `bg:sabbath` |
 | `bg:spiritual-disciplines` | 1.03 | - | `bg:scripture-memorization` |
 | `bg:temptation` | 1.03 | LifeSituation | `bg:scripture-memorization` |
 | `bg:apostolic-age` | 1.03 | - | `bg:public-ministry-of-jesus` |
@@ -235,9 +235,9 @@ Nodes that existing articles point to but nobody has written yet. Score = referr
 | `bg:1-thessalonians` | 1.02 | - | `bg:grief` |
 | `bg:davids-lament-for-saul-and-jonathan` | 1.02 | - | `bg:grief` |
 | `bg:raising-of-lazarus` | 1.02 | - | `bg:grief` |
+| `bg:leviticus` | 1.02 | - | `bg:nazareth-sermon` |
 | `bg:book-of-judges` | 1.02 | - | `bg:book-of-ruth` |
 | `bg:bethlehem-bulla` | 1.02 | - | `bg:bethlehem` |
-| `bg:leviticus` | 1.02 | - | `bg:nazareth-sermon` |
 | `bg:jehoiakim` | 1.02 | - | `bg:jeremiahs-temple-sermon` |
 | `bg:shiloh` | 1.02 | - | `bg:jeremiahs-temple-sermon` |
 | `bg:athens` | 1.02 | - | `bg:paul-at-the-areopagus` |

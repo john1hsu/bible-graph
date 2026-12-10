@@ -11130,6 +11130,173 @@
    ]
   },
   {
+   "@id": "bg:sabbath",
+   "@type": "bgo:Theme",
+   "bgo:basis": "varies-by-tradition",
+   "bgo:domain": "themes-and-theology",
+   "bgo:file": "articles/themes-and-theology/sabbath.md",
+   "bgo:heldBy": [
+    {
+     "@id": "bg:reformed-tradition"
+    },
+    {
+     "@id": "bg:seventh-day-adventism"
+    }
+   ],
+   "bgo:keyReference": [
+    "Acts 20:7",
+    "Colossians 2:16-17",
+    "Deuteronomy 5:12-15",
+    "Exodus 20:8-11",
+    "Exodus 31:13-17",
+    "Genesis 2:1-3",
+    "Hebrews 4:8-11",
+    "Isaiah 58:13-14",
+    "Luke 13:10-17",
+    "Mark 2:23-28",
+    "Revelation 1:10"
+   ],
+   "bgo:level": "introductory",
+   "bgo:speaksTo": {
+    "@id": "bg:work-and-vocation"
+   },
+   "dcterms:created": {
+    "@type": "xsd:date",
+    "@value": "2026-12-10"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/sabbath/s1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/sabbath/s10"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/sabbath/s11"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/sabbath/s12"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/sabbath/s13"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/sabbath/s14"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/sabbath/s15"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/sabbath/s16"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/sabbath/s17"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/sabbath/s18"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/sabbath/s19"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/sabbath/s2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/sabbath/s20"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/sabbath/s21"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/sabbath/s3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/sabbath/s4"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/sabbath/s5"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/sabbath/s6"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/sabbath/s7"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/sabbath/s8"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/sabbath/s9"
+    }
+   ],
+   "rdfs:label": "Sabbath",
+   "skos:altLabel": [
+    "Sabbath day",
+    "Sabbath rest",
+    "Shabbat",
+    "Shabbos",
+    "day of rest",
+    "shabbath",
+    "the fourth commandment",
+    "the seventh day"
+   ],
+   "skos:broader": {
+    "@id": "bg:worship"
+   },
+   "skos:definition": "The seventh day of rest that God blesses at creation, commands Israel to keep holy as a sign of his covenant, and Jesus calls \"made for man\"; traced through Scripture it runs from God's own rest to the \"Sabbath rest\" that remains for God's people, and Christian traditions differ on how it applies to Sunday.",
+   "skos:inScheme": {
+    "@id": "https://github.com/john1hsu/bible-graph/id/scheme/themes-and-theology"
+   },
+   "skos:prefLabel": "Sabbath",
+   "skos:related": [
+    {
+     "@id": "bg:catholic-church"
+    },
+    {
+     "@id": "bg:creation"
+    },
+    {
+     "@id": "bg:deuteronomy"
+    },
+    {
+     "@id": "bg:eastern-orthodoxy"
+    },
+    {
+     "@id": "bg:genesis"
+    },
+    {
+     "@id": "bg:jesus"
+    },
+    {
+     "@id": "bg:lutheranism"
+    },
+    {
+     "@id": "bg:mosaic-covenant"
+    },
+    {
+     "@id": "bg:nazareth-sermon"
+    },
+    {
+     "@id": "bg:pharisees"
+    },
+    {
+     "@id": "bg:rabbinic-judaism"
+    },
+    {
+     "@id": "bg:second-temple-judaism"
+    },
+    {
+     "@id": "bg:synagogue"
+    },
+    {
+     "@id": "bg:ten-commandments"
+    },
+    {
+     "@id": "bg:work-and-vocation"
+    }
+   ]
+  },
+  {
    "@id": "bg:sadducees",
    "@type": "bgo:Group",
    "bgo:basis": "debated",
@@ -17378,6 +17545,54 @@
     "@id": "bg:ruths-vow-to-naomi"
    },
    "rdfs:label": "Who in your life has shown you this kind of loyal love, and where might God be asking you to show it?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/sabbath/check/1",
+   "@type": "bgo:StudyQuestion",
+   "bgo:questionFor": {
+    "@id": "bg:sabbath"
+   },
+   "rdfs:label": "According to Genesis 2:2-3, what does God do on the seventh day, and what does he do to the day itself?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/sabbath/check/2",
+   "@type": "bgo:StudyQuestion",
+   "bgo:questionFor": {
+    "@id": "bg:sabbath"
+   },
+   "rdfs:label": "Compare Exodus 20:8-11 with Deuteronomy 5:12-15. What reason does each give for keeping the Sabbath, and who is included in the rest?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/sabbath/check/3",
+   "@type": "bgo:StudyQuestion",
+   "bgo:questionFor": {
+    "@id": "bg:sabbath"
+   },
+   "rdfs:label": "In Mark 2:23-28, what do the Pharisees object to, and what two things does Jesus then say about the Sabbath?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/sabbath/check/4",
+   "@type": "bgo:StudyQuestion",
+   "bgo:questionFor": {
+    "@id": "bg:sabbath"
+   },
+   "rdfs:label": "In Luke 13:10-17, how does Jesus answer the synagogue ruler, and what does his answer show about what the day is for?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/sabbath/check/5",
+   "@type": "bgo:StudyQuestion",
+   "bgo:questionFor": {
+    "@id": "bg:sabbath"
+   },
+   "rdfs:label": "What does Hebrews 4:8-11 mean when it says a Sabbath rest \"remains\" for the people of God?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/sabbath/check/6",
+   "@type": "bgo:StudyQuestion",
+   "bgo:questionFor": {
+    "@id": "bg:sabbath"
+   },
+   "rdfs:label": "Whatever my church's practice, what would it look like this week to treat a day of rest as \"a delight\" (Isaiah 58:13) rather than a burden or simply a day off?"
   },
   {
    "@id": "https://github.com/john1hsu/bible-graph/id/sadducees-question-about-the-resurrection/check/1",
@@ -35295,6 +35510,300 @@
    "dcterms:title": "William W. Schumacher, Proper 23: Ruth 1:1-19a (October 10, 2010)",
    "schema:url": {
     "@id": "https://concordiatheology.org/?p=326"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/sabbath/s1",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-10"
+   },
+   "dcterms:publisher": "CourseBible",
+   "dcterms:title": "Genesis 2 (World English Bible)",
+   "schema:url": {
+    "@id": "https://coursebible.com/world-english-bible-web/genesis-2"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/sabbath/s10",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-10"
+   },
+   "dcterms:publisher": "eBible.org",
+   "dcterms:title": "Hebrews 4 (World English Bible Classic)",
+   "schema:url": {
+    "@id": "https://www.ebible.org/eng-web/HEB04.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/sabbath/s11",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-10"
+   },
+   "dcterms:publisher": "Bible Gateway",
+   "dcterms:title": "Revelation 1:10 (World English Bible and other versions)",
+   "schema:url": {
+    "@id": "https://www.biblegateway.com/verse/en/Revelation%201:10"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/sabbath/s12",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "reference-work",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-10"
+   },
+   "dcterms:publisher": "Bible Study Tools",
+   "dcterms:title": "Sabbath, International Standard Bible Encyclopedia (1915)",
+   "schema:url": {
+    "@id": "https://www.biblestudytools.com/encyclopedias/isbe/sabbath.html"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/sabbath/s13",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "reference-work",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-10"
+   },
+   "dcterms:publisher": "JewishEncyclopedia.com",
+   "dcterms:title": "Sabbath, Jewish Encyclopedia (1906)",
+   "schema:url": {
+    "@id": "https://www.jewishencyclopedia.com/articles/12962-sabbath.html"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/sabbath/s14",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "reference-work",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-10"
+   },
+   "dcterms:publisher": "Bible Gateway",
+   "dcterms:title": "Sabbath, Encyclopedia of the Bible",
+   "schema:url": {
+    "@id": "https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Sabbath"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/sabbath/s15",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "confessional",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-10"
+   },
+   "dcterms:publisher": "The Holy See",
+   "dcterms:title": "Catechism of the Catholic Church, §§2168-2173: The Sabbath Day",
+   "schema:url": {
+    "@id": "https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_one/article_3/i_the_sabbath_day.index.html"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/sabbath/s16",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "confessional",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-10"
+   },
+   "dcterms:publisher": "The Holy See",
+   "dcterms:title": "Catechism of the Catholic Church, §§2174-2188: The Lord's Day",
+   "schema:url": {
+    "@id": "https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_one/article_3/ii_the_lords_day.index.html"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/sabbath/s17",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "confessional",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-10"
+   },
+   "dcterms:publisher": "Bible Presbyterian Church",
+   "dcterms:title": "Westminster Confession of Faith, chapter 21: Of Religious Worship and the Sabbath Day",
+   "schema:url": {
+    "@id": "https://bpc.org/wcf-ch-21"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/sabbath/s18",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "confessional",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-10"
+   },
+   "dcterms:publisher": "The Book of Concord",
+   "dcterms:title": "Martin Luther, Large Catechism, Part I: The Third Commandment",
+   "schema:url": {
+    "@id": "https://thebookofconcord.org/large-catechism/part-i/commandment-iii/"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/sabbath/s19",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "confessional",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-10"
+   },
+   "dcterms:publisher": "Seventh-day Adventist Church",
+   "dcterms:title": "Fundamental Beliefs of Seventh-day Adventists, no. 20: The Sabbath",
+   "schema:url": {
+    "@id": "https://adventist.org/beliefs/"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/sabbath/s2",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-10"
+   },
+   "dcterms:publisher": "Christianity.com",
+   "dcterms:title": "Exodus 20:8-11 (World English Bible)",
+   "schema:url": {
+    "@id": "https://www.christianity.com/bible/web/exodus/20-8-11"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/sabbath/s20",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "institutional",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-10"
+   },
+   "dcterms:publisher": "Orthodox Church in America",
+   "dcterms:title": "Questions and Answers: Sabbath",
+   "schema:url": {
+    "@id": "https://www.oca.org/questions/teaching/sabbath"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/sabbath/s21",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "primary",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-10"
+   },
+   "dcterms:publisher": "New Advent",
+   "dcterms:title": "Ignatius of Antioch, Letter to the Magnesians, ch. 9 (Ante-Nicene Fathers, vol. 1)",
+   "schema:url": {
+    "@id": "https://www.newadvent.org/fathers/0105.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/sabbath/s3",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-10"
+   },
+   "dcterms:publisher": "eBible.org",
+   "dcterms:title": "Exodus 31 (World English Bible Classic)",
+   "schema:url": {
+    "@id": "https://ebible.org/eng-web/EXO31.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/sabbath/s4",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-10"
+   },
+   "dcterms:publisher": "eBible.org",
+   "dcterms:title": "Deuteronomy 5 (World English Bible)",
+   "schema:url": {
+    "@id": "https://ebible.org/engwebp/DEU05.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/sabbath/s5",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-10"
+   },
+   "dcterms:publisher": "eBible.org",
+   "dcterms:title": "Isaiah 58 (World English Bible Classic)",
+   "schema:url": {
+    "@id": "https://ebible.org/eng-web/ISA58.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/sabbath/s6",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-10"
+   },
+   "dcterms:publisher": "Bible Hub",
+   "dcterms:title": "Mark 2 (World English Bible)",
+   "schema:url": {
+    "@id": "https://biblehub.com/web/mark/2.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/sabbath/s7",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-10"
+   },
+   "dcterms:publisher": "Crossway, ESV.org",
+   "dcterms:title": "Luke 13:10-17 (English Standard Version)",
+   "schema:url": {
+    "@id": "https://www.esv.org/verses/Luke%2013:10-17/"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/sabbath/s8",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-10"
+   },
+   "dcterms:publisher": "Christianity.com",
+   "dcterms:title": "Acts 20:7 (World English Bible)",
+   "schema:url": {
+    "@id": "https://www.christianity.com/bible/web/acts/20-7"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/sabbath/s9",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-10"
+   },
+   "dcterms:publisher": "Bible Hub",
+   "dcterms:title": "Colossians 2 (World English Bible)",
+   "schema:url": {
+    "@id": "https://biblehub.com/web/colossians/2.htm"
    }
   },
   {

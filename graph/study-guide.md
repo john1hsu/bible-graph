@@ -1273,3 +1273,15 @@ Study questions:
 - According to Romans 8:26-27, what happens when we "don't know how to pray as we ought"? How might that encourage someone who finds prayer hard?
 - Philippians 4:6-7 joins prayer to thanksgiving and peace. What worries could you or your group bring to God this week, and what would it look like to do so "with thanksgiving"?
 
+### [Sabbath](../articles/themes-and-theology/sabbath.md) — Theme
+
+Read: Genesis 2:1-3; Exodus 20:8-11; Exodus 31:13-17; Deuteronomy 5:12-15; Isaiah 58:13-14; Mark 2:23-28; Luke 13:10-17; Acts 20:7; Colossians 2:16-17; Hebrews 4:8-11; Revelation 1:10
+
+Study questions:
+- According to Genesis 2:2-3, what does God do on the seventh day, and what does he do to the day itself?
+- Compare Exodus 20:8-11 with Deuteronomy 5:12-15. What reason does each give for keeping the Sabbath, and who is included in the rest?
+- In Mark 2:23-28, what do the Pharisees object to, and what two things does Jesus then say about the Sabbath?
+- In Luke 13:10-17, how does Jesus answer the synagogue ruler, and what does his answer show about what the day is for?
+- What does Hebrews 4:8-11 mean when it says a Sabbath rest "remains" for the people of God?
+- Whatever my church's practice, what would it look like this week to treat a day of rest as "a delight" (Isaiah 58:13) rather than a burden or simply a day off?
+

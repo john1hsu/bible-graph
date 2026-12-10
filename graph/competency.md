@@ -18,9 +18,7 @@ _No results._
 
 _Which written life situations have no passage, theme, doctrine or practice that speaks to them?_ — `queries/03-situations-without-scripture.rq`
 
-| node |
-|---|
-| `bg:work-and-vocation` |
+_No results._
 
 ## Themes traced across Scripture
 
@@ -138,7 +136,9 @@ _Which doctrines, methods and practices does each Christian (or Jewish) traditio
 | `bg:lutheranism` | `bg:scripture-interprets-scripture` |
 | `bg:rabbinic-judaism` | `bg:masoretic-text` |
 | `bg:reformed-tradition` | `bg:praying-the-psalms` |
+| `bg:reformed-tradition` | `bg:sabbath` |
 | `bg:reformed-tradition` | `bg:scripture-interprets-scripture` |
+| `bg:seventh-day-adventism` | `bg:sabbath` |
 
 ## Promise and fulfilment
 
