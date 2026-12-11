@@ -29,6 +29,7 @@ _For each theme, covenant and doctrine, which books and passages teach it and wh
 | `bg:abrahamic-covenant` | Abraham, Genesis, Israelites, The Binding of Isaac |
 | `bg:atonement` | Crucifixion of Jesus, The Suffering Servant |
 | `bg:baptism` | Baptism of Jesus, Jordan River |
+| `bg:covenant` | The Bible |
 | `bg:davidic-covenant` | 1 Kings, Bethlehem, David, Solomon's Dream at Gibeon, The Temple |
 | `bg:discipleship` | Calling of the First Disciples |
 | `bg:exile-and-return` | Babylonian Exile, Jerusalem |
@@ -40,6 +41,7 @@ _For each theme, covenant and doctrine, which books and passages teach it and wh
 | `bg:holy-spirit` | Baptism of Jesus, Pentecost, The Nazareth Sermon |
 | `bg:image-of-god` | Creation |
 | `bg:incarnation` | The Prologue of John |
+| `bg:inspiration-of-scripture` | The Bible |
 | `bg:justification` | Abraham |
 | `bg:kingdom-of-god` | Acts of the Apostles, Calling of the First Disciples, Galilee, Gospel of Luke, Gospel of Mark, Gospel of Matthew, Jesus, Psalm 22, Sermon on the Mount, The Four Gospels, The Lord's Prayer, The Nazareth Sermon, The Shema, The Song of the Sea |
 | `bg:love` | Parable of the Good Samaritan, The Shema |
@@ -54,8 +56,8 @@ _For each theme, covenant and doctrine, which books and passages teach it and wh
 | `bg:sabbath` | Creation |
 | `bg:the-nations` | The Table of Nations |
 | `bg:trinity` | Baptism of Jesus |
-| `bg:wisdom` | Solomon's Dream at Gibeon |
-| `bg:worship` | Jeremiah's Temple Sermon, Laying the Foundation of the Second Temple, Synagogue |
+
+…and 2 more.
 
 ## Who and what appears where
 
@@ -94,7 +96,7 @@ _Which people, groups, places and events appear in each book, passage or event?_
 | `bg:book-of-jeremiah` | `bg:babylonian-exile` |
 | `bg:book-of-jeremiah` | `bg:baruch` |
 
-…and 76 more.
+…and 77 more.
 
 ## Popular misconceptions and what corrects them
 

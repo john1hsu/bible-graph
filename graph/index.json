@@ -12839,6 +12839,133 @@
   ]
  },
  {
+  "id": "bg:the-bible",
+  "title": "The Bible",
+  "aliases": [
+   "Holy Bible",
+   "Holy Scripture",
+   "the Scriptures",
+   "Sacred Scripture",
+   "ta biblia",
+   "the divine library"
+  ],
+  "type": "Collection",
+  "domain": "bible-basics",
+  "level": "introductory",
+  "basis": "varies-by-tradition",
+  "file": "articles/bible-basics/the-bible.md",
+  "created": "2026-12-11",
+  "summary": "The Christian Scriptures as a whole: a library of books written over many centuries in Hebrew, Aramaic and Greek, gathered into the Old and New Testaments, which Christians of every tradition receive as the inspired word of God centred on Jesus Christ, while differing somewhat over its exact contents and how its authority relates to the Church's tradition.",
+  "edges": [
+   {
+    "predicate": "skos:related",
+    "object": "bg:old-testament"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:new-testament"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:biblical-canon"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:the-story-of-the-bible"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:deuterocanonical-books"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:chapters-and-verses"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:biblical-interpretation"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:choosing-a-bible-translation"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:catholic-church"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:eastern-orthodoxy"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:reformed-tradition"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "bg:rabbinic-judaism"
+   },
+   {
+    "predicate": "bgo:features",
+    "object": "bg:jesus",
+    "source": "s2",
+    "confidence": "high"
+   },
+   {
+    "predicate": "bgo:teaches",
+    "object": "bg:inspiration-of-scripture",
+    "source": "s1",
+    "confidence": "high"
+   },
+   {
+    "predicate": "bgo:teaches",
+    "object": "bg:covenant",
+    "source": "s9",
+    "confidence": "medium"
+   },
+   {
+    "predicate": "bgo:explainedBy",
+    "object": "bg:biblical-canon",
+    "source": "s8",
+    "confidence": "high"
+   }
+  ],
+  "references": [
+   "2 Timothy 3:16",
+   "2 Peter 1:21",
+   "Luke 24:27",
+   "Luke 24:44-45",
+   "Hebrews 1:1-2",
+   "John 20:31",
+   "Romans 15:4",
+   "Psalm 119:105"
+  ],
+  "studyQuestions": [
+   "According to Luke 24:27 and 24:44-45, what did the risen Jesus show his disciples in \"all the Scriptures\", and what did he have to do before they could understand?",
+   "What four uses of Scripture does 2 Timothy 3:16 list, and which of them do you find hardest to welcome?",
+   "How does Hebrews 1:1-2 contrast the ways God spoke \"in the past\" with the way he has spoken \"at the end of these days\"?",
+   "John 20:31 and Romans 15:4 both say why things were written. What purposes do they name, and how might those purposes change the way you open your Bible this week?",
+   "Why might it help to think of the Bible as a library of different kinds of books rather than one book to be read the same way from cover to cover?"
+  ],
+  "steps": [],
+  "example": null,
+  "source_urls": [
+   "https://biblehub.com/parallel/2_timothy/3-16.htm",
+   "https://biblehub.com/web/luke/24.htm",
+   "https://www.biblestudytools.com/web/hebrews/1-1.html",
+   "https://biblehub.com/parallel/2_peter/1-21.htm",
+   "https://biblehub.com/parallel/john/20-31.htm",
+   "https://www.biblestudytools.com/web/psalms/119-105.html",
+   "https://biblehub.com/parallel/romans/15-4.htm",
+   "https://www.newadvent.org/cathen/02543a.htm",
+   "https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Bible",
+   "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html",
+   "https://www.oca.org/orthodoxy/the-orthodox-faith/doctrine-scripture/sources-of-christian-doctrine/bible1",
+   "https://www.ccel.org/ccel/schaff/creeds3.iv.xvii.ii.html",
+   "https://www.britannica.com/topic/Bible"
+  ]
+ },
+ {
   "id": "bg:the-exodus",
   "title": "The Exodus",
   "aliases": [

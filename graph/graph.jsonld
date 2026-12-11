@@ -13220,6 +13220,135 @@
    ]
   },
   {
+   "@id": "bg:the-bible",
+   "@type": "bgo:Collection",
+   "bgo:basis": "varies-by-tradition",
+   "bgo:domain": "bible-basics",
+   "bgo:explainedBy": {
+    "@id": "bg:biblical-canon"
+   },
+   "bgo:features": {
+    "@id": "bg:jesus"
+   },
+   "bgo:file": "articles/bible-basics/the-bible.md",
+   "bgo:keyReference": [
+    "2 Peter 1:21",
+    "2 Timothy 3:16",
+    "Hebrews 1:1-2",
+    "John 20:31",
+    "Luke 24:27",
+    "Luke 24:44-45",
+    "Psalm 119:105",
+    "Romans 15:4"
+   ],
+   "bgo:level": "introductory",
+   "bgo:teaches": [
+    {
+     "@id": "bg:covenant"
+    },
+    {
+     "@id": "bg:inspiration-of-scripture"
+    }
+   ],
+   "dcterms:created": {
+    "@type": "xsd:date",
+    "@value": "2026-12-11"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/the-bible/s1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/the-bible/s10"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/the-bible/s11"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/the-bible/s12"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/the-bible/s13"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/the-bible/s2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/the-bible/s3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/the-bible/s4"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/the-bible/s5"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/the-bible/s6"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/the-bible/s7"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/the-bible/s8"
+    },
+    {
+     "@id": "https://github.com/john1hsu/bible-graph/id/source/the-bible/s9"
+    }
+   ],
+   "rdfs:label": "The Bible",
+   "skos:altLabel": [
+    "Holy Bible",
+    "Holy Scripture",
+    "Sacred Scripture",
+    "ta biblia",
+    "the Scriptures",
+    "the divine library"
+   ],
+   "skos:definition": "The Christian Scriptures as a whole: a library of books written over many centuries in Hebrew, Aramaic and Greek, gathered into the Old and New Testaments, which Christians of every tradition receive as the inspired word of God centred on Jesus Christ, while differing somewhat over its exact contents and how its authority relates to the Church's tradition.",
+   "skos:inScheme": {
+    "@id": "https://github.com/john1hsu/bible-graph/id/scheme/bible-basics"
+   },
+   "skos:prefLabel": "The Bible",
+   "skos:related": [
+    {
+     "@id": "bg:biblical-canon"
+    },
+    {
+     "@id": "bg:biblical-interpretation"
+    },
+    {
+     "@id": "bg:catholic-church"
+    },
+    {
+     "@id": "bg:chapters-and-verses"
+    },
+    {
+     "@id": "bg:choosing-a-bible-translation"
+    },
+    {
+     "@id": "bg:deuterocanonical-books"
+    },
+    {
+     "@id": "bg:eastern-orthodoxy"
+    },
+    {
+     "@id": "bg:new-testament"
+    },
+    {
+     "@id": "bg:old-testament"
+    },
+    {
+     "@id": "bg:rabbinic-judaism"
+    },
+    {
+     "@id": "bg:reformed-tradition"
+    },
+    {
+     "@id": "bg:the-story-of-the-bible"
+    }
+   ]
+  },
+  {
    "@id": "bg:the-exodus",
    "@type": "bgo:Event",
    "bgo:basis": "debated",
@@ -38873,6 +39002,188 @@
    }
   },
   {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/the-bible/s1",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-11"
+   },
+   "dcterms:publisher": "Bible Hub",
+   "dcterms:title": "2 Timothy 3:16 (World English Bible, with parallel translations)",
+   "schema:url": {
+    "@id": "https://biblehub.com/parallel/2_timothy/3-16.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/the-bible/s10",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "confessional",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-11"
+   },
+   "dcterms:publisher": "The Holy See",
+   "dcterms:title": "Dei Verbum, Dogmatic Constitution on Divine Revelation (Second Vatican Council, 1965)",
+   "schema:url": {
+    "@id": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/the-bible/s11",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "confessional",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-11"
+   },
+   "dcterms:publisher": "Orthodox Church in America",
+   "dcterms:title": "The Orthodox Faith, Volume I, Doctrine and Scripture — Sources of Christian Doctrine — Bible",
+   "schema:url": {
+    "@id": "https://www.oca.org/orthodoxy/the-orthodox-faith/doctrine-scripture/sources-of-christian-doctrine/bible1"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/the-bible/s12",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "confessional",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-11"
+   },
+   "dcterms:publisher": "Christian Classics Ethereal Library",
+   "dcterms:title": "Westminster Confession of Faith (1647), Chapter I, Of the Holy Scripture, in Philip Schaff, The Creeds of Christendom, vol. III",
+   "schema:url": {
+    "@id": "https://www.ccel.org/ccel/schaff/creeds3.iv.xvii.ii.html"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/the-bible/s13",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "encyclopedia",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-11"
+   },
+   "dcterms:publisher": "Encyclopaedia Britannica",
+   "dcterms:title": "Bible",
+   "schema:url": {
+    "@id": "https://www.britannica.com/topic/Bible"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/the-bible/s2",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-11"
+   },
+   "dcterms:publisher": "Bible Hub",
+   "dcterms:title": "Luke 24 (World English Bible)",
+   "schema:url": {
+    "@id": "https://biblehub.com/web/luke/24.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/the-bible/s3",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-11"
+   },
+   "dcterms:publisher": "Bible Study Tools",
+   "dcterms:title": "Hebrews 1:1-2 (World English Bible)",
+   "schema:url": {
+    "@id": "https://www.biblestudytools.com/web/hebrews/1-1.html"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/the-bible/s4",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-11"
+   },
+   "dcterms:publisher": "Bible Hub",
+   "dcterms:title": "2 Peter 1:21 (World English Bible, with parallel translations)",
+   "schema:url": {
+    "@id": "https://biblehub.com/parallel/2_peter/1-21.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/the-bible/s5",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-11"
+   },
+   "dcterms:publisher": "Bible Hub",
+   "dcterms:title": "John 20:31 (World English Bible, with parallel translations)",
+   "schema:url": {
+    "@id": "https://biblehub.com/parallel/john/20-31.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/the-bible/s6",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-11"
+   },
+   "dcterms:publisher": "Bible Study Tools",
+   "dcterms:title": "Psalm 119:105 (World English Bible)",
+   "schema:url": {
+    "@id": "https://www.biblestudytools.com/web/psalms/119-105.html"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/the-bible/s7",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "scripture",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-11"
+   },
+   "dcterms:publisher": "Bible Hub",
+   "dcterms:title": "Romans 15:4 (World English Bible, with parallel translations)",
+   "schema:url": {
+    "@id": "https://biblehub.com/parallel/romans/15-4.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/the-bible/s8",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "reference-work",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-11"
+   },
+   "dcterms:publisher": "New Advent",
+   "dcterms:title": "The Bible (Francis Gigot, Catholic Encyclopedia, 1907)",
+   "schema:url": {
+    "@id": "https://www.newadvent.org/cathen/02543a.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/source/the-bible/s9",
+   "@type": "bgo:Source",
+   "bgo:sourceType": "reference-work",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-11"
+   },
+   "dcterms:publisher": "Bible Gateway",
+   "dcterms:title": "Bible (Encyclopedia of the Bible)",
+   "schema:url": {
+    "@id": "https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Bible"
+   }
+  },
+  {
    "@id": "https://github.com/john1hsu/bible-graph/id/source/the-exodus/s1",
    "@type": "bgo:Source",
    "bgo:sourceType": "scripture",
@@ -39981,6 +40292,46 @@
     "@id": "bg:textual-criticism"
    },
    "rdfs:label": "Does knowing that the Bible was copied by hand for centuries make you more or less confident in it? What in this article affects your answer?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/the-bible/check/1",
+   "@type": "bgo:StudyQuestion",
+   "bgo:questionFor": {
+    "@id": "bg:the-bible"
+   },
+   "rdfs:label": "According to Luke 24:27 and 24:44-45, what did the risen Jesus show his disciples in \"all the Scriptures\", and what did he have to do before they could understand?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/the-bible/check/2",
+   "@type": "bgo:StudyQuestion",
+   "bgo:questionFor": {
+    "@id": "bg:the-bible"
+   },
+   "rdfs:label": "What four uses of Scripture does 2 Timothy 3:16 list, and which of them do you find hardest to welcome?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/the-bible/check/3",
+   "@type": "bgo:StudyQuestion",
+   "bgo:questionFor": {
+    "@id": "bg:the-bible"
+   },
+   "rdfs:label": "How does Hebrews 1:1-2 contrast the ways God spoke \"in the past\" with the way he has spoken \"at the end of these days\"?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/the-bible/check/4",
+   "@type": "bgo:StudyQuestion",
+   "bgo:questionFor": {
+    "@id": "bg:the-bible"
+   },
+   "rdfs:label": "John 20:31 and Romans 15:4 both say why things were written. What purposes do they name, and how might those purposes change the way you open your Bible this week?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/bible-graph/id/the-bible/check/5",
+   "@type": "bgo:StudyQuestion",
+   "bgo:questionFor": {
+    "@id": "bg:the-bible"
+   },
+   "rdfs:label": "Why might it help to think of the Bible as a library of different kinds of books rather than one book to be read the same way from cover to cover?"
   },
   {
    "@id": "https://github.com/john1hsu/bible-graph/id/the-exodus/check/1",

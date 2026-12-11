@@ -119,6 +119,17 @@ Study questions:
 - Romans 15:4 says earlier Scripture was written "for our learning." Which Old Testament book has taught you the most, and which have you barely opened?
 - How could you speak about the "Old" Testament in a way that honours both its lasting value for Christians and its place as Jewish Scripture?
 
+### [The Bible](../articles/bible-basics/the-bible.md) — Collection
+
+Read: 2 Timothy 3:16; 2 Peter 1:21; Luke 24:27; Luke 24:44-45; Hebrews 1:1-2; John 20:31; Romans 15:4; Psalm 119:105
+
+Study questions:
+- According to Luke 24:27 and 24:44-45, what did the risen Jesus show his disciples in "all the Scriptures", and what did he have to do before they could understand?
+- What four uses of Scripture does 2 Timothy 3:16 list, and which of them do you find hardest to welcome?
+- How does Hebrews 1:1-2 contrast the ways God spoke "in the past" with the way he has spoken "at the end of these days"?
+- John 20:31 and Romans 15:4 both say why things were written. What purposes do they name, and how might those purposes change the way you open your Bible this week?
+- Why might it help to think of the Bible as a library of different kinds of books rather than one book to be read the same way from cover to cover?
+
 ### [The Story of the Bible](../articles/bible-basics/the-story-of-the-bible.md) — Concept
 
 Read: Genesis 1:1; Genesis 1:27; Genesis 1:31; Genesis 3; Genesis 12:1-3; 2 Chronicles 36:23; Malachi 4:5; Luke 24:25-27; Luke 24:44-47; Hebrews 1:1-2; Revelation 21:1-5; Revelation 22:1-3
